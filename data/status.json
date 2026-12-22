@@ -29,12 +29,6 @@
   "ok": true,
   "state": "ok"
  },
- "press:Tuổi Trẻ": {
-  "detail": "0 tin trong RSS, 0 tin mới",
-  "last_success": null,
-  "ok": false,
-  "state": "error"
- },
  "press:VnExpress": {
   "detail": "60 tin trong RSS, 0 tin mới",
   "last_success": "2026-12-23T05:29+07:00",

@@ -8,7 +8,7 @@ Dashboard tổng hợp tự động những gì mọi người quan tâm về gi
 |---|---|---|
 | Google Trends (RSS, Việt Nam) | Từ khóa đang được tìm nhiều | Không |
 | Google News (RSS) | Số bài báo theo chủ đề và từ khóa | Không |
-| RSS giáo dục của VnExpress, Tuổi Trẻ, Thanh Niên, Dân trí | Tin mới | Không |
+| RSS giáo dục của VnExpress, Thanh Niên, Dân trí | Tin mới | Không |
 | Wikimedia Pageviews API | Lượt tra cứu Wikipedia tiếng Việt | Không |
 | Gợi ý tìm kiếm Google (không có tài liệu chính thức) | Câu mọi người hay tìm | Không |
 | YouTube Data API v3 | Video nhiều lượt xem | Có, miễn phí |

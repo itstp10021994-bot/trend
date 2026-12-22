@@ -51,7 +51,8 @@ class Run:
     def __init__(self, config, now):
         self.cfg, self.now, self.today = config, now, now.date()
         self.cls = Classifier(config)
-        self.status = load("status.json", {})
+        feeds = {"press:" + f["name"] for f in config["press_feeds"]}
+        self.status = {k: v for k, v in load("status.json", {}).items() if not k.startswith("press:") or k in feeds}
         self.articles = load_articles()
 
     def record(self, sid, ok, detail, state=None):

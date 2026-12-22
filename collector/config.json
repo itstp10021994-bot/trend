@@ -24,7 +24,6 @@
   "needs_edu_context": ["trí tuệ nhân tạo", "chatgpt", "chuyển đổi số", "thực tập", "nguyện vọng", "tiếng nhật", "tiếng hàn", "tiếng trung", "khoản thu", "kỳ thi"],
   "press_feeds": [
     {"name": "VnExpress", "url": "https://vnexpress.net/rss/giao-duc.rss"},
-    {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/giao-duc.rss"},
     {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/giao-duc.rss"},
     {"name": "Dân trí", "url": "https://dantri.com.vn/rss/giao-duc.rss"}
   ],
