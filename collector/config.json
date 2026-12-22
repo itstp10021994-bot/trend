@@ -1,0 +1,36 @@
+{
+  "news_history_days": 60,
+  "news_backfill_window_days": 3,
+  "keep_days": 180,
+  "topics": [
+    {"id": "thi-cu", "name": "Thi cử", "keywords": ["thi tốt nghiệp", "đánh giá năng lực", "đánh giá tư duy", "thi lớp 10", "vào lớp 10", "học sinh giỏi", "đề thi", "thi thử", "kỳ thi"],
+     "wiki": ["Kỳ thi tốt nghiệp trung học phổ thông", "Kỳ thi Trung học phổ thông Quốc gia (Việt Nam)", "Olympic Toán học Quốc tế"]},
+    {"id": "tuyen-sinh", "name": "Tuyển sinh đại học", "keywords": ["tuyển sinh", "điểm chuẩn", "xét tuyển", "xét học bạ", "nguyện vọng", "tổ hợp môn", "điểm sàn", "nhập học", "ngành học"],
+     "wiki": ["Đại học Quốc gia Hà Nội", "Đại học Quốc gia Thành phố Hồ Chí Minh", "Đại học Bách khoa Hà Nội"]},
+    {"id": "hoc-phi", "name": "Học phí & học bổng", "keywords": ["học phí", "học bổng", "miễn học phí", "vay sinh viên", "tín dụng sinh viên", "khoản thu", "lạm thu", "quỹ lớp"],
+     "wiki": ["Học phí", "Học bổng"]},
+    {"id": "ngoai-ngu", "name": "Ngoại ngữ", "keywords": ["ielts", "toeic", "toefl", "vstep", "hsk", "tiếng anh", "ngoại ngữ", "tiếng trung", "tiếng nhật", "tiếng hàn"],
+     "wiki": ["IELTS", "TOEIC", "TOEFL"]},
+    {"id": "du-hoc", "name": "Du học", "keywords": ["du học", "du học sinh", "visa du học", "visa sinh viên", "đại học mỹ", "đại học harvard", "sinh viên quốc tế"],
+     "wiki": ["Du học", "Đại học Harvard"]},
+    {"id": "giao-vien", "name": "Giáo viên & chính sách", "keywords": ["giáo viên", "nhà giáo", "lương giáo viên", "dạy thêm", "học thêm", "sách giáo khoa", "bộ gd-đt", "bộ gd&đt", "bộ giáo dục", "chương trình giáo dục"],
+     "wiki": ["Bộ Giáo dục và Đào tạo (Việt Nam)", "Giáo dục Việt Nam", "Giáo viên"]},
+    {"id": "cong-nghe", "name": "AI & học trực tuyến", "keywords": ["ai trong giáo dục", "dạy ai", "học ai", "trí tuệ nhân tạo", "chatgpt", "học trực tuyến", "học online", "chuyển đổi số", "stem", "học bạ số"],
+     "wiki": ["Giáo dục trực tuyến"]},
+    {"id": "nghe-nghiep", "name": "Nghề & kỹ năng", "keywords": ["học nghề", "trường nghề", "giáo dục nghề nghiệp", "hướng nghiệp", "cao đẳng", "kỹ năng sống", "kỹ năng mềm", "thực tập", "việc làm sinh viên"],
+     "wiki": ["Hướng nghiệp", "Kỹ năng sống"]}
+  ],
+  "edu_context": ["giáo dục", "học sinh", "sinh viên", "đại học", "trường học", "nhà trường", "tiểu học", "thcs", "thpt", "mầm non", "phụ huynh", "đào tạo", "lớp học", "giảng viên", "thủ khoa"],
+  "needs_edu_context": ["trí tuệ nhân tạo", "chatgpt", "chuyển đổi số", "thực tập", "nguyện vọng", "tiếng nhật", "tiếng hàn", "tiếng trung", "khoản thu", "kỳ thi"],
+  "press_feeds": [
+    {"name": "VnExpress", "url": "https://vnexpress.net/rss/giao-duc.rss"},
+    {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/giao-duc.rss"},
+    {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/giao-duc.rss"},
+    {"name": "Dân trí", "url": "https://dantri.com.vn/rss/giao-duc.rss"}
+  ],
+  "suggest_seeds": {
+    "thi-cu": ["thi tốt nghiệp thpt", "đánh giá năng lực"], "tuyen-sinh": ["điểm chuẩn", "tuyển sinh"],
+    "hoc-phi": ["học phí", "học bổng"], "ngoai-ngu": ["ielts", "học tiếng anh"], "du-hoc": ["du học"],
+    "giao-vien": ["lương giáo viên", "dạy thêm"], "cong-nghe": ["học online", "ai trong giáo dục"], "nghe-nghiep": ["học nghề", "hướng nghiệp"]
+  }
+}

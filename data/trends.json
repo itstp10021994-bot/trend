@@ -1,0 +1,145 @@
+{
+ "current": [
+  {
+   "at": "2026-12-23T05:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Hành trình cận kề 1.000 bàn thắng của Ronaldo",
+     "url": "https://vnexpress.net/hanh-trinh-can-ke-1-000-ban-thang-cua-ronaldo-5158665.html"
+    }
+   ],
+   "term": "cristiano ronaldo",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-23T04:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Saostar",
+     "title": "Thủy Tiên chấp nhận từ bỏ tài sản lớn để hạnh phúc ở tuổi 41",
+     "url": "https://www.saostar.vn/am-nhac/thuy-tien-chap-nhan-tu-bo-tai-san-lon-de-hanh-phuc-o-tuoi-41-202612212320010175.html"
+    }
+   ],
+   "term": "thủy tiên",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-23T03:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Bongda24h",
+     "title": "Nhận định bóng đá Sporting Lisbon vs Estoril VĐQG Bồ Đào Nha",
+     "url": "https://bongda24h.vn/nhan-dinh-bong-da/du-doan-sporting-lisbon-vs-estoril-hom-nay-344-467693.html"
+    }
+   ],
+   "term": "sporting lisbon",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-23T03:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Sports Mole",
+     "title": "Preview: Inter Milan vs Lazio - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/inter-milan/preview/inter-milan-vs-lazio-prediction-team-news-lineups_611557.html"
+    }
+   ],
+   "term": "inter",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T02:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "ANSA",
+     "title": "Supercoppa, Inter-Lazio in campo DIRETTA",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-inter-lazio-in-campo-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
+    }
+   ],
+   "term": "inter – lazio",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-23T02:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Nhận định trận Inter Milan vs Lazio tại Siêu cúp Italia",
+     "url": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-inter-milan-vs-lazio-tai-sieu-cup-italia-1820469.ldo"
+    }
+   ],
+   "term": "inter đấu với lazio",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-23T02:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "DonanımHaber",
+     "title": "Elon Musk duyurdu: X (Twitter), beğeni ve etkileşim sayılarını gizleyecek",
+     "url": "https://www.donanimhaber.com/x-twitter-begeni-ve-etkilesim-sayilarini-gizleyecek--214521"
+    }
+   ],
+   "term": "twitter",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-23T01:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Lifehacker",
+     "title": "X Is Down for Everyone",
+     "url": "https://lifehacker.com/tech/x-is-down-for-everyone"
+    }
+   ],
+   "term": "x",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-23T01:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "WHYY",
+     "title": "New program will combine solar energy with farmland in N.J.",
+     "url": "https://whyy.org/articles/new-jersey-solar-energy-agrivoltaics/"
+    }
+   ],
+   "term": "tw",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-23T01:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tu Futbolero",
+     "title": "Lukaku kaçırdığı pozisyondan sonra gol attı ve asist yaptı",
+     "url": "https://www.tufutbolero.com/tr/haberler/lukaku-kacirdigi-pozisyondan-sonra-gol-atti-ve-asist-yapti-0547c8"
+    }
+   ],
+   "term": "fenerbahçe",
+   "traffic": 100,
+   "traffic_label": "100+"
+  }
+ ],
+ "education": {}
+}

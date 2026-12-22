@@ -1,0 +1,56 @@
+{
+ "google_news": {
+  "detail": "7804 tin mới, 168/168 khoảng thời gian, 42 truy vấn vẫn chạm trần 100 tin",
+  "last_success": "2026-12-23T05:24+07:00",
+  "ok": true,
+  "state": "ok"
+ },
+ "google_suggest": {
+  "detail": "15 từ gốc",
+  "last_success": "2026-12-23T05:24+07:00",
+  "ok": true,
+  "state": "ok"
+ },
+ "google_trends": {
+  "detail": "10 xu hướng, 0 về giáo dục",
+  "last_success": "2026-12-23T05:24+07:00",
+  "ok": true,
+  "state": "ok"
+ },
+ "press:Dân trí": {
+  "detail": "URLError",
+  "last_success": null,
+  "ok": false,
+  "state": "error"
+ },
+ "press:Thanh Niên": {
+  "detail": "URLError",
+  "last_success": null,
+  "ok": false,
+  "state": "error"
+ },
+ "press:Tuổi Trẻ": {
+  "detail": "URLError",
+  "last_success": null,
+  "ok": false,
+  "state": "error"
+ },
+ "press:VnExpress": {
+  "detail": "60 tin trong RSS, 13 tin mới",
+  "last_success": "2026-12-23T05:24+07:00",
+  "ok": true,
+  "state": "ok"
+ },
+ "wikipedia": {
+  "detail": "19 bài được tải, đang có 19/19 bài",
+  "last_success": "2026-12-23T05:24+07:00",
+  "ok": true,
+  "state": "ok"
+ },
+ "youtube": {
+  "detail": "Chưa có khoá YOUTUBE_API_KEY",
+  "last_success": null,
+  "ok": false,
+  "state": "needs_key"
+ }
+}

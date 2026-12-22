@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xu hướng giáo dục Việt Nam</title>
+<meta name="description" content="Mọi người đang quan tâm điều gì về giáo dục: tổng hợp tự động từ Google Trends, Google News, báo chí, Wikipedia và YouTube.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23257de0'/><path d='M7 21l6-6 4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<header class="top">
+  <div><h1>Xu hướng giáo dục</h1><p id="updated" class="muted" role="status">Đang tải dữ liệu…</p></div>
+  <button id="theme" type="button">Đổi nền sáng/tối</button>
+</header>
+<main id="app" hidden>
+  <p id="lede" class="lede"></p>
+  <div class="filters">
+    <fieldset id="ranges"><legend class="sr">Khoảng thời gian</legend></fieldset>
+    <label>Chủ đề <select id="topic"></select></label>
+  </div>
+  <section id="kpis" class="kpis" aria-label="Số liệu chính"></section>
+  <div class="grid two">
+    <section class="card" id="newsChart"></section>
+    <section class="card" id="wikiChart"></section>
+  </div>
+  <section class="card">
+    <h2>So sánh các chủ đề</h2>
+    <p class="sub">Chọn một chủ đề để lọc toàn bộ trang. Mức thay đổi so với kỳ liền trước cùng độ dài.</p>
+    <div class="scroll"><table id="topics" class="topics"></table></div>
+  </section>
+  <div class="grid wide">
+    <section class="card">
+      <h2>Từ khóa trên báo chí</h2>
+      <p class="sub">Số bài có từ khóa trong tiêu đề</p>
+      <div class="scroll"><table id="keywords"></table></div>
+    </section>
+    <section class="card">
+      <h2>Đang thịnh hành trên Google</h2>
+      <p class="sub">Google Trends Việt Nam, số lượt tìm ước tính. Không theo bộ lọc.</p>
+      <div id="trends"></div>
+    </section>
+  </div>
+  <div class="grid wide">
+    <section class="card">
+      <h2>Mọi người thường tìm gì</h2>
+      <p class="sub">Gợi ý tìm kiếm của Google tại Việt Nam, theo thứ tự Google trả về</p>
+      <div id="suggest"></div>
+    </section>
+    <section class="card">
+      <h2>Báo đưa tin nhiều nhất</h2>
+      <p class="sub">Số bài trong khoảng thời gian đã chọn</p>
+      <div id="publishers"></div>
+    </section>
+  </div>
+  <section class="card" id="videoCard" hidden>
+    <h2>Video YouTube nổi bật</h2>
+    <p class="sub">Đăng trong 7 ngày trước lần cập nhật gần nhất, xếp theo lượt xem</p>
+    <div id="videos"></div>
+  </section>
+  <section class="card">
+    <div class="row"><h2>Bài viết mới nhất</h2><input id="search" type="search" placeholder="Tìm trong tiêu đề" aria-label="Tìm trong tiêu đề bài viết"></div>
+    <div id="articles"></div>
+    <button id="more" type="button">Xem thêm</button>
+  </section>
+  <section class="card">
+    <h2>Nguồn dữ liệu và cách tính</h2>
+    <div class="scroll"><table id="sources"></table></div>
+    <ul class="method">
+      <li>Biểu đồ dừng ở hôm qua, vì số liệu hôm nay chưa trọn ngày. Wikipedia công bố chậm 1–2 ngày.</li>
+      <li>Một bài báo được tính vào chủ đề khi tiêu đề có từ khóa của chủ đề đó. Một bài có thể thuộc nhiều chủ đề, nhưng tổng số chỉ tính một lần. Tin trùng tiêu đề đã được gộp.</li>
+      <li>Google News trả tối đa 100 tin cho mỗi truy vấn. Bộ thu thập tự chia nhỏ truy vấn khi chạm trần, nhưng Google vẫn có thể không trả hết mọi bài. Hãy đọc số bài như mẫu so sánh, không phải tổng tuyệt đối. Những ngày trước khi bắt đầu theo dõi được tải bù một lần, còn ngày mới được tải nhiều lần, nên mức tăng trong 1–2 tháng đầu có thể cao hơn thực tế.</li>
+      <li>Số bài báo đo mức độ đưa tin, lượt xem Wikipedia đo mức độ tra cứu. Hai số này không cộng với nhau.</li>
+      <li>Facebook và TikTok không có API công khai miễn phí để đo xu hướng, nên chưa có trong bảng này.</li>
+    </ul>
+  </section>
+</main>
+<div id="tip" role="presentation" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
