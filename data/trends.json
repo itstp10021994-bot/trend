@@ -15,6 +15,20 @@
    "traffic_label": "500+"
   },
   {
+   "at": "2026-12-23T04:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "A Bola",
+     "title": "Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa",
+     "url": "https://www.abola.pt/noticias/ai-esta-o-onze-do-sporting-paulo-fonseca-muda-oito-e-com-uma-grande-surpresa-2026122219411475001"
+    }
+   ],
+   "term": "sporting",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
    "at": "2026-12-23T04:20+07:00",
    "education": false,
    "news": [
@@ -29,7 +43,7 @@
    "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-23T03:20+07:00",
+   "at": "2026-12-23T04:10+07:00",
    "education": false,
    "news": [
     {
@@ -38,7 +52,7 @@
      "url": "https://bongda24h.vn/nhan-dinh-bong-da/du-doan-sporting-lisbon-vs-estoril-hom-nay-344-467693.html"
     }
    ],
-   "term": "sporting lisbon",
+   "term": "sporting đấu với estoril",
    "traffic": 500,
    "traffic_label": "500+"
   },
@@ -67,6 +81,20 @@
     }
    ],
    "term": "inter – lazio",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-23T02:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Reuters Connect",
+     "title": "Licensable picture: Supercoppa Italiana - Final - Inter Milan v Lazio",
+     "url": "https://www.reutersconnect.com/item/supercoppa-italiana-final-inter-milan-v-lazio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ00xUDlEVEw"
+    }
+   ],
+   "term": "inter milan",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
@@ -111,34 +139,6 @@
    "term": "x",
    "traffic": 1000,
    "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-23T01:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "WHYY",
-     "title": "New program will combine solar energy with farmland in N.J.",
-     "url": "https://whyy.org/articles/new-jersey-solar-energy-agrivoltaics/"
-    }
-   ],
-   "term": "tw",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T01:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tu Futbolero",
-     "title": "Lukaku kaçırdığı pozisyondan sonra gol attı ve asist yaptı",
-     "url": "https://www.tufutbolero.com/tr/haberler/lukaku-kacirdigi-pozisyondan-sonra-gol-atti-ve-asist-yapti-0547c8"
-    }
-   ],
-   "term": "fenerbahçe",
-   "traffic": 100,
-   "traffic_label": "100+"
   }
  ],
  "education": {}
