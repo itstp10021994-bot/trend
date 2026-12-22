@@ -1,6 +1,6 @@
 # Xu hướng giáo dục Việt Nam
 
-Dashboard tổng hợp tự động những gì mọi người quan tâm về giáo dục. GitHub Actions thu thập dữ liệu mỗi 3 giờ, lưu lịch sử vào repo và xuất bản lên GitHub Pages. Không cần máy chủ, không cần cài thư viện.
+Dashboard tổng hợp tự động những gì mọi người quan tâm về giáo dục. GitHub Actions thu thập dữ liệu mỗi 3 giờ, lưu lịch sử vào repo; mỗi lần lưu, Vercel tự xuất bản lại trang. Không cần máy chủ, không cần cài thư viện.
 
 ## Nguồn dữ liệu
 
@@ -17,7 +17,7 @@ Facebook và TikTok không có API công khai miễn phí để đo xu hướng,
 
 ## Bật tự động cập nhật
 
-1. **Settings → Pages → Source**: chọn **GitHub Actions**.
+1. Trên Vercel: **Add New → Project**, chọn repo này rồi bấm **Deploy**. Cấu hình đã có trong `vercel.json`. Production Branch phải là nhánh mặc định của repo.
 2. **Actions → Cập nhật dữ liệu → Run workflow** để chạy lần đầu. Các lần sau chạy theo lịch. Lịch chỉ hoạt động khi workflow nằm trên nhánh mặc định.
 3. Tùy chọn, để bật YouTube: tạo khóa YouTube Data API v3 trong Google Cloud, rồi lưu ở **Settings → Secrets and variables → Actions** với tên `YOUTUBE_API_KEY`.
 
