@@ -1,7 +1,203 @@
 {
  "current": [
   {
-   "at": "2026-12-23T10:50+07:00",
+   "at": "2026-12-23T18:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Tài tử Clint Eastwood qua đời",
+     "url": "https://vnexpress.net/tai-tu-clint-eastwood-qua-doi-5159170.html"
+    }
+   ],
+   "term": "diễn viên",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T17:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Nam hôm nay ngày 23/12/2026: XSMN thứ Tư 23/12",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-23-12-2026-xsmn-thu-tu-23-12-2587613.html"
+    }
+   ],
+   "term": "xsmn 23/12",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-23T17:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "www.phongkhongkhongquan.vn",
+     "title": "dự đoán xsmb ngày hôm nay",
+     "url": "https://www.phongkhongkhongquan.vn/diemdanh-20261222/du-doan-xsmb-ngay-hom-nay/"
+    }
+   ],
+   "term": "soi cầu xsmb",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T17:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Quế Ngọc Hải bất ngờ chia tay Đà Nẵng?",
+     "url": "https://bongdaplus.vn/tin-chuyen-nhuong-v-league/que-ngoc-hai-bat-ngo-chia-tay-da-nang-5335832612.html"
+    }
+   ],
+   "term": "quế ngọc hải",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-23T17:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số Sóc Trăng hôm nay ngày 23.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-soc-trang-hom-nay-ngay-2312-1821666.ldo"
+    }
+   ],
+   "term": "xổ số miền trung",
+   "traffic": 100000,
+   "traffic_label": "100000+"
+  },
+  {
+   "at": "2026-12-23T17:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Bắc hôm nay ngày 23/12/2026: XSMB thứ Tư 23/12",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-23-12-2026-xsmb-thu-tu-23-12-2587623.html"
+    }
+   ],
+   "term": "xsmb thứ 4",
+   "traffic": 100000,
+   "traffic_label": "100000+"
+  },
+  {
+   "at": "2026-12-23T17:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "ABC7 New York",
+     "title": "Christmas Eve storm: Flood watch, strong winds for NYC area | Live updates",
+     "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/"
+    }
+   ],
+   "term": "christmas",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-23T17:20+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Thi lớp 10 năm 2027 với ba môn",
+     "url": "https://vnexpress.net/thi-lop-10-nam-2027-voi-ba-mon-5153357.html"
+    }
+   ],
+   "term": "bộ giáo dục và đào tạo",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-23T16:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Machida Zelvia vs Kashiwa Reysol, 16h30 ngày 23/12: Chủ nhà vào bán kết",
+     "url": "https://bongdaplus.vn/bong-da-nhat-ban/nhan-dinh-bong-da-machida-zelvia-vs-kashiwa-reysol-16h30-ngay-23-12-chu-nha-vao-ban-ket-5324232612.html"
+    }
+   ],
+   "term": "zelvia đấu với kashiwa",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-23T15:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Vụ nhân viên chiếm đoạt 4,5 tỷ đồng: Shinhan Bank Việt Nam lên tiếng",
+     "url": "https://vietnamnet.vn/vu-nhan-vien-chiem-doat-4-5-ty-dong-shinhan-bank-viet-nam-len-tieng-2587616.html"
+    }
+   ],
+   "term": "shinhan bank",
+   "traffic": 200,
+   "traffic_label": "200+"
+  }
+ ],
+ "education": {
+  "bộ giáo dục và đào tạo": {
+   "at": "2026-12-23T17:20+07:00",
+   "education": true,
+   "first_seen": "2026-12-23T18:27+07:00",
+   "last_seen": "2026-12-23T18:27+07:00",
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Thi lớp 10 năm 2027 với ba môn",
+     "url": "https://vnexpress.net/thi-lop-10-nam-2027-voi-ba-mon-5153357.html"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "bộ giáo dục và đào tạo",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  "học sinh": {
+   "at": "2026-12-23T17:20+07:00",
+   "education": true,
+   "first_seen": "2026-12-23T18:27+07:00",
+   "last_seen": "2026-12-23T18:27+07:00",
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Thi lớp 10 năm 2027 với ba môn",
+     "url": "https://vnexpress.net/thi-lop-10-nam-2027-voi-ba-mon-5153357.html"
+    }
+   ],
+   "places": [
+    "Hà Nội"
+   ],
+   "term": "học sinh",
+   "traffic": 500,
+   "traffic_label": "500+"
+  }
+ },
+ "hcm": [
+  {
+   "at": "2026-12-23T15:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Không khí lạnh mạnh tràn về dịp Noel, miền Bắc có nơi dưới 5 độ C",
+     "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-dip-noel-mien-bac-co-noi-duoi-5-do-c-20261223171833987.htm"
+    }
+   ],
+   "term": "đợt lạnh",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-23T12:20+07:00",
    "education": false,
    "news": [
     {
@@ -11,15 +207,15 @@
     }
    ],
    "term": "áp thấp nhiệt đới",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
-   "at": "2026-12-23T10:30+07:00",
+   "at": "2026-12-23T11:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thanh Niên",
+     "source": "Báo Thanh Niên",
      "title": "Lan Phương bật khóc chia sẻ động lực vượt qua biến cố hôn nhân",
      "url": "https://thanhnien.vn/lan-phuong-bat-khoc-chia-se-dong-luc-vuot-qua-bien-co-hon-nhan-185261222073202763.htm"
     }
@@ -29,120 +225,19 @@
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-23T10:30+07:00",
+   "at": "2026-12-23T11:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Khát khô, đói lả vì mắc kẹt trên máy bay Mỹ giữa băng tuyết",
-     "url": "https://vnexpress.net/khat-kho-doi-la-vi-mac-ket-tren-may-bay-my-giua-bang-tuyet-5158511.html"
+     "source": "NBC News",
+     "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"
     }
    ],
-   "term": "bão",
+   "term": "ukraina",
    "traffic": 200,
    "traffic_label": "200+"
   },
-  {
-   "at": "2026-12-23T10:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Trưởng đoàn tiết lộ hậu trường cuộc thanh tra 260 doanh nghiệp xăng dầu",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/truong-doan-tiet-lo-hau-truong-cuoc-thanh-tra-260-doanh-nghiep-xang-dau-c46a1821504.html"
-    }
-   ],
-   "term": "thanh tra",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-23T09:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
-     "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
-    }
-   ],
-   "term": "vụ kiện",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-23T09:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Bà Phạm Khánh Phong Lan nhận nhiệm vụ mới",
-     "url": "https://dantri.com.vn/thoi-su/ba-pham-khanh-phong-lan-nhan-nhiem-vu-moi-20261222123937651.htm"
-    }
-   ],
-   "term": "phạm khánh phong lan",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-23T09:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Vietnam.vn",
-     "title": "Jude Bellingham ra điều kiện ký mới với Real Madrid, không phải tiền",
-     "url": "https://www.vietnam.vn/jude-bellingham-ra-dieu-kien-ky-moi-voi-real-madrid-khong-phai-tien"
-    }
-   ],
-   "term": "jude bellingham",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T09:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Dân tộc và Phát triển",
-     "title": "Thanh Hóa tổ chức nhiều đoàn thăm, chúc mừng các tổ chức tôn giáo dịp Giáng sinh",
-     "url": "https://dantocphattrien.vietnamnet.vn/thanh-hoa-to-chuc-nhieu-doan-tham-chuc-mung-cac-to-chuc-ton-giao-dip-giang-sinh-81556.html"
-    }
-   ],
-   "term": "giáng sinh",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T09:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Chủ nhà nổi giận vì giảm giá 300 triệu mà người mua vẫn đòi giảm thêm",
-     "url": "https://vnexpress.net/thi-truong-bat-dong-san-2026-gia-nha-dat-do-day-thi-truong-bat-dong-san-5159225.html"
-    }
-   ],
-   "term": "nhà",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-23T09:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "WSJ",
-     "title": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
-     "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c"
-    }
-   ],
-   "term": "clint eastwood",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  }
- ],
- "education": {},
- "hcm": [
   {
    "at": "2026-12-23T10:50+07:00",
    "education": false,
@@ -162,14 +257,14 @@
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Bà Phạm Khánh Phong Lan nhận nhiệm vụ mới",
-     "url": "https://dantri.com.vn/thoi-su/ba-pham-khanh-phong-lan-nhan-nhiem-vu-moi-20261222123937651.htm"
+     "source": "Tin tức 24h",
+     "title": "Lần 'về nhà' đặc biệt của bà Phạm Khánh Phong Lan",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/lan-ve-nha-dac-biet-cua-ba-pham-khanh-phong-lan-c46a1821586.html"
     }
    ],
    "term": "phạm khánh phong lan",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
    "at": "2026-12-23T09:30+07:00",
@@ -182,17 +277,31 @@
     }
    ],
    "term": "clint eastwood",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-23T08:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Sức khỏe & Đời sống",
+     "title": "Con số may mắn hôm nay 23/12 - số cát lành - số tài lộc 12 con giáp",
+     "url": "https://suckhoedoisong.vn/con-so-may-man-hom-nay-23-12-so-cat-lanh-so-tai-loc-12-con-giap-169261222171007398.htm"
+    }
+   ],
+   "term": "mười hai con giáp",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
    "at": "2026-12-23T07:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "CafeF",
-     "title": "Vợ Văn Toàn tung ảnh ăn hỏi nét căng khoe nhan sắc ngọt ngào, khoảnh khắc với Hoà Minzy gây chú ý",
-     "url": "https://cafef.vn/vo-van-toan-tung-anh-an-hoi-net-cang-khoe-nhan-sac-ngot-ngao-khoanh-khac-voi-hoa-minzy-gay-chu-y-188261222111848624.chn"
+     "source": "Báo Tiền Phong",
+     "title": "Văn Toàn công khai vợ sắp cưới",
+     "url": "https://tienphong.vn/van-toan-cong-khai-vo-sap-cuoi-post1905261.tpo"
     }
    ],
    "term": "nguyễn văn toàn",
@@ -204,84 +313,14 @@
    "education": false,
    "news": [
     {
-     "source": "Báo Nghệ An",
-     "title": "Hộ kinh doanh trước “giờ G” chốt sổ năm 2026: Dưới 1 tỷ đồng phải làm gì để không bị phạt?",
-     "url": "https://baonghean.vn/ho-kinh-doanh-truoc-gio-g-chot-so-nam-2026-duoi-1-ty-dong-phai-lam-gi-de-khong-bi-phat-10358554.html"
+     "source": "Báo Thanh Niên",
+     "title": "Cùng một sản phẩm, nơi không chịu thuế giá trị gia tăng, nơi áp thuế 10%",
+     "url": "https://thanhnien.vn/cung-mot-san-pham-noi-khong-chiu-thue-gia-tri-gia-tang-noi-ap-thue-10-185261223112349398.htm"
     }
    ],
    "term": "thuế",
    "traffic": 200,
    "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T07:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Trưởng đoàn tiết lộ hậu trường cuộc thanh tra 260 doanh nghiệp xăng dầu",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/truong-doan-tiet-lo-hau-truong-cuoc-thanh-tra-260-doanh-nghiep-xang-dau-c46a1821504.html"
-    }
-   ],
-   "term": "tin tức",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T06:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Cựu CSGT khai gì trong vụ không cứu nam sinh gặp nạn?",
-     "url": "https://vnexpress.net/cuu-csgt-khai-gi-trong-vu-khong-cuu-nam-sinh-gap-nan-5158878.html"
-    }
-   ],
-   "term": "tai nạn giao thông",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Không khí lạnh mạnh sắp tràn về, Hà Nội lại rét 9 độ",
-     "url": "https://vietnamnet.vn/khong-khi-lanh-manh-sap-tran-ve-ha-noi-lai-ret-9-do-2582468.html"
-    }
-   ],
-   "term": "thời tiết",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-23T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Dư nợ tín dụng đạt 21,49 triệu tỷ đồng, tăng vượt mục tiêu cả năm",
-     "url": "https://dantri.com.vn/kinh-doanh/du-no-tin-dung-dat-2149-trieu-ty-dong-tang-vuot-muc-tieu-ca-nam-20261223105450799.htm"
-    }
-   ],
-   "term": "ngân hàng",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-23T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "12 con giáp thứ Tư 23/12: Mùi có thể tiến xa, Tỵ nhìn nhận thực tế",
-     "url": "https://ngoisao.vnexpress.net/tu-vi-12-con-giap-thu-4-ngay-23-12-2026-5151069.html"
-    }
-   ],
-   "term": "lịch âm 2026",
-   "traffic": 100,
-   "traffic_label": "100+"
   }
  ]
 }
