@@ -33,9 +33,9 @@
    "education": false,
    "news": [
     {
-     "source": "CafeF",
+     "source": "Tin tức 24h",
      "title": "Trưởng đoàn tiết lộ hậu trường cuộc thanh tra 260 doanh nghiệp xăng dầu",
-     "url": "https://cafef.vn/truong-doan-tiet-lo-hau-truong-cuoc-thanh-tra-260-doanh-nghiep-xang-dau-188261223101041004.chn"
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/truong-doan-tiet-lo-hau-truong-cuoc-thanh-tra-260-doanh-nghiep-xang-dau-c46a1821504.html"
     }
    ],
    "term": "thanh tra",
@@ -137,8 +137,8 @@
     }
    ],
    "term": "vietlott mega 6/45",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   }
  ],
  "education": {}
