@@ -176,12 +176,15 @@ def app_store():
     return parse_apps(fetch("https://itunes.apple.com/vn/rss/topfreeapplications/limit=50/genre=6017/json"))
 
 
+EDUCATION = "27"  # danh mục Giáo dục của YouTube; bỏ lọc này thì vlog, phim hài, truyện chiếm hết bảng
+
+
 def youtube_search(topic, key, days=30):
-    """Video nhiều lượt xem nhất về chủ đề, đăng trong `days` ngày qua (YouTube Data API v3)."""
+    """Video danh mục Giáo dục nhiều lượt xem nhất về chủ đề, đăng trong `days` ngày qua (YouTube Data API v3)."""
     base = "https://www.googleapis.com/youtube/v3/"
     after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     found = json.loads(fetch(base + "search?" + urllib.parse.urlencode({
-        "part": "id", "type": "video", "order": "viewCount", "maxResults": 50, "regionCode": "VN",
+        "part": "id", "type": "video", "videoCategoryId": EDUCATION, "order": "viewCount", "maxResults": 50, "regionCode": "VN",
         "relevanceLanguage": "vi", "publishedAfter": after, "q": "|".join(topic["keywords"][:6]), "key": key})))
     ids = [i["id"]["videoId"] for i in found.get("items", [])]
     return _video_details(ids, key)
