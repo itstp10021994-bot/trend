@@ -2,7 +2,8 @@ name: Cập nhật dữ liệu
 
 on:
   schedule:
-    - cron: "23 */3 * * *" # mỗi 3 giờ
+    # GitHub có thể trễ hoặc bỏ mốc, nên gọi mỗi 30 phút; bước "due" chỉ cho thu thập khi số liệu đã cũ.
+    - cron: "11,41 * * * *"
   workflow_dispatch:
   push:
     paths: ["collector/**", "site/**", ".github/workflows/update.yml"]
@@ -18,14 +19,25 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - id: due
+        name: Số liệu đã cũ gần 3 giờ chưa
+        run: |
+          at=$(jq -r .generated_at site/data/dashboard.json 2>/dev/null || true)
+          age=$(( $(date +%s) - $(date -d "${at:-1970-01-01}" +%s) ))
+          echo "Số liệu cũ $((age / 60)) phút"
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || [ "$age" -ge 9900 ]; then echo "run=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
+        if: steps.due.outputs.run
         with:
           python-version: "3.12"
       - run: python -m unittest discover -s tests
+        if: steps.due.outputs.run
       - run: python collector/collect.py
+        if: steps.due.outputs.run
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - name: Lưu lịch sử
+        if: steps.due.outputs.run
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
