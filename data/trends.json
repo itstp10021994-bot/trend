@@ -1,7 +1,7 @@
 {
  "current": [
   {
-   "at": "2026-12-23T10:30+07:00",
+   "at": "2026-12-23T10:40+07:00",
    "education": false,
    "news": [
     {
@@ -10,18 +10,18 @@
      "url": "https://laodong.vn/du-lich/cong-dong/ap-thap-chinh-thuc-thanh-bao-du-bao-vung-anh-huong-o-thai-binh-duong-1821428.html"
     }
    ],
-   "term": "bão",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "vùng áp thấp",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-23T10:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Lan Phương 'vẫn đang sắp xếp cuộc sống sau ly hôn'",
-     "url": "https://ngoisao.vnexpress.net/lan-phuong-van-dang-sap-xep-cuoc-song-sau-ly-hon-5158723.html"
+     "source": "Báo Tiền Phong",
+     "title": "Lan Phương khóc khi nhắc lại biến cố hôn nhân",
+     "url": "https://tienphong.vn/lan-phuong-khoc-khi-nhac-lai-bien-co-hon-nhan-post1905193.tpo"
     }
    ],
    "term": "quách ngọc ngoan",
@@ -67,8 +67,8 @@
     }
    ],
    "term": "phạm khánh phong lan",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
    "at": "2026-12-23T09:30+07:00",
