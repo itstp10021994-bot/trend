@@ -1,7 +1,7 @@
 {
  "current": [
   {
-   "at": "2026-12-23T10:40+07:00",
+   "at": "2026-12-23T10:50+07:00",
    "education": false,
    "news": [
     {
@@ -10,21 +10,35 @@
      "url": "https://laodong.vn/du-lich/cong-dong/ap-thap-chinh-thuc-thanh-bao-du-bao-vung-anh-huong-o-thai-binh-duong-1821428.html"
     }
    ],
-   "term": "vùng áp thấp",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "áp thấp nhiệt đới",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
    "at": "2026-12-23T10:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tiền Phong",
-     "title": "Lan Phương khóc khi nhắc lại biến cố hôn nhân",
-     "url": "https://tienphong.vn/lan-phuong-khoc-khi-nhac-lai-bien-co-hon-nhan-post1905193.tpo"
+     "source": "Thanh Niên",
+     "title": "Lan Phương bật khóc chia sẻ động lực vượt qua biến cố hôn nhân",
+     "url": "https://thanhnien.vn/lan-phuong-bat-khoc-chia-se-dong-luc-vuot-qua-bien-co-hon-nhan-185261222073202763.htm"
     }
    ],
    "term": "quách ngọc ngoan",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T10:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Khát khô, đói lả vì mắc kẹt trên máy bay Mỹ giữa băng tuyết",
+     "url": "https://vnexpress.net/khat-kho-doi-la-vi-mac-ket-tren-may-bay-my-giua-bang-tuyet-5158511.html"
+    }
+   ],
+   "term": "bão",
    "traffic": 200,
    "traffic_label": "200+"
   },
@@ -39,8 +53,8 @@
     }
    ],
    "term": "thanh tra",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-23T09:40+07:00",
@@ -104,8 +118,8 @@
    "news": [
     {
      "source": "VnExpress",
-     "title": "Chưa nhận nhà, nhiều người đã phải rao bán cắt lỗ",
-     "url": "https://vnexpress.net/chua-nhan-nha-nhieu-nguoi-da-phai-rao-ban-cat-lo-5158459.html"
+     "title": "Chủ nhà nổi giận vì giảm giá 300 triệu mà người mua vẫn đòi giảm thêm",
+     "url": "https://vnexpress.net/thi-truong-bat-dong-san-2026-gia-nha-dat-do-day-thi-truong-bat-dong-san-5159225.html"
     }
    ],
    "term": "nhà",
@@ -125,21 +139,149 @@
    "term": "clint eastwood",
    "traffic": 2000,
    "traffic_label": "2000+"
-  },
+  }
+ ],
+ "education": {},
+ "hcm": [
   {
-   "at": "2026-12-23T08:00+07:00",
+   "at": "2026-12-23T10:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott ngày 22.12: Power 6/55 và Max 3D Pro",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-vietlott-ngay-2212-power-655-va-max-3d-pro-1819796.ldo"
+     "source": "VnExpress",
+     "title": "Chủ nhà nổi giận vì giảm giá 300 triệu mà người mua vẫn đòi giảm thêm",
+     "url": "https://vnexpress.net/thi-truong-bat-dong-san-2026-gia-nha-dat-do-day-thi-truong-bat-dong-san-5159225.html"
     }
    ],
-   "term": "vietlott mega 6/45",
+   "term": "nhà",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-23T09:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Bà Phạm Khánh Phong Lan nhận nhiệm vụ mới",
+     "url": "https://dantri.com.vn/thoi-su/ba-pham-khanh-phong-lan-nhan-nhiem-vu-moi-20261222123937651.htm"
+    }
+   ],
+   "term": "phạm khánh phong lan",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-23T09:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CNN",
+     "title": "Live updates: Clint Eastwood dies at 96, Hollywood tributes pour in",
+     "url": "https://www.cnn.com/2026/12/22/entertainment/live-news/clint-eastwood-death"
+    }
+   ],
+   "term": "clint eastwood",
    "traffic": 1000,
    "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-23T07:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Vợ Văn Toàn tung ảnh ăn hỏi nét căng khoe nhan sắc ngọt ngào, khoảnh khắc với Hoà Minzy gây chú ý",
+     "url": "https://cafef.vn/vo-van-toan-tung-anh-an-hoi-net-cang-khoe-nhan-sac-ngot-ngao-khoanh-khac-voi-hoa-minzy-gay-chu-y-188261222111848624.chn"
+    }
+   ],
+   "term": "nguyễn văn toàn",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T07:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Nghệ An",
+     "title": "Hộ kinh doanh trước “giờ G” chốt sổ năm 2026: Dưới 1 tỷ đồng phải làm gì để không bị phạt?",
+     "url": "https://baonghean.vn/ho-kinh-doanh-truoc-gio-g-chot-so-nam-2026-duoi-1-ty-dong-phai-lam-gi-de-khong-bi-phat-10358554.html"
+    }
+   ],
+   "term": "thuế",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Trưởng đoàn tiết lộ hậu trường cuộc thanh tra 260 doanh nghiệp xăng dầu",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/truong-doan-tiet-lo-hau-truong-cuoc-thanh-tra-260-doanh-nghiep-xang-dau-c46a1821504.html"
+    }
+   ],
+   "term": "tin tức",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T06:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Cựu CSGT khai gì trong vụ không cứu nam sinh gặp nạn?",
+     "url": "https://vnexpress.net/cuu-csgt-khai-gi-trong-vu-khong-cuu-nam-sinh-gap-nan-5158878.html"
+    }
+   ],
+   "term": "tai nạn giao thông",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-23T06:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Không khí lạnh mạnh sắp tràn về, Hà Nội lại rét 9 độ",
+     "url": "https://vietnamnet.vn/khong-khi-lanh-manh-sap-tran-ve-ha-noi-lai-ret-9-do-2582468.html"
+    }
+   ],
+   "term": "thời tiết",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-23T06:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Dư nợ tín dụng đạt 21,49 triệu tỷ đồng, tăng vượt mục tiêu cả năm",
+     "url": "https://dantri.com.vn/kinh-doanh/du-no-tin-dung-dat-2149-trieu-ty-dong-tang-vuot-muc-tieu-ca-nam-20261223105450799.htm"
+    }
+   ],
+   "term": "ngân hàng",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-23T06:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "12 con giáp thứ Tư 23/12: Mùi có thể tiến xa, Tỵ nhìn nhận thực tế",
+     "url": "https://ngoisao.vnexpress.net/tu-vi-12-con-giap-thu-4-ngay-23-12-2026-5151069.html"
+    }
+   ],
+   "term": "lịch âm 2026",
+   "traffic": 100,
+   "traffic_label": "100+"
   }
- ],
- "education": {}
+ ]
 }
