@@ -39,15 +39,15 @@
   ],
   "tuyển sinh lớp 10": [
    "tuyển sinh lớp 10 năm học 2027 2028",
+   "tuyển sinh lớp 10 năm 2027 2028",
+   "tuyển sinh lớp 10 giữ nguyên 3 môn thi trong năm 2027 2028",
+   "tuyển sinh lớp 10 khánh hòa 2027 2028",
+   "tuyển sinh lớp 10 năm 2026 2027",
    "tuyển sinh lớp 10 năm học 2026-2027",
    "tuyển sinh lớp 10 phú thọ 2026",
    "tuyển sinh lớp 10 thi môn gì",
    "tuyển sinh lớp 10 hưng yên",
-   "tuyển sinh lớp 10 trần đại nghĩa 2026 2027",
-   "tuyển sinh lớp 10 nghệ an",
-   "tuyển sinh lớp 10 trường trần quốc tuấn quảng ngãi",
-   "tuyển sinh lớp 10 trường tạ quang bửu",
-   "tuyển sinh lớp 10 năm 2025"
+   "tuyển sinh lớp 10 trần đại nghĩa 2026 2027"
   ],
   "tuyển sinh lớp 6": [
    "tuyển sinh lớp 6 trường nguyễn tất thành",
@@ -90,42 +90,42 @@
    "dạy thêm khoa học tự nhiên 7"
   ],
   "lương giáo viên": [
-   "lương giáo viên mầm non bao nhiêu 1 tháng",
    "lương giáo viên nước ngoài dạy tiếng anh",
    "lương giáo viên hạng 3 bậc 1",
    "lương giáo viên tiếng anh mầm non",
-   "lương giáo viên mầm non hà nội",
    "lương giáo viên bây giờ là bao nhiêu",
    "lương giáo viên thcs bậc 1",
    "lương giáo viên mầm non hạng 3 bậc 1",
    "lương giáo viên tin học cấp 1",
-   "lương giáo viên trường nội trú"
+   "lương giáo viên trường nội trú",
+   "lương giáo viên cấp 2 hiện tại",
+   "lương giáo viên bậc 7"
   ]
  },
  "hoc-phi": {
   "học bổng": [
    "học bổng gachon",
+   "học bổng chính phủ 179 hcmus",
+   "học bổng hiệp định hungary 2027",
    "học bổng chính phủ hcmus",
    "học bổng 179",
+   "học bổng mitsubishi",
    "học bổng kocham",
-   "học bổng 179 hcmus",
-   "học bổng moe 2027",
-   "học bổng ueh k52",
-   "học bổng kkht ctu",
-   "học bổng thạc sĩ việt nam",
-   "học bổng 179 chính phủ"
+   "học bổng ulaw",
+   "học bổng hiệp định hungary",
+   "học bổng 179 hcmus"
   ],
   "học phí": [
    "học phí hcmute",
+   "học phí huit",
+   "học phí đại học ngoại thương 2026",
    "học phí y thái bình 2026",
-   "học phí trường th school",
    "học phí rmit hà nội",
    "học phí utt",
    "học phí cao đẳng kinh tế đối ngoại",
    "học phí sư phạm",
    "học phí trường đại học fpt",
-   "học phí vimaru",
-   "học phí mầm non vinschool 2026"
+   "học phí vimaru"
   ]
  },
  "nghe-nghiep": {
@@ -146,12 +146,12 @@
    "học nghề kỹ thuật ô tô",
    "học nghề quảng cáo",
    "học nghề chăm sóc da",
-   "học nghề điện ô tô ở đâu",
    "học nghề điện công nghiệp ở đâu",
    "học nghề marketing",
    "học nghề sửa ô tô ở đâu",
    "học nghề tóc nam",
-   "học nghề sửa máy lạnh"
+   "học nghề sửa máy lạnh",
+   "học nghề làm bánh kem"
   ]
  },
  "ngoai-ngu": {
@@ -172,12 +172,12 @@
    "ielts speaking",
    "ielts cambridge",
    "ielts reading test",
-   "ieltspeed",
    "ieltsprime",
    "ielts dictionary",
-   "ielts listening practice",
-   "ieltsonlinetests",
-   "ielts reading"
+   "ielts là gì",
+   "ielts online tests",
+   "ielts reading",
+   "ielts test"
   ]
  },
  "thi-cu": {
@@ -190,20 +190,20 @@
    "thi tốt nghiệp thpt thi bao nhiêu môn",
    "thi tốt nghiệp thpt bao nhiêu phút",
    "thi tốt nghiệp thpt gồm những môn gì",
-   "thi tốt nghiệp thpt điểm liệt là bao nhiêu",
-   "thi tốt nghiệp thpt năm 2024"
+   "thi tốt nghiệp thpt năm 2024",
+   "thi tốt nghiệp thpt 2021"
   ],
   "đánh giá năng lực": [
+   "đánh giá năng lực giáo viên",
    "đánh giá năng lực trong tiếng anh là gì",
    "đánh giá năng lực gồm bao nhiêu môn",
+   "đánh giá năng lực đợt 2",
    "đánh giá năng lực hocmai",
    "đánh giá năng lực tiếng trung",
    "đánh giá năng lực môn văn",
    "đánh giá năng lực tphcm 2026",
    "đánh giá năng lực đăng ký",
-   "đánh giá năng lực bao nhiêu phút",
-   "đánh giá năng lực chuyên biệt đại học sư phạm tphcm 2025",
-   "đánh giá năng lực tphcm là gì"
+   "đánh giá năng lực bao nhiêu phút"
   ]
  },
  "tphcm": {
@@ -233,18 +233,17 @@
  "tuyen-sinh": {
   "tuyển sinh": [
    "tuyển sinh lớp 10 năm học 2027 2028",
-   "tuyển sinh thpt 2027",
+   "tuyển sinh đại học công nghiệp hà nội 2027",
+   "tuyển sinh học viện tài chính 2027",
    "tuyển sinh năm nay thi mấy môn",
    "tuyển sinh 10 tphcm",
    "tuyển sinh 10 tphcm 2027",
-   "tuyển sinh quân đội 2027",
    "tuyển sinh chứng chỉ nghiệp vụ sư phạm đại học sư phạm tphcm",
+   "tuyển sinh lớp 10 năm 2027 thi mấy môn",
    "tuyển sinh lớp 10 2026 2027",
    "tuyển sinh 2027 thi mấy môn"
   ],
   "điểm chuẩn": [
-   "điểm chuẩn thpt hoàng cầu",
-   "điểm chuẩn ueh",
    "điểm chuẩn học viện bưu chính viễn thông 2026",
    "điểm chuẩn đại học y hải phòng 2026",
    "điểm chuẩn fpt",
@@ -252,7 +251,9 @@
    "điểm chuẩn haui 2025",
    "điểm chuẩn đại học công đoàn",
    "điểm chuẩn tdmu 2026",
-   "điểm chuẩn y hải phòng 2026"
+   "điểm chuẩn y hải phòng 2026",
+   "điểm chuẩn học viện kỹ thuật quân sự năm 2026",
+   "điểm chuẩn học viện toà án"
   ]
  }
 }
