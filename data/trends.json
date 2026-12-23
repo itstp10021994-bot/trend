@@ -1,144 +1,138 @@
 {
  "current": [
   {
-   "at": "2026-12-24T00:40+07:00",
+   "at": "2026-12-24T06:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "FIFA trao \"vũ khí” mới cho Barca, đối thủ đừng mơ cướp sao trẻ từ lò La Masia",
+     "url": "https://www.24h.com.vn/bong-da/fifa-trao-vu-khi-moi-cho-barca-doi-thu-dung-mo-cuop-sao-tre-tu-lo-la-masia-c48a1821436.html"
+    }
+   ],
+   "term": "câu lạc bộ bóng đá barcelona",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T05:50+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Man Utd cân nhắc chiêu mộ Ivan Toney",
-     "url": "https://vnexpress.net/man-utd-can-nhac-chieu-mo-ivan-toney-5159087.html"
+     "title": "Cha con 'vua rác' gốc Việt có thể đối mặt 90 năm tù",
+     "url": "https://vnexpress.net/cha-con-vua-rac-goc-viet-co-the-doi-mat-90-nam-tu-5159334.html"
     }
    ],
-   "term": "ivan toney",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-24T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thể Thao 247",
-     "title": "Ronaldo bất ngờ bị huyền thoại Al Nassr dội gáo nước lạnh về cột mốc 1000 bàn",
-     "url": "https://thethao247.vn/426-ronaldo-bat-ngo-bi-huyen-thoai-al-nassr-doi-gao-nuoc-lanh-ve-cot-moc-1000-ban-c2-d453036.html"
-    }
-   ],
-   "term": "al nasser",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-24T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Canlı Gaste",
-     "title": "CANLI | Galatasaray - Muş Menderesspor maçı kadro, diziliş, H2H canlı anlatım ve canlı skor - 23 Aralık 2026",
-     "url": "https://www.canligaste.com/canli-galatasaray-mus-menderesspor-maci-kadro-dizilis-h2h-canli-anlatim-ve-canli-skor-23-aralik-2026/978628/"
-    }
-   ],
-   "term": "galatasaray",
+   "term": "thị trưởng thành phố oakland",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-24T00:00+07:00",
+   "at": "2026-12-24T05:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "WVTM Channel 13",
-     "title": "Coroner seeks family of woman hit, killed on I-65 in Birmingham",
-     "url": "https://www.wvtm13.com/article/homeless-woman-hit-killed-i65-birmingham-crash/74783163"
+     "source": "VietnamBiz",
+     "title": "Lịch cúp điện Đồng Tháp ngày 24/12 và 25/12 không có địa phương nào bị mất điện dịp Giáng Sinh",
+     "url": "https://vietnambiz.vn/lich-cup-dien-dong-thap-ngay-2412-va-2512-khong-co-dia-phuong-nao-bi-mat-dien-dip-giang-sinh-20261222113427390.htm"
     }
    ],
-   "term": "al",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T23:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Lịch thi đấu bóng đá hôm nay 23/12",
-     "url": "https://vietnamnet.vn/lich-thi-dau-bong-da-moi-nhat-hom-nay-ngay-23-12-2026-2587498.html"
-    }
-   ],
-   "term": "bóng đá hôm nay",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T23:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Goal.com",
-     "title": "Video: Al-Nassr player makes Saudi Super Cup history with goal against Al-Ahli",
-     "url": "https://www.goal.com/en-in/news/video-al-nassr-player-makes-saudi-super-cup-history-with-goal-against-al-ahli/blt50cfb9ff834ae8e2"
-    }
-   ],
-   "term": "rakan al-ghamdi",
+   "term": "mất điện",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-23T22:20+07:00",
+   "at": "2026-12-24T05:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Al Ahli 1-2 Al Nassr: Ronaldo tỏa sáng",
-     "url": "https://znews.vn/al-ahli-1-2-al-nassr-ronaldo-toa-sang-post1705324.html"
+     "source": "Báo Dân trí",
+     "title": "Ngôi sao Brazil nhận xét thẳng thắn về cuộc sống ở Việt Nam",
+     "url": "https://dantri.com.vn/the-thao/ngoi-sao-brazil-nhan-xet-thang-than-ve-cuoc-song-o-viet-nam-20261223105628362.htm"
     }
    ],
-   "term": "al-ahli saudi đấu với al-nassr",
-   "traffic": 50000,
-   "traffic_label": "50000+"
-  },
-  {
-   "at": "2026-12-23T22:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Dezeen",
-     "title": "Populous unveils first new Saudi World Cup stadium",
-     "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/"
-    }
-   ],
-   "term": "al qadisiya – al-ahli saudi",
+   "term": "cầu thủ",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-23T21:30+07:00",
+   "at": "2026-12-24T05:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Quang Liêm thí xe, thắng Carlsen",
-     "url": "https://vnexpress.net/quang-liem-thi-xe-thang-carlsen-5159144.html"
+     "source": "CafeF",
+     "title": "Không phải Thái Lan hay Việt Nam, sầu riêng một quốc gia Đông Nam Á \"hot\" tại Trung Quốc: Nhập khẩu tăng 330% vẫn chưa đủ đáp ứng nhu cầu",
+     "url": "https://cafef.vn/khong-phai-thai-lan-hay-viet-nam-sau-rieng-mot-quoc-gia-dong-nam-a-hot-tai-trung-quoc-nhap-khau-tang-330-van-chua-du-dap-ung-nhu-cau-188261223234545751.chn"
     }
    ],
-   "term": "lê quang liêm",
+   "term": "vn",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-23T20:40+07:00",
+   "at": "2026-12-24T04:30+07:00",
+   "education": false,
+   "news": [],
+   "term": "tịch thu",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T04:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "VTVgo",
-     "title": "Căn nhà không mái che - Tập 33",
-     "url": "https://vtvgo.vn/watch/59I1"
+     "source": "Laodong.vn",
+     "title": "Nhiều MV, phim ca nhạc giang hồ của Jack, Hồ Quang Hiếu biến mất trên YouTube",
+     "url": "https://laodong.vn/van-hoa-giai-tri/nhieu-mv-phim-ca-nhac-giang-ho-cua-jack-ho-quang-hieu-bien-mat-tren-youtube-1821643.ldo"
     }
    ],
-   "term": "căn nhà không mái che tập 33",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "phim",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T02:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Anthropic",
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ],
+   "term": "claude ai",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T01:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Galatasaray vs Musspor, 00h30 ngày 24/12: Khác biệt đẳng cấp",
+     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-galatasaray-vs-musspor-00h30-ngay-24-12-khac-biet-dang-cap-5324532612.html"
+    }
+   ],
+   "term": "galatasaray vs",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T01:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Lịch thi đấu bóng đá hôm nay (24/12): Cúp QG Thổ Nhĩ Kỳ, VĐQG Thái Lan",
+     "url": "https://bongdaplus.vn/lich-thi-dau-bong-da/lich-thi-dau-bong-da-hom-nay-24-12-5335622612.html"
+    }
+   ],
+   "term": "cúp thổ nhĩ kỳ",
+   "traffic": 100,
+   "traffic_label": "100+"
   }
  ],
  "education": {
@@ -166,12 +160,12 @@
    "at": "2026-12-23T17:20+07:00",
    "education": true,
    "first_seen": "2026-12-23T18:27+07:00",
-   "last_seen": "2026-12-23T18:27+07:00",
+   "last_seen": "2026-12-24T06:31+07:00",
    "news": [
     {
      "source": "VnExpress",
-     "title": "Thi lớp 10 năm 2027 với ba môn",
-     "url": "https://vnexpress.net/thi-lop-10-nam-2027-voi-ba-mon-5153357.html"
+     "title": "Thi lớp 10 năm 2027 vẫn với ba môn",
+     "url": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
     }
    ],
    "places": [
@@ -180,17 +174,78 @@
    "term": "học sinh",
    "traffic": 500,
    "traffic_label": "500+"
+  },
+  "môn thi tuyển sinh lớp 10 năm 2027": {
+   "at": "2026-12-24T05:50+07:00",
+   "education": true,
+   "first_seen": "2026-12-24T06:31+07:00",
+   "last_seen": "2026-12-24T06:31+07:00",
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Thi lớp 10 năm 2027 vẫn với ba môn",
+     "url": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
+    }
+   ],
+   "places": [
+    "TP.HCM"
+   ],
+   "term": "môn thi tuyển sinh lớp 10 năm 2027",
+   "traffic": 200,
+   "traffic_label": "200+"
   }
  },
  "hcm": [
+  {
+   "at": "2026-12-24T06:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Không khí lạnh mạnh tràn về vào đêm Giáng sinh",
+     "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-vao-dem-giang-sinh-20261223204922685.htm"
+    }
+   ],
+   "term": "giáng sinh",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-24T05:50+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Thi lớp 10 năm 2027 vẫn với ba môn",
+     "url": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
+    }
+   ],
+   "term": "môn thi tuyển sinh lớp 10 năm 2027",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T05:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số miền Nam hôm nay 21.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-hom-nay-2112-1820630.ldo"
+    }
+   ],
+   "term": "xổ số thứ năm hàng tuần",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
   {
    "at": "2026-12-23T22:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Al Ahli 1-3 Al Nassr: Ronaldo tỏa sáng",
-     "url": "https://znews.vn/al-ahli-1-3-al-nassr-ronaldo-toa-sang-post1705324.html"
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Al Ahli - Al Nassr: Ronaldo đoạt danh hiệu thứ 38 (Siêu cúp Saudi Arabia)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-ahli-al-nassr-loi-the-mong-manh-sieu-cup-saudi-arabia-c48a1821669.html"
     }
    ],
    "term": "al-ahli saudi đấu với al-nassr",
@@ -226,27 +281,13 @@
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-23T18:50+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Địa phương đầu tiên công bố môn thi thứ 3 vào lớp 10 năm 2027",
-     "url": "https://dantri.com.vn/giao-duc/dia-phuong-dau-tien-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261223191128724.htm"
-    }
-   ],
-   "term": "bộ giáo dục và đào tạo",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
    "at": "2026-12-23T18:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Diễn viên Song Hye Kyo và những cảnh nóng táo bạo nhất sự nghiệp",
-     "url": "https://vietnamnet.vn/dien-vien-song-hye-kyo-va-nhung-canh-nong-tao-bao-nhat-su-nghiep-2587449.html"
+     "source": "Báo Dân trí",
+     "title": "Huyền Lizzie và 4 nữ diễn viên phim VTV gây sốt màn ảnh nhỏ năm 2026",
+     "url": "https://dantri.com.vn/giai-tri/huyen-lizzie-va-4-nu-dien-vien-phim-vtv-gay-sot-man-anh-nho-nam-2026-20261223171458285.htm"
     }
    ],
    "term": "diễn viên",
@@ -268,20 +309,6 @@
    "traffic_label": "20000+"
   },
   {
-   "at": "2026-12-23T18:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Nam hôm nay ngày 23/12/2026: XSMN thứ Tư 23/12",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-23-12-2026-xsmn-thu-tu-23-12-2587613.html"
-    }
-   ],
-   "term": "xsmn 23/12/2026",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
    "at": "2026-12-23T16:40+07:00",
    "education": false,
    "news": [
@@ -294,20 +321,6 @@
    "term": "xổ số miền nam",
    "traffic": 10000,
    "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-23T15:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Chi tiết đợt không khí lạnh có cường độ mạnh tràn xuống nước ta đêm nay",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/chi-tiet-dot-khong-khi-lanh-co-cuong-do-manh-tran-xuong-nuoc-ta-dem-nay-c46a1821650.html"
-    }
-   ],
-   "term": "đợt lạnh",
-   "traffic": 5000,
-   "traffic_label": "5000+"
   },
   {
    "at": "2026-12-23T13:30+07:00",
