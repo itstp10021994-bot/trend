@@ -1,43 +1,43 @@
 {
  "google_news": {
-  "detail": "648 tin mới, 58/58 khoảng thời gian, 2 truy vấn vẫn chạm trần 100 tin",
-  "last_success": "2026-12-23T08:20+07:00",
+  "detail": "8 tin mới, 20/20 khoảng thời gian, 2 truy vấn vẫn chạm trần 100 tin",
+  "last_success": "2026-12-23T08:23+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_suggest": {
   "detail": "20 từ gốc",
-  "last_success": "2026-12-23T08:20+07:00",
+  "last_success": "2026-12-23T08:23+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_trends": {
   "detail": "10 xu hướng, 0 về giáo dục",
-  "last_success": "2026-12-23T08:20+07:00",
+  "last_success": "2026-12-23T08:23+07:00",
   "ok": true,
   "state": "ok"
  },
  "press:Dân trí": {
-  "detail": "URLError",
-  "last_success": "2026-12-23T05:33+07:00",
-  "ok": false,
-  "state": "error"
+  "detail": "100 tin trong RSS, 0 tin mới",
+  "last_success": "2026-12-23T08:23+07:00",
+  "ok": true,
+  "state": "ok"
  },
  "press:Thanh Niên": {
-  "detail": "URLError",
-  "last_success": "2026-12-23T05:33+07:00",
-  "ok": false,
-  "state": "error"
+  "detail": "50 tin trong RSS, 7 tin mới",
+  "last_success": "2026-12-23T08:23+07:00",
+  "ok": true,
+  "state": "ok"
  },
  "press:VnExpress": {
-  "detail": "60 tin trong RSS, 1 tin mới",
-  "last_success": "2026-12-23T08:20+07:00",
+  "detail": "60 tin trong RSS, 0 tin mới",
+  "last_success": "2026-12-23T08:23+07:00",
   "ok": true,
   "state": "ok"
  },
  "wikipedia": {
   "detail": "21 bài được tải, đang có 21/21 bài",
-  "last_success": "2026-12-23T08:20+07:00",
+  "last_success": "2026-12-23T08:23+07:00",
   "ok": true,
   "state": "ok"
  },
