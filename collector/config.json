@@ -3,6 +3,10 @@
   "news_backfill_window_days": 3,
   "keep_days": 180,
   "topics": [
+    {"id": "dau-cap", "name": "Tuyển sinh đầu cấp", "keywords": ["tuyển sinh đầu cấp", "tuyển sinh lớp 1", "tuyển sinh lớp 6", "tuyển sinh lớp 10", "vào lớp 1", "vào lớp 6", "trường tư thục", "trường ngoài công lập", "trường quốc tế", "nội trú", "bán trú"],
+     "wiki": ["Trường tư thục", "Trường nội trú"]},
+    {"id": "tphcm", "name": "Trường học TP.HCM & Tân Phú", "keywords": ["sở gd-đt tp.hcm", "sở gd&đt tp.hcm", "giáo dục tp.hcm", "học sinh tp.hcm", "trường học tp.hcm", "lớp 10 tp.hcm", "quận tân phú", "phường tân phú", "thpt tân phú"],
+     "wiki": []},
     {"id": "thi-cu", "name": "Thi cử", "keywords": ["thi tốt nghiệp", "đánh giá năng lực", "đánh giá tư duy", "thi lớp 10", "vào lớp 10", "học sinh giỏi", "đề thi", "thi thử", "kỳ thi"],
      "wiki": ["Kỳ thi tốt nghiệp trung học phổ thông", "Kỳ thi Trung học phổ thông Quốc gia (Việt Nam)", "Olympic Toán học Quốc tế"]},
     {"id": "tuyen-sinh", "name": "Tuyển sinh đại học", "keywords": ["tuyển sinh", "điểm chuẩn", "xét tuyển", "xét học bạ", "nguyện vọng", "tổ hợp môn", "điểm sàn", "nhập học", "ngành học"],
@@ -21,13 +25,14 @@
      "wiki": ["Hướng nghiệp", "Kỹ năng sống"]}
   ],
   "edu_context": ["giáo dục", "học sinh", "sinh viên", "đại học", "trường học", "nhà trường", "tiểu học", "thcs", "thpt", "mầm non", "phụ huynh", "đào tạo", "lớp học", "giảng viên", "thủ khoa"],
-  "needs_edu_context": ["trí tuệ nhân tạo", "chatgpt", "chuyển đổi số", "thực tập", "nguyện vọng", "tiếng nhật", "tiếng hàn", "tiếng trung", "khoản thu", "kỳ thi"],
+  "needs_edu_context": ["trí tuệ nhân tạo", "chatgpt", "chuyển đổi số", "thực tập", "nguyện vọng", "tiếng nhật", "tiếng hàn", "tiếng trung", "khoản thu", "kỳ thi", "nội trú", "bán trú", "quận tân phú", "phường tân phú"],
   "press_feeds": [
     {"name": "VnExpress", "url": "https://vnexpress.net/rss/giao-duc.rss"},
     {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/giao-duc.rss"},
     {"name": "Dân trí", "url": "https://dantri.com.vn/rss/giao-duc.rss"}
   ],
   "suggest_seeds": {
+    "dau-cap": ["tuyển sinh lớp 10", "tuyển sinh lớp 6", "trường nội trú"], "tphcm": ["trường tư thục tphcm", "trường thpt tân phú"],
     "thi-cu": ["thi tốt nghiệp thpt", "đánh giá năng lực"], "tuyen-sinh": ["điểm chuẩn", "tuyển sinh"],
     "hoc-phi": ["học phí", "học bổng"], "ngoai-ngu": ["ielts", "học tiếng anh"], "du-hoc": ["du học"],
     "giao-vien": ["lương giáo viên", "dạy thêm"], "cong-nghe": ["học online", "ai trong giáo dục"], "nghe-nghiep": ["học nghề", "hướng nghiệp"]

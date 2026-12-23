@@ -4,9 +4,9 @@
    "ai trong giáo dục việt nam",
    "ai trong giáo dục đại học",
    "ai trong giáo dục là gì",
+   "ai trong giáo dục đại học việt nam",
    "ai trong giáo dục mầm non",
    "ai trong giáo dục pdf",
-   "ai trong giáo dục đại học việt nam",
    "ai trong giáo dục nhằm giảm thiểu điều gì",
    "ai trong giáo dục học sinh",
    "ai trong giáo dục học sinh trường học"
@@ -21,6 +21,41 @@
    "học online toán",
    "học online lớp 3",
    "học online đại học đồng tháp"
+  ]
+ },
+ "dau-cap": {
+  "trường nội trú": [
+   "trường nội trú là gì",
+   "trường nội trú tiếng anh là gì",
+   "trường nội trú nguyễn khuyến",
+   "trường nội trú nguyễn khuyến thành phố hồ chí minh",
+   "trường nội trú tphcm",
+   "trường nội trú tỉnh lào cai",
+   "trường nội trú cấp 2 ở hà nội",
+   "trường nội trú mường khương lào cai",
+   "trường nội trú tây nguyên"
+  ],
+  "tuyển sinh lớp 10": [
+   "tuyển sinh lớp 10 năm 2027",
+   "tuyển sinh lớp 10 trường thpt chuyên trần đại nghĩa",
+   "tuyển sinh lớp 10 năm 2027 thi mấy môn",
+   "tuyển sinh lớp 10 năm 2026 tphcm",
+   "tuyển sinh lớp 10 khánh hòa 2026 2027",
+   "tuyển sinh lớp 10 năm 2027 tphcm",
+   "tuyển sinh lớp 10 tphcm",
+   "tuyển sinh lớp 10 2026",
+   "tuyển sinh lớp 10 thi mấy môn"
+  ],
+  "tuyển sinh lớp 6": [
+   "tuyển sinh lớp 6 trần đại nghĩa 2026 2027",
+   "tuyển sinh lớp 6 trường nguyễn khuyến tphcm",
+   "tuyển sinh lớp 6 trường chất lượng cao hoàng mai",
+   "tuyển sinh lớp 6 trường lê quý đôn quận 3",
+   "tuyển sinh lớp 6 trường thực hành sài gòn 2026 2027",
+   "tuyển sinh lớp 6 trường lê quý đôn cầu giấy",
+   "tuyển sinh lớp 6 ngôi sao hà nội",
+   "tuyển sinh lớp 6 nguyễn siêu",
+   "tuyển sinh lớp 6 trường nguyễn hữu thọ quận 7"
   ]
  },
  "du-hoc": {
@@ -43,10 +78,10 @@
    "dạy thêm toán 7 kết nối tri thức",
    "dạy thêm toán 6",
    "dạy thêm toán 6 kết nối tri thức",
-   "dạy thêm toán 8",
-   "dạy thêm toán 8 kết nối tri thức",
    "dạy thêm tiếng anh",
-   "dạy thêm toán 9 kết nối tri thức"
+   "dạy thêm toán 8 kết nối tri thức",
+   "dạy thêm toán 9 kết nối tri thức",
+   "dạy thêm toán 8"
   ],
   "lương giáo viên": [
    "lương giáo viên 2026",
@@ -63,10 +98,10 @@
  "hoc-phi": {
   "học bổng": [
    "học bổng chính phủ",
-   "học bổng 179",
    "học bổng stem",
-   "học bổng ueh",
+   "học bổng 179",
    "học bổng nghị định 179",
+   "học bổng ueh",
    "học bổng stem chính phủ",
    "học bổng ctu",
    "học bổng là gì",
@@ -118,7 +153,7 @@
    "học tiếng anh cho người mất gốc",
    "học tiếng anh lớp 3",
    "học tiếng anh cho người mới bắt đầu",
-   "học tiếng anh online miễn phí"
+   "học tiếng anh lớp 2"
   ],
   "ielts": [
    "ielts mate",
@@ -156,6 +191,30 @@
    "đánh giá năng lực 2026"
   ]
  },
+ "tphcm": {
+  "trường thpt tân phú": [
+   "trường thpt tân phú đồng nai",
+   "trường thpt tân phú trung",
+   "trường thpt tân phú điểm chuẩn",
+   "trường thpt tân phú đồng nai điểm chuẩn",
+   "trường thpt tân phú tphcm",
+   "trường thpt tân phú cần thơ",
+   "trường thpt tân phú hậu giang",
+   "trường thpt tân phú trung đồng tháp",
+   "trường thpt tân phú ở đâu"
+  ],
+  "trường tư thục tphcm": [
+   "trường tư thục tphcm tuyển dụng",
+   "trường thpt tư thục tphcm",
+   "top trường tư thục tphcm",
+   "trường ptth tư thục tphcm",
+   "các trường tư thục tphcm",
+   "trường thpt tư thục tphcm tuyển dụng",
+   "trường đh tư thục tphcm",
+   "top trường tư thục tphcm đại học",
+   "trường tư thục nguyễn khuyến tphcm"
+  ]
+ },
  "tuyen-sinh": {
   "tuyển sinh": [
    "tuyển sinh 247",
@@ -177,7 +236,8 @@
    "điểm chuẩn neu 2026",
    "điểm chuẩn bách khoa",
    "điểm chuẩn ueh",
-   "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm"
+   "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm",
+   "điểm chuẩn bách khoa 2026"
   ]
  }
 }
