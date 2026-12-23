@@ -54,6 +54,7 @@ class Run:
         feeds = {"press:" + f["name"] for f in config["press_feeds"]}
         self.status = {k: v for k, v in load("status.json", {}).items() if not k.startswith("press:") or k in feeds}
         self.articles = load_articles()
+        self.videos = load("videos.json", {})
 
     def record(self, sid, ok, detail, state=None):
         prev = self.status.get(sid, {})
@@ -197,20 +198,63 @@ class Run:
         save("suggestions.json", store)
         self.record("google_suggest", ok > 0, f"{ok} từ gốc" if ok else err)
 
-    def youtube(self):
+    def add_videos(self, videos):
+        """Gộp vào kho video chung; chỉ giữ video có từ khoá trong tiêu đề, luôn lấy lượt xem mới nhất."""
+        n = 0
+        for v in videos:
+            if is_vietnamese(v["title"]) and self.cls.match(v["title"])[0]:
+                self.videos[v["id"]] = v
+                n += 1
+        return n
+
+    def youtube_channels(self):
+        ok = found = 0
+        failed = []
+        for name, cid in self.cfg["youtube_channels"].items():
+            try:
+                found += self.add_videos(sources.youtube_channel(cid))
+                ok += 1
+            except Exception as e:
+                failed.append(f"{name} ({error_text(e)})")
+        detail = f"{ok} kênh, {found} video về giáo dục"
+        self.record("youtube_channels", ok > 0, detail + ("; lỗi: " + ", ".join(failed) if failed else ""))
+
+    def youtube_search(self):
         key = os.environ.get("YOUTUBE_API_KEY", "").strip()
         if not key:
-            return self.record("youtube", False, "Chưa có khoá YOUTUBE_API_KEY", "needs_key")
-        store, err = load("youtube.json", {}), ""
-        ok = 0
+            return self.record("youtube", False, "Chưa có khóa YOUTUBE_API_KEY", "needs_key")
+        last = self.status.get("youtube", {}).get("last_success")
+        # Google giới hạn số lượt tìm mỗi ngày: chỉ tìm lại sau 6 giờ.
+        if last and self.now - datetime.fromisoformat(last) < timedelta(hours=5, minutes=30):
+            return
+        ok, found, err = 0, 0, ""
         for t in self.cfg["topics"]:
             try:
-                store[t["id"]] = sources.youtube(t, key)
+                found += self.add_videos(sources.youtube_search(t, key))
                 ok += 1
             except Exception as e:
                 err = error_text(e)
-        save("youtube.json", store)
-        self.record("youtube", ok > 0, f"{ok} chủ đề" + (f", lỗi {err}" if err else ""))
+        self.record("youtube", ok > 0, f"{ok} chủ đề, {found} video" + (f", lỗi {err}" if err else ""))
+
+    def app_store(self):
+        try:
+            apps = sources.app_store()
+        except Exception as e:
+            return self.record("app_store", False, error_text(e))
+        store = load("apps.json", {"ranks": {}})
+        store["current"] = apps
+        store["ranks"][str(self.today)] = {a["id"]: a["rank"] for a in apps}
+        cutoff = str(self.today - timedelta(days=self.cfg["keep_days"]))
+        store["ranks"] = {d: r for d, r in store["ranks"].items() if d >= cutoff}
+        save("apps.json", store)
+        self.record("app_store", bool(apps), f"{len(apps)} ứng dụng")
+
+    def build_apps(self):
+        """Hạng hiện tại, kèm hạng 7 ngày trước nếu đã theo dõi đủ lâu."""
+        store = load("apps.json", {"ranks": {}, "current": []})
+        old = store["ranks"].get(str(self.today - timedelta(days=7)))
+        return [{**a, "rank_7d": old.get(a["id"]) if old else None, "new": bool(old) and a["id"] not in old}
+                for a in store["current"]]
 
     def finish(self):
         cutoff = str(self.today - timedelta(days=self.cfg["keep_days"]))
@@ -221,6 +265,9 @@ class Run:
             if a["at"][:10] < recent:
                 a.pop("url", None)
         save_articles(self.articles)
+        old = str(self.today - timedelta(days=60))
+        self.videos = {k: v for k, v in self.videos.items() if v["at"][:10] >= old}
+        save("videos.json", self.videos)
         save("status.json", self.status)
         OUT.write_text(json.dumps(self.build(), ensure_ascii=False, separators=(",", ":")), "utf-8")
 
@@ -258,6 +305,11 @@ class Run:
         sparse = lambda table: {s: sorted(c.items()) for s, c in
                                 sorted(table.items(), key=lambda x: -x[1].total())[:40]}
         wiki, trends = load("wikipedia.json", {}), load("trends.json", {"current": [], "education": {}})
+        videos = defaultdict(list)
+        for v in self.videos.values():
+            for t in self.cls.match(v["title"])[0]:
+                videos[t].append({"title": v["title"], "channel": v["channel"], "at": v["at"], "views": v["views"],
+                                  "url": "https://www.youtube.com/watch?v=" + v["id"]})
         topics = []
         for t in self.cfg["topics"]:
             arts = {n: [wiki[n]["views"].get(d, 0) if d <= wiki[n]["through"] else None for d in days]
@@ -265,11 +317,11 @@ class Run:
             topics.append({"id": t["id"], "name": t["name"], "news": topic_news[t["id"]], "wiki": arts,
                            "publishers": sparse(pub_topic[t["id"]]),
                            "suggestions": load("suggestions.json", {}).get(t["id"], {}),
-                           "videos": sorted(load("youtube.json", {}).get(t["id"], []), key=lambda v: -v["views"])[:8]})
+                           "videos": sorted(videos[t["id"]], key=lambda v: -v["views"])[:60]})
         return {"generated_at": self.now.isoformat(timespec="seconds"), "days": days,
                 "news_from": windows.get("first"), "news_total": total, "topics": topics,
                 "keywords": [{"term": k, "topic": kw_topic[k], "news": v} for k, v in kw_news.items()],
-                "publishers": sparse(publishers), "articles": listed,
+                "publishers": sparse(publishers), "articles": listed, "apps": self.build_apps(),
                 "trends": {"current": trends["current"],
                            "education": sorted(trends["education"].values(), key=lambda x: x["last_seen"], reverse=True)},
                 "status": self.status}
@@ -281,7 +333,8 @@ def main():
     run = Run(json.loads((Path(__file__).parent / "config.json").read_text("utf-8")), datetime.now(VN))
     with ThreadPoolExecutor(1) as background:
         wiki = background.submit(run.wikipedia)
-        for step in (run.trends, run.press, run.google_news, run.suggest, run.youtube):
+        for step in (run.trends, run.press, run.google_news, run.suggest, run.app_store,
+                     run.youtube_channels, run.youtube_search):
             step()
         wiki.result()
     if not any(s["ok"] for s in run.status.values()):

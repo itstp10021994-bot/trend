@@ -49,6 +49,20 @@ class ParseTest(unittest.TestCase):
         t, = sources.parse_trends(xml)
         self.assertEqual((t["traffic"], t["news"][0]["title"]), (2000, "Tin"))
 
+    def test_youtube_channel(self):
+        xml = """<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015"
+        xmlns:media="http://search.yahoo.com/mrss/"><entry><yt:videoId>abc</yt:videoId><title>Đề thi</title>
+        <author><name>Kênh A</name></author><published>2026-12-21T20:00:00+00:00</published><media:group>
+        <media:community><media:statistics views="1234"/></media:community></media:group></entry></feed>"""
+        v, = sources.parse_channel(xml)
+        self.assertEqual((v["id"], v["channel"], v["views"], v["at"]),
+                         ("abc", "Kênh A", 1234, "2026-12-22T03:00+07:00"))
+
+    def test_app_store(self):
+        raw = json.dumps({"feed": {"entry": [{"im:name": {"label": "App"}, "im:artist": {"label": "Dev"},
+              "link": {"attributes": {"href": "https://x"}}, "id": {"attributes": {"im:id": "9"}}}]}})
+        self.assertEqual(sources.parse_apps(raw)[0]["rank"], 1)
+
     def test_google_news_splits_when_capped(self):
         from datetime import date
         from unittest import mock

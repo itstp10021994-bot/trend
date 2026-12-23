@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xu hướng giáo dục Việt Nam</title>
-<meta name="description" content="Mọi người đang quan tâm điều gì về giáo dục: tổng hợp tự động từ Google Trends, Google News, báo chí, Wikipedia và YouTube.">
+<meta name="description" content="Mọi người đang quan tâm điều gì về giáo dục: tổng hợp tự động từ Google Trends, Google News, báo chí, YouTube, App Store và Wikipedia.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23257de0'/><path d='M7 21l6-6 4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="stylesheet" href="style.css">
 <script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
@@ -23,7 +23,11 @@
   <section id="kpis" class="kpis" aria-label="Số liệu chính"></section>
   <div class="grid two">
     <section class="card" id="newsChart"></section>
-    <section class="card" id="wikiChart"></section>
+    <section class="card">
+      <h2>Video YouTube được xem nhiều</h2>
+      <p class="sub">Đăng trong khoảng thời gian đã chọn, xếp theo tổng lượt xem</p>
+      <div id="videos"></div>
+    </section>
   </div>
   <section class="card">
     <h2>So sánh các chủ đề</h2>
@@ -54,11 +58,14 @@
       <div id="publishers"></div>
     </section>
   </div>
-  <section class="card" id="videoCard" hidden>
-    <h2>Video YouTube nổi bật</h2>
-    <p class="sub">Đăng trong 7 ngày trước lần cập nhật gần nhất, xếp theo lượt xem</p>
-    <div id="videos"></div>
-  </section>
+  <div class="grid two">
+    <section class="card">
+      <h2>Ứng dụng học tập được tải nhiều</h2>
+      <p class="sub">Bảng xếp hạng miễn phí mục Giáo dục, App Store Việt Nam. Không theo bộ lọc.</p>
+      <div id="apps"></div>
+    </section>
+    <section class="card" id="wikiChart"></section>
+  </div>
   <section class="card">
     <div class="row"><h2>Bài viết mới nhất</h2><input id="search" type="search" placeholder="Tìm trong tiêu đề" aria-label="Tìm trong tiêu đề bài viết"></div>
     <div id="articles"></div>
@@ -72,7 +79,8 @@
       <li>Một bài báo được tính vào chủ đề khi tiêu đề có từ khóa của chủ đề đó. Một bài có thể thuộc nhiều chủ đề, nhưng tổng số chỉ tính một lần. Tin trùng tiêu đề đã được gộp.</li>
       <li>Google News trả tối đa 100 tin cho mỗi truy vấn. Bộ thu thập tự chia nhỏ truy vấn khi chạm trần, nhưng Google vẫn có thể không trả hết mọi bài. Hãy đọc số bài như mẫu so sánh, không phải tổng tuyệt đối. Những ngày trước khi bắt đầu theo dõi được tải bù một lần, còn ngày mới được tải nhiều lần, nên mức tăng trong 1–2 tháng đầu có thể cao hơn thực tế.</li>
       <li>Số bài báo đo mức độ đưa tin, lượt xem Wikipedia đo mức độ tra cứu. Hai số này không cộng với nhau.</li>
-      <li>Facebook và TikTok không có API công khai miễn phí để đo xu hướng, nên chưa có trong bảng này.</li>
+      <li>YouTube gồm các kênh báo chí và giáo dục đang theo dõi, không phải toàn bộ YouTube. Chỉ tính video có từ khóa trong tiêu đề.</li>
+      <li>Facebook, TikTok và Zalo không mở dữ liệu xu hướng công khai cho đơn vị tại Việt Nam, nên chưa có trong bảng này.</li>
     </ul>
   </section>
 </main>

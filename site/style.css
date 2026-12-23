@@ -55,3 +55,4 @@ details{margin-top:12px;font-size:13px}summary{cursor:pointer;color:var(--ink2)}
 @media (max-width:900px){.two,.wide{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.top,main{padding-inline:14px}.card,.kpi{padding:15px}.kpis{gap:10px}.kpi b{font-size:24px}.kpi b.txt{font-size:16px;line-height:1.5}fieldset label{padding:6px 10px}.opt{display:none}}
 @media (max-width:900px){.topics{min-width:700px}.topics td:first-child,.topics .link{white-space:nowrap}#sources{min-width:640px}}
+.item a,.item .meta{overflow-wrap:anywhere}

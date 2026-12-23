@@ -143,19 +143,51 @@ def google_suggest(seed):
     return [s for s in json.loads(fetch(url).decode("utf-8"))[1] if s != seed]
 
 
-def youtube(topic, key, days=7):
-    """Video tiếng Việt nhiều lượt xem nhất đăng trong `days` ngày qua (YouTube Data API v3)."""
+def parse_channel(xml):
+    """Feed Atom công khai của một kênh YouTube: 15 video mới nhất kèm lượt xem."""
+    out = []
+    for e in ET.fromstring(xml).iter("{http://www.w3.org/2005/Atom}entry"):
+        views = next((int(s.get("views", 0)) for s in e.iter() if _local(s) == "statistics"), 0)
+        author = next((_child(a, "name") for a in e if _local(a) == "author"), "")
+        out.append({"id": _child(e, "videoId"), "title": _child(e, "title"), "channel": author,
+                    "at": _vn(_child(e, "published")), "views": views})
+    return [v for v in out if v["id"]]
+
+
+def youtube_channel(channel_id):
+    return parse_channel(fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + channel_id))
+
+
+def _vn(iso):
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(VN).isoformat(timespec="minutes")
+
+
+def parse_apps(raw):
+    out = []
+    for i, e in enumerate(json.loads(raw)["feed"].get("entry", []), 1):
+        link = e["link"][0] if isinstance(e["link"], list) else e["link"]
+        out.append({"rank": i, "id": e["id"]["attributes"]["im:id"], "name": e["im:name"]["label"],
+                    "developer": e["im:artist"]["label"], "url": link["attributes"]["href"]})
+    return out
+
+
+def app_store():
+    """Ứng dụng miễn phí được tải nhiều nhất mục Giáo dục (6017), App Store Việt Nam."""
+    return parse_apps(fetch("https://itunes.apple.com/vn/rss/topfreeapplications/limit=50/genre=6017/json"))
+
+
+def youtube_search(topic, key, days=30):
+    """Video nhiều lượt xem nhất về chủ đề, đăng trong `days` ngày qua (YouTube Data API v3)."""
     base = "https://www.googleapis.com/youtube/v3/"
     after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    q = "|".join(topic["keywords"][:5])
     found = json.loads(fetch(base + "search?" + urllib.parse.urlencode({
-        "part": "id", "type": "video", "order": "viewCount", "maxResults": 25, "regionCode": "VN",
-        "relevanceLanguage": "vi", "publishedAfter": after, "q": q, "key": key})))
+        "part": "id", "type": "video", "order": "viewCount", "maxResults": 50, "regionCode": "VN",
+        "relevanceLanguage": "vi", "publishedAfter": after, "q": "|".join(topic["keywords"][:6]), "key": key})))
     ids = [i["id"]["videoId"] for i in found.get("items", [])]
     if not ids:
         return []
     detail = json.loads(fetch(base + "videos?" + urllib.parse.urlencode(
         {"part": "snippet,statistics", "id": ",".join(ids), "key": key})))
-    return [{"title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
-             "url": "https://www.youtube.com/watch?v=" + v["id"], "at": v["snippet"]["publishedAt"],
-             "views": int(v["statistics"].get("viewCount", 0))} for v in detail.get("items", [])]
+    return [{"id": v["id"], "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
+             "at": _vn(v["snippet"]["publishedAt"]), "views": int(v["statistics"].get("viewCount", 0))}
+            for v in detail.get("items", [])]

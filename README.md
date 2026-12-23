@@ -9,11 +9,13 @@ Dashboard tổng hợp tự động những gì mọi người quan tâm về gi
 | Google Trends (RSS, Việt Nam) | Từ khóa đang được tìm nhiều | Không |
 | Google News (RSS) | Số bài báo theo chủ đề và từ khóa | Không |
 | RSS giáo dục của VnExpress, Thanh Niên, Dân trí | Tin mới | Không |
+| Kênh YouTube báo chí, giáo dục (feed công khai) | Lượt xem video về giáo dục | Không |
+| App Store Việt Nam, mục Giáo dục | Ứng dụng học tập được tải nhiều | Không |
 | Wikimedia Pageviews API | Lượt tra cứu Wikipedia tiếng Việt | Không |
 | Gợi ý tìm kiếm Google (không có tài liệu chính thức) | Câu mọi người hay tìm | Không |
-| YouTube Data API v3 | Video nhiều lượt xem | Có, miễn phí |
+| YouTube Data API v3 | Video nhiều lượt xem trên toàn YouTube, ngoài các kênh theo dõi | Có, miễn phí |
 
-Facebook và TikTok không có API công khai miễn phí để đo xu hướng, nên chưa được hỗ trợ.
+Facebook, TikTok và Zalo không mở dữ liệu xu hướng công khai cho đơn vị tại Việt Nam, nên chưa được hỗ trợ. Thêm kênh YouTube ở `youtube_channels` trong `collector/config.json`.
 
 ## Bật tự động cập nhật
 

@@ -1,6 +1,20 @@
 {
  "current": [
   {
+   "at": "2026-12-23T09:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The New York Times",
+     "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    }
+   ],
+   "term": "clint eastwood",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
    "at": "2026-12-23T08:00+07:00",
    "education": false,
    "news": [
@@ -11,8 +25,8 @@
     }
    ],
    "term": "vietlott mega 6/45",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-23T07:30+07:00",
@@ -25,6 +39,20 @@
     }
    ],
    "term": "피의자",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T07:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Ông Bùi Tá Hoàng Vũ làm Giám đốc Sở Văn hóa, Thể thao và Du lịch TP.HCM",
+     "url": "https://tuoitre.vn/ong-bui-ta-hoang-vu-lam-giam-doc-so-van-hoa-the-thao-va-du-lich-tphcm-100261222225514429.htm"
+    }
+   ],
+   "term": "báo thanh niên",
    "traffic": 100,
    "traffic_label": "100+"
   },
@@ -33,14 +61,14 @@
    "education": false,
    "news": [
     {
-     "source": "Báo Thanh Niên",
-     "title": "Lịch âm hôm nay 22.12.2026: Ngày Canh Ngọ, tháng Canh Tý, năm Bính Ngọ",
-     "url": "https://thanhnien.vn/lich-am-hom-nay-22122026-ngay-canh-ngo-thang-canh-ty-nam-binh-ngo-18526122111434617.htm"
+     "source": "VnExpress",
+     "title": "12 con giáp thứ Tư 23/12: Mùi có thể tiến xa, Tỵ nhìn nhận thực tế",
+     "url": "https://ngoisao.vnexpress.net/tu-vi-12-con-giap-thu-4-ngay-23-12-2026-5151069.html"
     }
    ],
    "term": "lịch âm",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
    "at": "2026-12-23T06:50+07:00",
@@ -89,51 +117,23 @@
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Tử vi 12 con giáp hôm nay 23/12: Mão bình yên, Tị hài hòa",
-     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-23-12-mao-binh-yen-ti-hai-hoa-c64a1821359.html"
+     "source": "CafeF",
+     "title": "Tập đoàn dệt may lớn nhất Việt Nam ước lãi kỷ lục 1.918 tỷ đồng: Một đơn vị từng nằm trong diện khó khăn tăng lợi nhuận gấp 14 lần chỉ sau một năm",
+     "url": "https://cafef.vn/tap-doan-det-may-lon-nhat-viet-nam-uoc-lai-ky-luc-1918-ty-dong-mot-don-vi-tung-nam-trong-dien-kho-khan-tang-loi-nhuan-gap-14-lan-chi-sau-mot-nam-188261222145233262.chn"
     }
    ],
-   "term": "lich am",
+   "term": "lợi nhuận",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-23T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin nhanh chứng khoán",
-     "title": "Masan (MSN) báo lãi 13.306 tỷ đồng trong 11 tháng đầu năm 2026",
-     "url": "https://www.tinnhanhchungkhoan.vn/masan-msn-bao-lai-13306-ty-dong-trong-11-thang-dau-nam-2026-post403608.html"
-    }
-   ],
-   "term": "lợi nhuận",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
    "at": "2026-12-23T06:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Hộ kinh doanh có doanh thu từ 1 tỉ đồng trở xuống phải thông báo doanh thu thực tế",
-     "url": "https://laodong.vn/kinh-doanh/ho-kinh-doanh-co-doanh-thu-tu-1-ti-dong-tro-xuong-phai-thong-bao-doanh-thu-thuc-te-1816974.ldo"
-    }
-   ],
-   "term": "thuế",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-23T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Món quà đặc biệt của tân Thủ tướng Israel tặng Tổng thống Trump",
-     "url": "https://dantri.com.vn/the-gioi/mon-qua-dac-biet-cua-tan-thu-tuong-israel-tang-tong-thong-trump-20261223071713199.htm"
+     "source": "Báo Tuổi Trẻ",
+     "title": "Triều Tiên cảnh báo 'toàn bộ lãnh thổ Nhật Bản có thể trở thành mục tiêu'",
+     "url": "https://tuoitre.vn/trieu-tien-canh-bao-toan-bo-lanh-tho-nhat-ban-co-the-tro-thanh-muc-tieu-100261223063122937.htm"
     }
    ],
    "term": "tin tức",

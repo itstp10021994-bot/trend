@@ -1,50 +1,62 @@
 {
+ "app_store": {
+  "detail": "50 ứng dụng",
+  "last_success": "2026-12-23T09:17+07:00",
+  "ok": true,
+  "state": "ok"
+ },
  "google_news": {
-  "detail": "8 tin mới, 20/20 khoảng thời gian, 2 truy vấn vẫn chạm trần 100 tin",
-  "last_success": "2026-12-23T08:23+07:00",
+  "detail": "18 tin mới, 20/20 khoảng thời gian, 2 truy vấn vẫn chạm trần 100 tin",
+  "last_success": "2026-12-23T09:17+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_suggest": {
   "detail": "20 từ gốc",
-  "last_success": "2026-12-23T08:23+07:00",
+  "last_success": "2026-12-23T09:17+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_trends": {
   "detail": "10 xu hướng, 0 về giáo dục",
-  "last_success": "2026-12-23T08:23+07:00",
+  "last_success": "2026-12-23T09:17+07:00",
   "ok": true,
   "state": "ok"
  },
  "press:Dân trí": {
-  "detail": "100 tin trong RSS, 0 tin mới",
+  "detail": "URLError",
   "last_success": "2026-12-23T08:23+07:00",
-  "ok": true,
-  "state": "ok"
+  "ok": false,
+  "state": "error"
  },
  "press:Thanh Niên": {
-  "detail": "50 tin trong RSS, 7 tin mới",
+  "detail": "URLError",
   "last_success": "2026-12-23T08:23+07:00",
-  "ok": true,
-  "state": "ok"
+  "ok": false,
+  "state": "error"
  },
  "press:VnExpress": {
   "detail": "60 tin trong RSS, 0 tin mới",
-  "last_success": "2026-12-23T08:23+07:00",
+  "last_success": "2026-12-23T09:17+07:00",
   "ok": true,
   "state": "ok"
  },
  "wikipedia": {
   "detail": "21 bài được tải, đang có 21/21 bài",
-  "last_success": "2026-12-23T08:23+07:00",
+  "last_success": "2026-12-23T09:17+07:00",
   "ok": true,
   "state": "ok"
  },
  "youtube": {
-  "detail": "Chưa có khoá YOUTUBE_API_KEY",
+  "detail": "Chưa có khóa YOUTUBE_API_KEY",
   "last_success": null,
   "ok": false,
   "state": "needs_key"
+ },
+ "youtube_channels": {
+  "detail": "22 kênh, 67 video về giáo dục",
+  "last_success": "2026-12-23T09:17+07:00",
+  "ok": true,
+  "state": "ok"
  }
 }

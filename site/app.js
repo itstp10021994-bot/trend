@@ -47,6 +47,11 @@ const wikiSeries = (topics) => D.days.map((_, i) => {
 const picked = () => state.topic === "all" ? D.topics : D.topics.filter((t) => t.id === state.topic);
 const newsSeries = () => state.topic === "all" ? D.news_total : picked()[0].news;
 
+/* Video đăng trong khoảng đang chọn (tính cả hôm nay); một video thuộc nhiều chủ đề chỉ tính một lần. */
+function videosOf(topics) {
+  const first = D.days[D.days.length - state.range], seen = new Set();
+  return topics.flatMap((t) => t.videos).filter((v) => v.at.slice(0, 10) >= first && !seen.has(v.url) && seen.add(v.url)).sort((a, b) => b.views - a.views);
+}
 function showTip(x, y, value, label) {
   const t = $("tip");
   t.replaceChildren(el("b", { textContent: value }), label);
@@ -121,7 +126,7 @@ const bar = (v, max, cls = "") => { const b = el("div", { className: "bar " + cl
 
 function render() {
   const from = D.news_from, sel = picked();
-  const stats = D.topics.map((t) => ({ t, n: windowed(t.news, from), w: windowed(wikiSeries([t])) }));
+  const stats = D.topics.map((t) => ({ t, n: windowed(t.news, from), v: sum(videosOf([t]).map((v) => v.views)) }));
   const byNews = [...stats].sort((a, b) => b.n.now - a.n.now);
   const rising = stats.filter((s) => s.n.pct > 0 && s.n.now >= 10).sort((a, b) => b.n.pct - a.n.pct)[0];
   const lede = $("lede");
@@ -130,13 +135,14 @@ function render() {
     (rising ? `. ${rising.t.name} tăng nhanh nhất, thêm ${nf.format(Math.round(rising.n.pct))}% số bài.` : ".");
 
   const n = windowed(newsSeries(), from), w = windowed(wikiSeries(sel));
+  const vids = videosOf(sel);
   const kws = D.keywords.filter((k) => state.topic === "all" || k.topic === state.topic)
     .map((k) => ({ ...k, w: windowed(k.news, from) })).filter((k) => k.w.now).sort((a, b) => b.w.now - a.w.now);
   const edu = D.trends.current.filter((t) => t.education).length;
   const kpi = (label, value, foot, txt) => el("div", { className: "kpi" }, el("span", { className: "muted", textContent: label }), el("b", { className: txt ? "txt" : "", textContent: value }), foot);
   const note = (t) => el("span", { className: "delta muted", textContent: t });
   $("kpis").replaceChildren(
-    kpi("Bài báo", nf.format(n.now), delta(n)), kpi("Lượt xem Wikipedia", compact(w.now), delta(w)),
+    kpi("Bài báo", nf.format(n.now), delta(n)), kpi("Lượt xem video YouTube", compact(sum(vids.map((v) => v.views))), note(`${nf.format(vids.length)} video`)),
     kpi("Từ khóa nổi bật", kws[0]?.term || "Chưa có", note(kws[0] ? `${nf.format(kws[0].w.now)} bài` : ""), true),
     kpi("Giáo dục trong top tìm kiếm", D.trends.current.length ? `${edu}/${D.trends.current.length}` : "Chưa có", note("Google Trends, hiện tại")));
 
@@ -144,10 +150,10 @@ function render() {
   lineChart($("newsChart"), "Báo chí đưa tin mỗi ngày", `${scope}, số bài`, n, "bài", "var(--news)");
   lineChart($("wikiChart"), "Lượt tra cứu Wikipedia mỗi ngày", `${scope}, lượt xem các bài liên quan`, w, "lượt xem", "var(--wiki)");
 
-  const mn = Math.max(...stats.map((s) => s.n.now), 1), mw = Math.max(...stats.map((s) => s.w.now), 1);
-  const tt = table(["Chủ đề", "Bài báo", "", "Thay đổi", "Lượt xem Wikipedia", "", "Thay đổi"], byNews.map((s) => [
+  const mn = Math.max(...stats.map((s) => s.n.now), 1), mv = Math.max(...stats.map((s) => s.v), 1);
+  const tt = table(["Chủ đề", "Bài báo", "", "Thay đổi", "Lượt xem YouTube", ""], byNews.map((s) => [
     el("button", { type: "button", className: "link", textContent: s.t.name, onclick: () => setTopic(state.topic === s.t.id ? "all" : s.t.id) }),
-    bar(s.n.now, mn), nf.format(s.n.now), delta(s.n), bar(s.w.now, mw, "w"), compact(s.w.now), delta(s.w)]), [2, 5]);
+    bar(s.n.now, mn), nf.format(s.n.now), delta(s.n), bar(s.v, mv, "w"), compact(s.v)]), [2, 5]);
   $("topics").replaceChildren(...tt.childNodes);
   $("topics").querySelectorAll("tbody tr").forEach((r, i) => {
     r.setAttribute("aria-current", byNews[i].t.id === state.topic);
@@ -175,9 +181,9 @@ function render() {
     .map(([name, c]) => [name, sum(c.filter(([i]) => i >= n.start && i < n.end).map(([, v]) => v))]).filter((p) => p[1]).sort((a, b) => b[1] - a[1]).slice(0, 12);
   $("publishers").replaceChildren(...(pubs.length ? pubs.map(([name, v]) => el("div", { className: "pub" }, el("span", { textContent: name }), bar(v, pubs[0][1]), el("span", { className: "num", textContent: nf.format(v) }))) : [empty("Chưa có dữ liệu.")]));
 
-  const seen = new Set(), vids = sel.flatMap((t) => t.videos).sort((a, b) => b.views - a.views).filter((v) => !seen.has(v.url) && seen.add(v.url)).slice(0, 8);
-  $("videoCard").hidden = !vids.length;
-  $("videos").replaceChildren(...vids.map((v) => el("div", { className: "item" }, el("div", {}, link(v.title, v.url), el("div", { className: "meta", textContent: v.channel })), el("strong", { className: "num", textContent: compact(v.views) }))));
+  $("videos").replaceChildren(...(vids.length ? vids.slice(0, 5).map((v) => el("div", { className: "item" }, el("div", {}, link(v.title, v.url), el("div", { className: "meta", textContent: `${v.channel} · ${dm(v.at)}` })), el("strong", { className: "num", textContent: compact(v.views) }))) : [empty("Chưa có video nào về chủ đề này trong khoảng đã chọn.")]));
+  const move = (a) => a.new ? "Mới" : a.rank_7d == null || a.rank_7d === a.rank ? "" : a.rank_7d > a.rank ? `▲ ${a.rank_7d - a.rank}` : `▼ ${a.rank - a.rank_7d}`;
+  $("apps").replaceChildren(...(D.apps.length ? D.apps.slice(0, 10).map((a) => el("div", { className: "item" }, el("div", {}, link(`${a.rank}. ${a.name}`, a.url), el("div", { className: "meta", textContent: a.developer })), el("span", { className: "delta muted", title: "So với 7 ngày trước", textContent: move(a) }))) : [empty("Chưa tải được bảng xếp hạng.")]));
   renderArticles();
 }
 function renderArticles() {
@@ -188,7 +194,7 @@ function renderArticles() {
   $("more").hidden = list.length <= state.shown;
 }
 function renderSources() {
-  const names = { google_trends: "Google Trends (RSS)", google_news: "Google News (RSS)", wikipedia: "Wikipedia tiếng Việt (Wikimedia API)", google_suggest: "Gợi ý tìm kiếm Google", youtube: "YouTube Data API" };
+  const names = { google_trends: "Google Trends (RSS)", google_news: "Google News (RSS)", wikipedia: "Wikipedia tiếng Việt (Wikimedia API)", google_suggest: "Gợi ý tìm kiếm Google", youtube_channels: "Kênh YouTube (feed công khai)", youtube: "Tìm kiếm YouTube (Data API)", app_store: "App Store Việt Nam" };
   const labels = { ok: "✓ Hoạt động", error: "✕ Lỗi", needs_key: "○ Chưa bật" };
   $("sources").replaceChildren(...table(["Nguồn", "Trạng thái", "Lần tải gần nhất", "Lần thành công gần nhất"], Object.entries(D.status).map(([id, s]) => [
     names[id] || id.replace("press:", "") + " (RSS)", labels[s.state], s.detail, s.last_success ? `${s.last_success.slice(11, 16)} ${dm(s.last_success)}` : "Chưa có"])).childNodes);
