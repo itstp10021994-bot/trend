@@ -2,6 +2,7 @@
   "news_history_days": 60,
   "news_backfill_window_days": 3,
   "keep_days": 180,
+  "trend_places": {"SG": "TP.HCM", "HN": "Hà Nội", "DN": "Đà Nẵng", "HP": "Hải Phòng", "CT": "Cần Thơ", "39": "Đồng Nai", "57": "Bình Dương", "43": "Bà Rịa - Vũng Tàu", "35": "Lâm Đồng", "44": "An Giang", "41": "Long An", "21": "Thanh Hóa", "22": "Nghệ An", "54": "Bắc Giang", "31": "Khánh Hòa"},
   "topics": [
     {"id": "dau-cap", "name": "Tuyển sinh đầu cấp", "keywords": ["tuyển sinh đầu cấp", "tuyển sinh lớp 1", "tuyển sinh lớp 6", "tuyển sinh lớp 10", "vào lớp 1", "vào lớp 6", "trường tư thục", "trường ngoài công lập", "trường quốc tế", "nội trú", "bán trú"],
      "wiki": ["Trường tư thục", "Trường nội trú"]},

@@ -131,21 +131,34 @@ class Run:
             current = sources.google_trends()
         except Exception as e:
             return self.record("google_trends", False, error_text(e))
+        # Danh sách cả nước chỉ có khoảng 10 từ; danh sách từng tỉnh có thêm từ khóa địa phương, từ 100 lượt.
+        local, failed = {}, 0
+        for code, place in self.cfg["trend_places"].items():
+            time.sleep(0.5)
+            try:
+                local[place] = sources.google_trends(code)
+            except Exception:
+                failed += 1
         stamp = self.now.isoformat(timespec="minutes")
         store = load("trends.json", {"current": [], "education": {}})
-        for t in current:
+        store["hcm"] = local.get("TP.HCM", store.get("hcm", []))
+        for place, t in [("Cả nước", t) for t in current] + [(p, t) for p, ts in local.items() for t in ts]:
             t["education"] = self.cls.is_education(" . ".join([t["term"]] + [n["title"] for n in t["news"]]))
             t["news"] = t["news"][:1]
             if t["education"]:
                 old = store["education"].get(norm(t["term"]), {})
                 store["education"][norm(t["term"])] = {
                     **t, "first_seen": old.get("first_seen", stamp), "last_seen": stamp,
-                    "traffic": max(t["traffic"], old.get("traffic", 0))}
+                    # Không cộng các nơi: lượt cả nước đã gồm lượt của tỉnh.
+                    "traffic": max(t["traffic"], old.get("traffic", 0)),
+                    "places": sorted({*old.get("places", []), place})}
         cutoff = (self.now - timedelta(days=30)).isoformat()
         store["education"] = {k: v for k, v in store["education"].items() if v["last_seen"] >= cutoff}
         store["current"] = current
         save("trends.json", store)
-        self.record("google_trends", True, f"{len(current)} xu hướng, {sum(t['education'] for t in current)} về giáo dục")
+        seen = {norm(t["term"]): t["education"] for ts in (current, *local.values()) for t in ts}
+        self.record("google_trends", True, f"{len(seen)} từ khóa ở cả nước và {len(local)} tỉnh, thành, "
+                    f"{sum(seen.values())} về giáo dục" + (f", {failed} tỉnh lỗi" if failed else ""))
 
     def wikipedia(self, budget=240):
         """Số liệu chỉ có thêm mỗi ngày một lần và API giới hạn tốc độ, nên chỉ tải bài còn thiếu ngày.
@@ -329,7 +342,7 @@ class Run:
                 "news_from": windows.get("first"), "news_total": total, "topics": topics,
                 "keywords": [{"term": k, "topic": kw_topic[k], "news": v} for k, v in kw_news.items()],
                 "publishers": sparse(publishers), "articles": listed, "apps": self.build_apps(),
-                "trends": {"current": trends["current"],
+                "trends": {"current": trends["current"], "hcm": trends.get("hcm", []),
                            "education": sorted(trends["education"].values(), key=lambda x: x["last_seen"], reverse=True)},
                 "status": self.status}
 

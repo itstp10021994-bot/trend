@@ -58,6 +58,25 @@ class ParseTest(unittest.TestCase):
         self.assertEqual((v["id"], v["channel"], v["views"], v["at"]),
                          ("abc", "Kênh A", 1234, "2026-12-22T03:00+07:00"))
 
+    def test_trends_by_place(self):
+        import collect
+        from unittest import mock
+        saved = {}
+
+        def fake(place=""):
+            t = {"term": "học phí", "traffic": 200 if place else 500, "news": [], "at": ""}
+            return [t] if place in ("", "SG") else []
+        run = collect.Run.__new__(collect.Run)
+        run.cfg = {"trend_places": {"SG": "TP.HCM", "HN": "Hà Nội"}}
+        run.now = collect.datetime.fromisoformat("2026-12-23T10:00:00+07:00")
+        run.cls, run.record = mock.Mock(is_education=lambda s: True), mock.Mock()
+        with mock.patch.object(sources, "google_trends", fake), mock.patch.object(collect.time, "sleep"), \
+                mock.patch.object(collect, "load", lambda n, d: d), mock.patch.object(collect, "save", saved.__setitem__):
+            run.trends()
+        t, = saved["trends.json"]["education"].values()
+        self.assertEqual((t["traffic"], t["places"]), (500, ["Cả nước", "TP.HCM"]))
+        self.assertEqual(len(saved["trends.json"]["hcm"]), 1)
+
     def test_youtube_channel_api(self):
         from unittest import mock
         urls = []

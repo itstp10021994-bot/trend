@@ -6,7 +6,7 @@ Dashboard tổng hợp tự động những gì mọi người quan tâm về gi
 
 | Nguồn | Đo điều gì | Cần khóa |
 |---|---|---|
-| Google Trends (RSS, Việt Nam) | Từ khóa đang được tìm nhiều | Không |
+| Google Trends (RSS, Việt Nam và 15 tỉnh, thành) | Từ khóa đang được tìm nhiều | Không |
 | Google News (RSS) | Số bài báo theo chủ đề và từ khóa | Không |
 | RSS giáo dục của VnExpress, Thanh Niên, Dân trí | Tin mới | Không |
 | Kênh YouTube báo chí, giáo dục (feed công khai) | Lượt xem video về giáo dục | Không |

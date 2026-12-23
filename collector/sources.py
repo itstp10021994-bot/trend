@@ -119,8 +119,9 @@ def parse_trends(xml):
     return out
 
 
-def google_trends():
-    return parse_trends(fetch("https://trends.google.com/trending/rss?geo=VN"))
+def google_trends(place=""):
+    """Từ khóa đang được tìm nhiều ở Việt Nam, hoặc ở một tỉnh, thành (mã ISO 3166-2, ví dụ SG)."""
+    return parse_trends(fetch("https://trends.google.com/trending/rss?geo=VN" + (f"-{place}" if place else "")))
 
 
 def wikipedia(article, start, end):

@@ -168,8 +168,10 @@ function render() {
   const trendItem = (t, when) => el("div", { className: "item" }, el("div", {}, link(t.term, "https://trends.google.com/trends/explore?geo=VN&q=" + encodeURIComponent(t.term)),
     el("div", { className: "meta" }, when || "", t.news[0] ? link(t.news[0].title, t.news[0].url) : "")), el("strong", { className: "num", textContent: t.traffic ? nf.format(t.traffic) + "+" : "" }));
   $("trends").replaceChildren(el("h3", { textContent: "Liên quan giáo dục, 30 ngày qua" }),
-    ...(D.trends.education.length ? D.trends.education.slice(0, 6).map((t) => trendItem(t, dm(t.last_seen) + " · ")) : [empty("Chưa có từ khóa giáo dục nào lọt top kể từ khi bắt đầu theo dõi.")]),
-    el("h3", { textContent: "Mọi lĩnh vực, hiện tại", style: "margin-top:18px" }),
+    ...(D.trends.education.length ? D.trends.education.slice(0, 6).map((t) => trendItem(t, `${dm(t.last_seen)} · ${(t.places || ["Cả nước"]).join(", ")} · `)) : [empty("Chưa có từ khóa giáo dục nào lọt top kể từ khi bắt đầu theo dõi.")]),
+    el("h3", { textContent: "TP.HCM, mọi lĩnh vực, hiện tại", style: "margin-top:18px" }),
+    ...(D.trends.hcm?.length ? [...D.trends.hcm].sort((a, b) => b.traffic - a.traffic).slice(0, 5).map((t) => trendItem(t)) : [empty("Chưa tải được danh sách TP.HCM.")]),
+    el("h3", { textContent: "Cả nước, mọi lĩnh vực, hiện tại", style: "margin-top:18px" }),
     ...(D.trends.current.length ? D.trends.current.slice(0, 5).map((t) => trendItem(t)) : [empty("Chưa tải được Google Trends.")]));
 
   const all = state.topic === "all"; // xem tất cả: mỗi chủ đề một nhóm ngắn
