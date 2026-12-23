@@ -58,6 +58,21 @@ class ParseTest(unittest.TestCase):
         self.assertEqual((v["id"], v["channel"], v["views"], v["at"]),
                          ("abc", "Kênh A", 1234, "2026-12-22T03:00+07:00"))
 
+    def test_youtube_channel_api(self):
+        from unittest import mock
+        urls = []
+
+        def fake(url):
+            urls.append(url)
+            if "playlistItems" in url:
+                return b'{"items":[{"contentDetails":{"videoId":"abc"}}]}'
+            return b"""{"items":[{"id":"abc","snippet":{"title":"T","channelTitle":"C",
+                "publishedAt":"2026-12-21T20:00:00Z"},"statistics":{"viewCount":"7"}}]}"""
+        with mock.patch.object(sources, "fetch", fake):
+            v, = sources.youtube_channel_api("UCxyz", "k")
+        self.assertIn("playlistId=UUxyz", urls[0])
+        self.assertEqual((v["id"], v["views"]), ("abc", 7))
+
     def test_app_store(self):
         raw = json.dumps({"feed": {"entry": [{"im:name": {"label": "App"}, "im:artist": {"label": "Dev"},
               "link": {"attributes": {"href": "https://x"}}, "id": {"attributes": {"im:id": "9"}}}]}})

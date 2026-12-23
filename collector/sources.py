@@ -184,8 +184,21 @@ def youtube_search(topic, key, days=30):
         "part": "id", "type": "video", "order": "viewCount", "maxResults": 50, "regionCode": "VN",
         "relevanceLanguage": "vi", "publishedAfter": after, "q": "|".join(topic["keywords"][:6]), "key": key})))
     ids = [i["id"]["videoId"] for i in found.get("items", [])]
+    return _video_details(ids, key)
+
+
+def youtube_channel_api(channel_id, key):
+    """15 video mới nhất của kênh qua API chính thức, dùng khi feed công khai bị chặn."""
+    # Danh sách "video đã tải lên" của kênh UCxxx có mã UUxxx.
+    found = json.loads(fetch("https://www.googleapis.com/youtube/v3/playlistItems?" + urllib.parse.urlencode(
+        {"part": "contentDetails", "playlistId": "UU" + channel_id[2:], "maxResults": 15, "key": key})))
+    return _video_details([i["contentDetails"]["videoId"] for i in found.get("items", [])], key)
+
+
+def _video_details(ids, key):
     if not ids:
         return []
+    base = "https://www.googleapis.com/youtube/v3/"
     detail = json.loads(fetch(base + "videos?" + urllib.parse.urlencode(
         {"part": "snippet,statistics", "id": ",".join(ids), "key": key})))
     return [{"id": v["id"], "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],

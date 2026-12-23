@@ -208,11 +208,18 @@ class Run:
         return n
 
     def youtube_channels(self):
+        key = os.environ.get("YOUTUBE_API_KEY", "").strip()
         ok = found = 0
         failed = []
         for name, cid in self.cfg["youtube_channels"].items():
             try:
-                found += self.add_videos(sources.youtube_channel(cid))
+                try:
+                    videos = sources.youtube_channel(cid)
+                except Exception:
+                    if not key:
+                        raise
+                    videos = sources.youtube_channel_api(cid, key)
+                found += self.add_videos(videos)
                 ok += 1
             except Exception as e:
                 failed.append(f"{name} ({error_text(e)})")
