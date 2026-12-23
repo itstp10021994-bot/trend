@@ -1,49 +1,49 @@
 {
  "app_store": {
   "detail": "50 ứng dụng",
-  "last_success": "2026-12-23T09:22+07:00",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_news": {
-  "detail": "7 tin mới, 20/20 khoảng thời gian, 2 truy vấn vẫn chạm trần 100 tin",
-  "last_success": "2026-12-23T09:22+07:00",
+  "detail": "28 tin mới, 20/20 khoảng thời gian, 2 truy vấn vẫn chạm trần 100 tin",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_suggest": {
   "detail": "20 từ gốc",
-  "last_success": "2026-12-23T09:22+07:00",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "google_trends": {
   "detail": "10 xu hướng, 0 về giáo dục",
-  "last_success": "2026-12-23T09:22+07:00",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "press:Dân trí": {
-  "detail": "100 tin trong RSS, 0 tin mới",
-  "last_success": "2026-12-23T09:22+07:00",
+  "detail": "100 tin trong RSS, 2 tin mới",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "press:Thanh Niên": {
-  "detail": "50 tin trong RSS, 0 tin mới",
-  "last_success": "2026-12-23T09:22+07:00",
+  "detail": "50 tin trong RSS, 1 tin mới",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "press:VnExpress": {
-  "detail": "60 tin trong RSS, 0 tin mới",
-  "last_success": "2026-12-23T09:22+07:00",
+  "detail": "60 tin trong RSS, 1 tin mới",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
  "wikipedia": {
   "detail": "21 bài được tải, đang có 21/21 bài",
-  "last_success": "2026-12-23T09:22+07:00",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  },
@@ -54,8 +54,8 @@
   "state": "needs_key"
  },
  "youtube_channels": {
-  "detail": "22 kênh, 67 video về giáo dục",
-  "last_success": "2026-12-23T09:22+07:00",
+  "detail": "12 kênh, 36 video về giáo dục; lỗi: VTV7 (HTTP 503), Báo Tuổi Trẻ (HTTP 503), Báo Dân trí (HTTP 503), Báo Lao Động (HTTP 503), Báo Tiền Phong (HTTP 503), VOV2 (HTTP 503), HOCMAI THPT (HTTP 503), Thầy Vũ Ngọc Anh (HTTP 503), Cô Phạm Liễu (HTTP 503), IELTS LangGo (HTTP 503)",
+  "last_success": "2026-12-23T10:55+07:00",
   "ok": true,
   "state": "ok"
  }

@@ -1,18 +1,130 @@
 {
  "current": [
   {
+   "at": "2026-12-23T10:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Áp thấp chính thức thành bão, dự báo vùng ảnh hưởng ở Thái Bình Dương",
+     "url": "https://laodong.vn/du-lich/cong-dong/ap-thap-chinh-thuc-thanh-bao-du-bao-vung-anh-huong-o-thai-binh-duong-1821428.html"
+    }
+   ],
+   "term": "bão",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-23T10:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Lan Phương 'vẫn đang sắp xếp cuộc sống sau ly hôn'",
+     "url": "https://ngoisao.vnexpress.net/lan-phuong-van-dang-sap-xep-cuoc-song-sau-ly-hon-5158723.html"
+    }
+   ],
+   "term": "quách ngọc ngoan",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T10:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Trưởng đoàn tiết lộ hậu trường cuộc thanh tra 260 doanh nghiệp xăng dầu",
+     "url": "https://cafef.vn/truong-doan-tiet-lo-hau-truong-cuoc-thanh-tra-260-doanh-nghiep-xang-dau-188261223101041004.chn"
+    }
+   ],
+   "term": "thanh tra",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T09:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
+     "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
+    }
+   ],
+   "term": "vụ kiện",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-23T09:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Bà Phạm Khánh Phong Lan nhận nhiệm vụ mới",
+     "url": "https://dantri.com.vn/thoi-su/ba-pham-khanh-phong-lan-nhan-nhiem-vu-moi-20261222123937651.htm"
+    }
+   ],
+   "term": "phạm khánh phong lan",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-23T09:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "Jude Bellingham ra điều kiện ký mới với Real Madrid, không phải tiền",
+     "url": "https://www.vietnam.vn/jude-bellingham-ra-dieu-kien-ky-moi-voi-real-madrid-khong-phai-tien"
+    }
+   ],
+   "term": "jude bellingham",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T09:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Dân tộc và Phát triển",
+     "title": "Thanh Hóa tổ chức nhiều đoàn thăm, chúc mừng các tổ chức tôn giáo dịp Giáng sinh",
+     "url": "https://dantocphattrien.vietnamnet.vn/thanh-hoa-to-chuc-nhieu-doan-tham-chuc-mung-cac-to-chuc-ton-giao-dip-giang-sinh-81556.html"
+    }
+   ],
+   "term": "giáng sinh",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-23T09:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Vì sao dòng tiền chưa 'bắt đáy' bất động sản?",
+     "url": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html"
+    }
+   ],
+   "term": "nhà",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
    "at": "2026-12-23T09:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "The New York Times",
-     "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
-     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+     "source": "WSJ",
+     "title": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+     "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c"
     }
    ],
    "term": "clint eastwood",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
    "at": "2026-12-23T08:00+07:00",
@@ -25,120 +137,8 @@
     }
    ],
    "term": "vietlott mega 6/45",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-23T07:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "JTBC",
-     "title": "‘캄보디아 박왕열’ 끌려왔다…‘30일 섬멸 작전’ 무더기 송환",
-     "url": "https://news.jtbc.co.kr/article/NB12334308"
-    }
-   ],
-   "term": "피의자",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T07:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Ông Bùi Tá Hoàng Vũ làm Giám đốc Sở Văn hóa, Thể thao và Du lịch TP.HCM",
-     "url": "https://tuoitre.vn/ong-bui-ta-hoang-vu-lam-giam-doc-so-van-hoa-the-thao-va-du-lich-tphcm-100261222225514429.htm"
-    }
-   ],
-   "term": "báo thanh niên",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T07:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "12 con giáp thứ Tư 23/12: Mùi có thể tiến xa, Tỵ nhìn nhận thực tế",
-     "url": "https://ngoisao.vnexpress.net/tu-vi-12-con-giap-thu-4-ngay-23-12-2026-5151069.html"
-    }
-   ],
-   "term": "lịch âm",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-23T06:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Football Italia",
-     "title": "Supercoppa Italiana 2026/27 Liveblog: Inter vs. Lazio",
-     "url": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio/"
-    }
-   ],
-   "term": "gustav isaksen",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T06:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Quả bóng vàng Việt Nam 2026: Hấp dẫn... bóng bạc, bóng đồng",
-     "url": "https://vietnamnet.vn/qua-bong-vang-viet-nam-2026-hap-dan-bong-bac-bong-dong-2587609.html"
-    }
-   ],
-   "term": "quả bóng vàng việt nam",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Lãi suất Agribank, Vietcombank, BIDV và VietinBank cao nhất ngày 22.12",
-     "url": "https://laodong.vn/tien-te-dau-tu/lai-suat-agribank-vietcombank-bidv-va-vietinbank-cao-nhat-ngay-2212-1820908.ldo"
-    }
-   ],
-   "term": "ngân hàng",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-23T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Tập đoàn dệt may lớn nhất Việt Nam ước lãi kỷ lục 1.918 tỷ đồng: Một đơn vị từng nằm trong diện khó khăn tăng lợi nhuận gấp 14 lần chỉ sau một năm",
-     "url": "https://cafef.vn/tap-doan-det-may-lon-nhat-viet-nam-uoc-lai-ky-luc-1918-ty-dong-mot-don-vi-tung-nam-trong-dien-kho-khan-tang-loi-nhuan-gap-14-lan-chi-sau-mot-nam-188261222145233262.chn"
-    }
-   ],
-   "term": "lợi nhuận",
    "traffic": 500,
    "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-23T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Triều Tiên cảnh báo 'toàn bộ lãnh thổ Nhật Bản có thể trở thành mục tiêu'",
-     "url": "https://tuoitre.vn/trieu-tien-canh-bao-toan-bo-lanh-tho-nhat-ban-co-the-tro-thanh-muc-tieu-100261223063122937.htm"
-    }
-   ],
-   "term": "tin tức",
-   "traffic": 1000,
-   "traffic_label": "1000+"
   }
  ],
  "education": {}
