@@ -1,134 +1,120 @@
 {
  "current": [
   {
-   "at": "2026-12-24T18:10+07:00",
+   "at": "2026-12-25T00:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Mundo Deportivo",
-     "title": "Turno para las renovaciones de Brian Fariñas y Gerard Martín",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266418/turno-renovaciones-brian-farinas-gerard-martin.html"
+     "source": "MLive.com",
+     "title": "Amon-Ra St. Brown details ‘unlucky’ injury and how it’s too early to know his status",
+     "url": "https://www.mlive.com/lions/2026/12/amon-ra-st-brown-details-unlucky-injury-and-how-its-too-early-to-know-his-status.html"
     }
    ],
-   "term": "marc bernal",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "ra",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-24T18:00+07:00",
+   "at": "2026-12-24T23:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Siêu trăng hiếm gặp xuất hiện vào tối nay, người Việt ngắm lúc nào?",
-     "url": "https://dantri.com.vn/khoa-hoc/sieu-trang-hiem-gap-xuat-hien-vao-toi-nay-nguoi-viet-ngam-luc-nao-20261224110731105.htm"
+     "source": "A Spor",
+     "title": "24 Aralık 2026 - Trabzonspor Saviolo ile penaltı kazandı! - Aspor Ziraat Türkiye Kupası",
+     "url": "https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/trabzonspor-saviolo-ile-penalti-kazandi"
     }
    ],
-   "term": "siêu trăng",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "trabzonspor",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-24T17:50+07:00",
-   "education": true,
+   "at": "2026-12-24T23:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The New York Times",
+     "title": "‘Emily in Paris’ Says Au Revoir",
+     "url": "https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.html"
+    }
+   ],
+   "term": "emily in paris",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T21:10+07:00",
+   "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Hà Nội công bố môn thứ ba thi lớp 10 năm 2027",
-     "url": "https://vnexpress.net/ha-noi-cong-bo-mon-thu-ba-thi-lop-10-nam-2027-5159859.html"
+     "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
+     "url": "https://vnexpress.net/sieu-trang-xuat-hien-dem-giang-sinh-5159913.html"
     }
    ],
-   "term": "môn thi thứ 3 vào lớp 10 năm 2027 hà nội",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "siêu trăng đêm giáng sinh",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-24T17:30+07:00",
+   "at": "2026-12-24T21:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Bạc Liêu ngày 22.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-bac-lieu-ngay-2212-1821172.ldo"
+     "source": "The New York Times",
+     "title": "‘Harry Potter’ TV Series: What to Know",
+     "url": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html"
     }
    ],
-   "term": "xsmt",
-   "traffic": 50000,
-   "traffic_label": "50000+"
+   "term": "harry potter",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-24T17:30+07:00",
+   "at": "2026-12-24T20:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Bắc hôm nay ngày 24/12/2026: XSMB thứ Năm hàng tuần",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-24-12-2026-xsmb-thu-nam-hang-tuan-2588061.html"
+     "source": "MBC 뉴스",
+     "title": "남부지방 화이트 크리스마스‥찬바람에 기온 '뚝'",
+     "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10003099_36989.html"
     }
    ],
-   "term": "xsmb thứ 5",
-   "traffic": 100000,
-   "traffic_label": "100000+"
-  },
-  {
-   "at": "2026-12-24T17:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Bộ Y tế phát cảnh báo sau 3 ca MERS-CoV tại Trung Quốc",
-     "url": "https://dantri.com.vn/suc-khoe/bo-y-te-phat-canh-bao-sau-3-ca-mers-cov-tai-trung-quoc-20261223141757713.htm"
-    }
-   ],
-   "term": "mers-cov",
+   "term": "내일 날씨",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-24T17:20+07:00",
+   "at": "2026-12-24T20:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Galaxy S27 Series chưa ra mắt đã gây thất vọng",
-     "url": "https://www.24h.com.vn/thoi-trang-hi-tech/galaxy-s27-series-chua-ra-mat-da-gay-that-vong-c407a1821676.html"
+     "source": "Pittsburgh Post-Gazette",
+     "title": "A cross-country storm could snarl Christmas travel. How will Pittsburgh be affected?",
+     "url": "https://www.post-gazette.com/weather/pittsburgh-weather-holiday-travel-PU226YGBRVHHNAOJHWEG5XAV7Q/"
     }
    ],
-   "term": "s27",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "weather tomorrow",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-24T16:30+07:00",
+   "at": "2026-12-24T20:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Bình Thuận hôm nay 24.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-binh-thuan-hom-nay-2412-1822354.ldo"
+     "source": "angarsk-38.ru",
+     "title": "Прогноз погоды в Ангарске на пятницу, 25 декабря",
+     "url": "https://angarsk-38.ru/news/prognoz-pogody-v-angarske-na-pyatnicu-25-dekabrya/"
     }
    ],
-   "term": "xổ số miền nam ngày 24 tháng 12",
-   "traffic": 20000,
-   "traffic_label": "20000+"
+   "term": "погода завтра",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-24T16:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số miền Nam hôm nay 24.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-hom-nay-2412-1822337.ldo"
-    }
-   ],
-   "term": "xsmn",
-   "traffic": 100000,
-   "traffic_label": "100000+"
-  },
-  {
-   "at": "2026-12-24T16:20+07:00",
-   "education": false,
+   "at": "2026-12-24T20:10+07:00",
+   "education": true,
    "news": [
     {
      "source": "Báo Tiền Phong",
@@ -136,9 +122,23 @@
      "url": "https://tienphong.vn/doi-ten-hoc-vien-bao-chi-va-tuyen-truyen-tu-112027-post1905948.tpo"
     }
    ],
-   "term": "học viện báo chí và tuyên truyền",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "trường đại học",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-24T19:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Điện tử An ninh Thủ đô",
+     "title": "Tạo chuyển biến từ cơ sở, giữ vững bình yên địa bàn",
+     "url": "https://anninhthudo.vn/tao-chuyen-bien-tu-co-so-giu-vung-binh-yen-dia-ban-post681500.antd"
+    }
+   ],
+   "term": "tội phạm",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   }
  ],
  "education": {
@@ -181,6 +181,25 @@
    "traffic": 500,
    "traffic_label": "500+"
   },
+  "học viện báo chí và tuyên truyền": {
+   "at": "2026-12-24T17:00+07:00",
+   "education": true,
+   "first_seen": "2026-12-25T00:56+07:00",
+   "last_seen": "2026-12-25T00:56+07:00",
+   "news": [
+    {
+     "source": "Báo Tiền Phong",
+     "title": "Đổi tên Học viện Báo chí và Tuyên truyền từ 1/1/2027",
+     "url": "https://tienphong.vn/doi-ten-hoc-vien-bao-chi-va-tuyen-truyen-tu-112027-post1905948.tpo"
+    }
+   ],
+   "places": [
+    "Hà Nội"
+   ],
+   "term": "học viện báo chí và tuyên truyền",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
   "lịch nghỉ tết dương lịch 2027": {
    "at": "2026-12-24T08:20+07:00",
    "education": true,
@@ -204,12 +223,12 @@
    "at": "2026-12-24T17:20+07:00",
    "education": true,
    "first_seen": "2026-12-24T18:27+07:00",
-   "last_seen": "2026-12-24T18:27+07:00",
+   "last_seen": "2026-12-25T00:56+07:00",
    "news": [
     {
      "source": "VnExpress",
-     "title": "Hà Nội công bố môn thứ ba thi lớp 10 năm 2027",
-     "url": "https://vnexpress.net/ha-noi-cong-bo-mon-thu-ba-thi-lop-10-nam-2027-5159859.html"
+     "title": "TP HCM dự kiến thi lớp 10 vào đầu tháng 6",
+     "url": "https://vnexpress.net/tp-hcm-du-kien-thi-lop-10-vao-dau-thang-6-5159788.html"
     }
    ],
    "places": [
@@ -257,17 +276,149 @@
    "term": "phó giáo sư",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  "trường đại học": {
+   "at": "2026-12-24T22:10+07:00",
+   "education": true,
+   "first_seen": "2026-12-25T00:56+07:00",
+   "last_seen": "2026-12-25T00:56+07:00",
+   "news": [
+    {
+     "source": "Báo Tiền Phong",
+     "title": "Đổi tên Học viện Báo chí và Tuyên truyền từ 1/1/2027",
+     "url": "https://tienphong.vn/doi-ten-hoc-vien-bao-chi-va-tuyen-truyen-tu-112027-post1905948.tpo"
+    }
+   ],
+   "places": [
+    "Cả nước",
+    "TP.HCM"
+   ],
+   "term": "trường đại học",
+   "traffic": 1000,
+   "traffic_label": "100+"
   }
  },
  "hcm": [
+  {
+   "at": "2026-12-24T22:10+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Báo Tiền Phong",
+     "title": "Đổi tên Học viện Báo chí và Tuyên truyền từ 1/1/2027",
+     "url": "https://tienphong.vn/doi-ten-hoc-vien-bao-chi-va-tuyen-truyen-tu-112027-post1905948.tpo"
+    }
+   ],
+   "term": "trường đại học",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T20:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Miền Bắc rét đậm từ đêm mai, Hà Nội dưới 10 độ C",
+     "url": "https://vnexpress.net/mien-bac-ret-dam-tu-dem-mai-ha-noi-duoi-10-do-c-5159595.html"
+    }
+   ],
+   "term": "thời tiết ngày mai",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-24T20:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Pittsburgh Post-Gazette",
+     "title": "A cross-country storm could snarl Christmas travel. How will Pittsburgh be affected?",
+     "url": "https://www.post-gazette.com/weather/pittsburgh-weather-holiday-travel-PU226YGBRVHHNAOJHWEG5XAV7Q/"
+    }
+   ],
+   "term": "weather tomorrow",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-24T20:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Điện tử An ninh Thủ đô",
+     "title": "Tạo chuyển biến từ cơ sở, giữ vững bình yên địa bàn",
+     "url": "https://anninhthudo.vn/tao-chuyen-bien-tu-co-so-giu-vung-binh-yen-dia-ban-post681500.antd"
+    }
+   ],
+   "term": "tội phạm",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-24T19:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "FOX Weather",
+     "title": "Deadly Christmas storm drenches East Coast with hundreds of flight cancellations, 250K without power across US",
+     "url": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding"
+    }
+   ],
+   "term": "christmas",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T19:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Yahoo",
+     "title": "Eyes to the skies: Santa-tracking tradition began with wrong number 71 years ago",
+     "url": "https://www.yahoo.com/news/videos/eyes-skies-santa-tracking-tradition-165600139.html"
+    }
+   ],
+   "term": "santa",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T19:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
+     "url": "https://vnexpress.net/sieu-trang-xuat-hien-dem-giang-sinh-5159913.html"
+    }
+   ],
+   "term": "siêu trăng",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T18:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Người dân đổ về trung tâm TP HCM đón Giáng sinh",
+     "url": "https://vnexpress.net/nguoi-dan-do-ve-trung-tam-tp-hcm-don-giang-sinh-5159715.html"
+    }
+   ],
+   "term": "nhà thờ đức bà",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
   {
    "at": "2026-12-24T17:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Bạc Liêu ngày 22.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-bac-lieu-ngay-2212-1821172.ldo"
+     "title": "Kết quả xổ số Sóc Trăng hôm nay ngày 23.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-soc-trang-hom-nay-ngay-2312-1821666.ldo"
     }
    ],
    "term": "xsmt",
@@ -280,125 +431,13 @@
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Bình Thuận hôm nay 24.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-binh-thuan-hom-nay-2412-1822354.ldo"
+     "title": "Kết quả xổ số Tây Ninh ngày 24.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tay-ninh-ngay-2412-1822343.ldo"
     }
    ],
    "term": "xổ số",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-24T17:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Đồng loạt tăng giá tất cả các mặt hàng xăng dầu từ 15 giờ chiều nay",
-     "url": "https://tuoitre.vn/dong-loat-tang-gia-tat-ca-cac-mat-hang-xang-dau-tu-15-gio-chieu-nay-100261224144419339.htm"
-    }
-   ],
-   "term": "đồng",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-24T15:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tiền Phong",
-     "title": "Mua vé số tặng khách cùng bàn tiệc cưới, người trúng độc đắc, mình lại trượt",
-     "url": "https://tienphong.vn/mua-ve-so-tang-khach-cung-ban-tiec-cuoi-nguoi-trung-doc-dac-minh-lai-truot-post1906035.tpo"
-    }
-   ],
-   "term": "báo điện tử soha",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-24T13:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Shark Thủy bị tuyên án chung thân, bồi thường 5.870 tỷ đồng",
-     "url": "https://vnexpress.net/shark-thuy-bi-tuyen-an-chung-than-boi-thuong-5-870-ty-dong-5159381.html"
-    }
-   ],
-   "term": "nguyễn ngọc thủy",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-24T12:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Dự báo tử vi 2027: 4 con giáp phất lên như diều gặp gió trong năm Đinh Mùi, công danh rộng mở, tài lộc đơm hoa",
-     "url": "https://cafef.vn/du-bao-tu-vi-2027-4-con-giap-phat-len-nhu-dieu-gap-gio-trong-nam-dinh-mui-cong-danh-rong-mo-tai-loc-dom-hoa-188261224085247217.chn"
-    }
-   ],
-   "term": "đinh mùi",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-24T09:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Gợi ý lời chúc mừng Giáng sinh ngắn gọn, ý nghĩa cho mùa Noel 2026",
-     "url": "https://vietnamnet.vn/goi-y-loi-chuc-mung-giang-sinh-ngan-gon-y-nghia-mua-noel-2026-2586892.html"
-    }
-   ],
-   "term": "lời chúc giáng sinh",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-24T08:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Người Quan Sát",
-     "title": "Tịch thu hơn 10kg vàng do nông dân đào được dưới ruộng lúa, trị giá hơn 380 tỷ đồng",
-     "url": "https://nguoiquansat.vn/tich-thu-hon-10kg-vang-do-nong-dan-dao-duoc-duoi-ruong-lua-tri-gia-hon-380-ty-dong-334898.html"
-    }
-   ],
-   "term": "tịch thu",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-24T08:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Cha con 'vua rác' gốc Việt có thể đối mặt 90 năm tù",
-     "url": "https://vnexpress.net/cha-con-vua-rac-goc-viet-co-the-doi-mat-90-nam-tu-5159334.html"
-    }
-   ],
-   "term": "thị trưởng thành phố oakland",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T07:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Lệnh ngừng bắn Giáng sinh giữa Nga và Ukraine bắt đầu",
-     "url": "https://vnexpress.net/lenh-ngung-ban-giang-sinh-giua-nga-va-ukraine-bat-dau-5159515.html"
-    }
-   ],
-   "term": "nga",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "traffic": 5000,
+   "traffic_label": "5000+"
   }
  ]
 }
