@@ -1,138 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-24T06:00+07:00",
+   "at": "2026-12-24T10:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "FIFA trao \"vũ khí” mới cho Barca, đối thủ đừng mơ cướp sao trẻ từ lò La Masia",
-     "url": "https://www.24h.com.vn/bong-da/fifa-trao-vu-khi-moi-cho-barca-doi-thu-dung-mo-cuop-sao-tre-tu-lo-la-masia-c48a1821436.html"
+     "source": "Báo Tuổi Trẻ",
+     "title": "Cầu Thăng Long kẹt cứng sau vụ xe container tông hộ lan, nhiều người đi bộ cả km để kịp giờ ra sân bay",
+     "url": "https://tuoitre.vn/cau-thang-long-ket-cung-sau-vu-xe-container-tong-ho-lan-nhieu-nguoi-di-bo-ca-km-de-kip-gio-ra-san-bay-100261224084824354.htm"
     }
    ],
-   "term": "câu lạc bộ bóng đá barcelona",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T05:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Cha con 'vua rác' gốc Việt có thể đối mặt 90 năm tù",
-     "url": "https://vnexpress.net/cha-con-vua-rac-goc-viet-co-the-doi-mat-90-nam-tu-5159334.html"
-    }
-   ],
-   "term": "thị trưởng thành phố oakland",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T05:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VietnamBiz",
-     "title": "Lịch cúp điện Đồng Tháp ngày 24/12 và 25/12 không có địa phương nào bị mất điện dịp Giáng Sinh",
-     "url": "https://vietnambiz.vn/lich-cup-dien-dong-thap-ngay-2412-va-2512-khong-co-dia-phuong-nao-bi-mat-dien-dip-giang-sinh-20261222113427390.htm"
-    }
-   ],
-   "term": "mất điện",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-24T05:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Ngôi sao Brazil nhận xét thẳng thắn về cuộc sống ở Việt Nam",
-     "url": "https://dantri.com.vn/the-thao/ngoi-sao-brazil-nhan-xet-thang-than-ve-cuoc-song-o-viet-nam-20261223105628362.htm"
-    }
-   ],
-   "term": "cầu thủ",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T05:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Không phải Thái Lan hay Việt Nam, sầu riêng một quốc gia Đông Nam Á \"hot\" tại Trung Quốc: Nhập khẩu tăng 330% vẫn chưa đủ đáp ứng nhu cầu",
-     "url": "https://cafef.vn/khong-phai-thai-lan-hay-viet-nam-sau-rieng-mot-quoc-gia-dong-nam-a-hot-tai-trung-quoc-nhap-khau-tang-330-van-chua-du-dap-ung-nhu-cau-188261223234545751.chn"
-    }
-   ],
-   "term": "vn",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T04:30+07:00",
-   "education": false,
-   "news": [],
-   "term": "tịch thu",
+   "term": "cầu thăng long",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-24T04:20+07:00",
+   "at": "2026-12-24T10:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+     "title": "TPHCM nghiên cứu chuyển đổi 3 dự án sang nhà ở xã hội",
+     "url": "https://www.sggp.org.vn/tphcm-nghien-cuu-chuyen-doi-3-du-an-sang-nha-o-xa-hoi-post888269.html"
+    }
+   ],
+   "term": "nhà ở xã hội",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T09:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Dân tộc và Phát triển",
+     "title": "Sắc màu thổ cẩm dân tộc Hrê tỏa sáng tại Liên hoan trình diễn trang phục truyền thống các dân tộc",
+     "url": "https://dantocphattrien.vietnamnet.vn/sac-mau-tho-cam-dan-toc-hre-toa-sang-tai-lien-hoan-trinh-dien-trang-phuc-truyen-thong-cac-dan-toc-81610.html"
+    }
+   ],
+   "term": "gia lai",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T08:30+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Nhiều MV, phim ca nhạc giang hồ của Jack, Hồ Quang Hiếu biến mất trên YouTube",
-     "url": "https://laodong.vn/van-hoa-giai-tri/nhieu-mv-phim-ca-nhac-giang-ho-cua-jack-ho-quang-hieu-bien-mat-tren-youtube-1821643.ldo"
+     "title": "Cảnh báo mưa dông trái mùa tại TPHCM và Nam Bộ dịp Giáng sinh",
+     "url": "https://laodong.vn/moi-truong/canh-bao-mua-dong-trai-mua-tai-tphcm-va-nam-bo-dip-giang-sinh-1821507.ldo"
     }
    ],
-   "term": "phim",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T02:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Anthropic",
-     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    }
-   ],
-   "term": "claude ai",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-24T01:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Galatasaray vs Musspor, 00h30 ngày 24/12: Khác biệt đẳng cấp",
-     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-galatasaray-vs-musspor-00h30-ngay-24-12-khac-biet-dang-cap-5324532612.html"
-    }
-   ],
-   "term": "galatasaray vs",
+   "term": "noel ngày",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-24T01:10+07:00",
+   "at": "2026-12-24T08:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Lịch thi đấu bóng đá hôm nay (24/12): Cúp QG Thổ Nhĩ Kỳ, VĐQG Thái Lan",
-     "url": "https://bongdaplus.vn/lich-thi-dau-bong-da/lich-thi-dau-bong-da-hom-nay-24-12-5335622612.html"
+     "source": "CafeF",
+     "title": "Hà Nội rào chắn 1,25 km đường Cổ Linh, hạn chế xe tải lớn và xe khách ban ngày",
+     "url": "https://cafef.vn/ha-noi-rao-chan-125-km-duong-co-linh-han-che-xe-tai-lon-va-xe-khach-ban-ngay-188261223155625504.chn"
     }
    ],
-   "term": "cúp thổ nhĩ kỳ",
+   "term": "xây dựng đường",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T08:20+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Lịch nghỉ Tết Nguyên đán 2027: Mùng mấy Tết người lao động đi làm lại?",
+     "url": "https://cafef.vn/lich-nghi-tet-nguyen-dan-2027-mung-may-tet-nguoi-lao-dong-di-lam-lai-188261223133444031.chn"
+    }
+   ],
+   "term": "lịch nghỉ tết dương lịch 2027",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T08:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "OhmyNews",
+     "title": "마약 8톤 압수에 3만 명 체포, 캄보디아가 마약 통로 됐다",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296922"
+    }
+   ],
+   "term": "캄보디아",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T08:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Tên lửa hạt nhân Sarmat có thể xuyên thủng hệ thống phòng thủ tên lửa của Mỹ?",
+     "url": "https://www.24h.com.vn/tin-tuc-quoc-te/ten-lua-hat-nhan-sarmat-co-the-xuyen-thung-he-thong-phong-thu-ten-lua-cua-my-c415a1821647.html"
+    }
+   ],
+   "term": "rs-28 sarmat",
    "traffic": 100,
    "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T08:00+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
+     "url": "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html"
+    }
+   ],
+   "term": "phó giáo sư",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T07:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Giá xăng dầu bán lẻ sáng nay 24.12",
+     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-sang-nay-2412-1821950.ldo"
+    }
+   ],
+   "term": "xăng",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   }
  ],
  "education": {
@@ -175,6 +181,25 @@
    "traffic": 500,
    "traffic_label": "500+"
   },
+  "lịch nghỉ tết dương lịch 2027": {
+   "at": "2026-12-24T08:20+07:00",
+   "education": true,
+   "first_seen": "2026-12-24T10:42+07:00",
+   "last_seen": "2026-12-24T10:42+07:00",
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Lịch nghỉ Tết Nguyên đán 2027: Mùng mấy Tết người lao động đi làm lại?",
+     "url": "https://cafef.vn/lich-nghi-tet-nguyen-dan-2027-mung-may-tet-nguoi-lao-dong-di-lam-lai-188261223133444031.chn"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "lịch nghỉ tết dương lịch 2027",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
   "môn thi tuyển sinh lớp 10 năm 2027": {
    "at": "2026-12-24T05:50+07:00",
    "education": true,
@@ -193,146 +218,159 @@
    "term": "môn thi tuyển sinh lớp 10 năm 2027",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  "phó giáo sư": {
+   "at": "2026-12-24T08:00+07:00",
+   "education": true,
+   "first_seen": "2026-12-24T10:42+07:00",
+   "last_seen": "2026-12-24T10:42+07:00",
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
+     "url": "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "phó giáo sư",
+   "traffic": 200,
+   "traffic_label": "200+"
   }
  },
  "hcm": [
+  {
+   "at": "2026-12-24T09:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "59 lời chúc Giáng sinh 2026 hay nhất, ý nghĩa nhất dành cho người yêu, gia đình, bạn bè đồng nghiệp",
+     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/59-loi-chuc-giang-sinh-2026-hay-nhat-y-nghia-nhat-danh-cho-nguoi-yeu-gia-dinh-ban-be-dong-nghiep-c64a1821703.html"
+    }
+   ],
+   "term": "lời chúc giáng sinh",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T08:10+07:00",
+   "education": false,
+   "news": [],
+   "term": "tịch thu",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T08:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Giá xăng dầu bán lẻ sáng nay 24.12",
+     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-sang-nay-2412-1821950.ldo"
+    }
+   ],
+   "term": "xăng",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-24T08:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Cha con 'vua rác' gốc Việt có thể đối mặt 90 năm tù",
+     "url": "https://vnexpress.net/cha-con-vua-rac-goc-viet-co-the-doi-mat-90-nam-tu-5159334.html"
+    }
+   ],
+   "term": "thị trưởng thành phố oakland",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T07:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Xuất hiện ảnh tên lửa Nga lao xuống cầu đông xe ở Kiev",
+     "url": "https://vnexpress.net/xuat-hien-anh-ten-lua-nga-lao-xuong-cau-dong-xe-o-kiev-5159542.html"
+    }
+   ],
+   "term": "nga",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số Cần Thơ hôm nay 23.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-can-tho-hom-nay-2312-1821651.ldo"
+    }
+   ],
+   "term": "xstn",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-24T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Các điểm đến Việt Nam được truyền thông quốc tế vinh danh 2026",
+     "url": "https://vnexpress.net/cac-diem-den-viet-nam-duoc-truyen-thong-quoc-te-vinh-danh-2026-5159218.html"
+    }
+   ],
+   "term": "việt nam",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-24T06:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Saostar",
+     "title": "Phương Mỹ Chi công khai hạnh phúc với con nuôi Hoài Linh",
+     "url": "https://www.saostar.vn/am-nhac/phuong-my-chi-cong-khai-hanh-phuc-voi-con-nuoi-hoai-linh-202612231726003148.html"
+    }
+   ],
+   "term": "phương mỹ chi",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-24T06:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "10 gia đình giàu nhất thế giới năm 2026",
+     "url": "https://ngoisao.vnexpress.net/10-gia-dinh-giau-nhat-the-gioi-nam-2026-5159140.html"
+    }
+   ],
+   "term": "giàu",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
   {
    "at": "2026-12-24T06:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Không khí lạnh mạnh tràn về vào đêm Giáng sinh",
-     "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-vao-dem-giang-sinh-20261223204922685.htm"
+     "source": "People.com",
+     "title": "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’",
+     "url": "https://people.com/the-carpenters-merry-christmas-darling-choir-teacher-12385855"
     }
    ],
-   "term": "giáng sinh",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-24T05:50+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Thi lớp 10 năm 2027 vẫn với ba môn",
-     "url": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
-    }
-   ],
-   "term": "môn thi tuyển sinh lớp 10 năm 2027",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-24T05:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số miền Nam hôm nay 21.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-hom-nay-2112-1820630.ldo"
-    }
-   ],
-   "term": "xổ số thứ năm hàng tuần",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-23T22:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Al Ahli - Al Nassr: Ronaldo đoạt danh hiệu thứ 38 (Siêu cúp Saudi Arabia)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-ahli-al-nassr-loi-the-mong-manh-sieu-cup-saudi-arabia-c48a1821669.html"
-    }
-   ],
-   "term": "al-ahli saudi đấu với al-nassr",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-23T21:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Vietnam.vn",
-     "title": "Ngân hàng số gián đoạn giữa cao điểm giao dịch",
-     "url": "https://www.vietnam.vn/ngan-hang-so-gian-doan-giua-cao-diem-giao-dich"
-    }
-   ],
-   "term": "timo bank",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T19:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thanh Niên",
-     "title": "Giá USD hôm nay 23.12.2026: Quay đầu giảm mạnh cùng chiều euro, bảng Anh",
-     "url": "https://thanhnien.vn/gia-usd-hom-nay-23122026-quay-dau-giam-manh-cung-chieu-euro-bang-anh-185261223082807682.htm"
-    }
-   ],
-   "term": "đô la mỹ",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-23T18:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Huyền Lizzie và 4 nữ diễn viên phim VTV gây sốt màn ảnh nhỏ năm 2026",
-     "url": "https://dantri.com.vn/giai-tri/huyen-lizzie-va-4-nu-dien-vien-phim-vtv-gay-sot-man-anh-nho-nam-2026-20261223171458285.htm"
-    }
-   ],
-   "term": "diễn viên",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-23T18:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Bắc hôm nay ngày 23/12/2026: XSMB thứ Tư 23/12",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-23-12-2026-xsmb-thu-tu-23-12-2587623.html"
-    }
-   ],
-   "term": "xsmb",
-   "traffic": 20000,
-   "traffic_label": "20000+"
-  },
-  {
-   "at": "2026-12-23T16:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Sóc Trăng hôm nay ngày 23.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-soc-trang-hom-nay-ngay-2312-1821666.ldo"
-    }
-   ],
-   "term": "xổ số miền nam",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-23T13:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Cách khai báo xe đã bán chưa sang tên trên VNeTraffic",
-     "url": "https://tuoitre.vn/video/cach-khai-bao-xe-da-ban-chua-sang-ten-tren-vnetraffic-205499.htm"
-    }
-   ],
-   "term": "nghị định 168/2024/nđ–cp",
+   "term": "merry christmas song",
    "traffic": 200,
    "traffic_label": "200+"
   }

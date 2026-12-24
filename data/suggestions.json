@@ -37,14 +37,14 @@
   ],
   "tuyển sinh lớp 10": [
    "tuyển sinh lớp 10 năm 2027",
-   "tuyển sinh lớp 10 năm học 2027 2028",
-   "tuyển sinh lớp 10 năm 2027 tphcm",
    "tuyển sinh lớp 10 thi mấy môn",
-   "tuyển sinh lớp 10 khánh hòa 2027 2028",
    "tuyển sinh lớp 10 trường thpt chuyên trần đại nghĩa",
    "tuyển sinh lớp 10 năm 2026 tphcm",
    "tuyển sinh lớp 10 khánh hòa 2026 2027",
-   "tuyển sinh lớp 10 năm 2026 2027"
+   "tuyển sinh lớp 10 năm 2027 tphcm",
+   "tuyển sinh lớp 10 tphcm",
+   "tuyển sinh lớp 10 2026",
+   "tuyển sinh lớp 10 trường marie curie hà nội"
   ],
   "tuyển sinh lớp 6": [
    "tuyển sinh lớp 6 trần đại nghĩa 2026 2027",
@@ -97,15 +97,15 @@
  },
  "hoc-phi": {
   "học bổng": [
+   "học bổng hiệp định hungary 2027",
    "học bổng chính phủ",
    "học bổng stem",
-   "học bổng hiệp định hungary 2027",
+   "học bổng ulaw",
    "học bổng 179",
-   "học bổng nghị định 179",
    "học bổng ueh",
-   "học bổng stem chính phủ",
    "học bổng mitsubishi ufj",
-   "học bổng ctu"
+   "học bổng nghị định 179",
+   "học bổng stem chính phủ"
   ],
   "học phí": [
    "học phí hcmus",
@@ -164,7 +164,7 @@
    "ielts online tests",
    "ielts là gì",
    "ielts listening",
-   "ielts mentor"
+   "ielts speaking"
   ]
  },
  "thi-cu": {
@@ -185,10 +185,10 @@
    "đánh giá năng lực đại học sư phạm hà nội",
    "đánh giá năng lực chuyên biệt",
    "đánh giá năng lực tphcm",
-   "đánh giá năng lực giáo viên",
    "đánh giá năng lực hsa",
    "đánh giá năng lực là gì",
-   "đánh giá năng lực y khoa"
+   "đánh giá năng lực hồ chí minh",
+   "đánh giá năng lực 2026"
   ]
  },
  "tphcm": {
@@ -223,9 +223,9 @@
    "tuyển sinh đại học dược hà nội 2022",
    "tuyển sinh lớp 10 năm 2027",
    "tuyển sinh đại học dược hà nội 2022 filetype pdf",
+   "tuyển sinh đại học năm 2027",
    "tuyển sinh 2027",
-   "tuyển sinh đầu cấp",
-   "tuyển sinh đại học năm 2027"
+   "tuyển sinh đầu cấp"
   ],
   "điểm chuẩn": [
    "điểm chuẩn lớp 10 năm 2026",
@@ -236,8 +236,7 @@
    "điểm chuẩn neu 2026",
    "điểm chuẩn bách khoa",
    "điểm chuẩn ueh",
-   "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm",
-   "điểm chuẩn bách khoa 2026"
+   "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm"
   ]
  }
 }
