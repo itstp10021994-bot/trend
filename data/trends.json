@@ -1,6 +1,62 @@
 {
  "current": [
   {
+   "at": "2026-12-26T04:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
+     "url": "https://vnexpress.net/sieu-trang-xuat-hien-dem-giang-sinh-5159913.html"
+    }
+   ],
+   "term": "siêu trăng đêm giáng sinh",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T00:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "New York Post",
+     "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
+     "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/"
+    }
+   ],
+   "term": "nba",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-26T00:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tuổi Trẻ",
+     "title": "GELEX bắt tay hợp tác quốc tế lĩnh vực blockchain và tài chính số",
+     "url": "https://tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm"
+    }
+   ],
+   "term": "fpt",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T00:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BenhVien108",
+     "title": "nowgoal khuyến mãi hôm nay",
+     "url": "https://www.benhvien108.vn/dia-chi/nowgoal-khuyen-mai-hom-nay/"
+    }
+   ],
+   "term": "nowgoal",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
    "at": "2026-12-25T23:20+07:00",
    "education": false,
    "news": [
@@ -15,13 +71,27 @@
    "traffic_label": "100+"
   },
   {
+   "at": "2026-12-25T22:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "WXLV",
+     "title": "Stealing Christmas?: Trump official blocked from sending 'religious' Christmas messages",
+     "url": "https://abc45.com/news/nation-world/stealing-christmas-trump-official-blocked-from-sending-religious-christmas-messages-secretary-brooke-rollins-department-of-agriculture-injunction-christianity-easter-law"
+    }
+   ],
+   "term": "merry christmas wishes",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
    "at": "2026-12-25T22:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "BBC",
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
+     "source": "The Guardian",
+     "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
     }
    ],
    "term": "kramatorsk",
@@ -33,9 +103,9 @@
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Đình Bắc lập cú đúp, CAHN thắng đậm Bắc Ninh",
-     "url": "https://vietnamnet.vn/dinh-bac-lap-cu-dup-cahn-thang-dam-bac-ninh-2588501.html"
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Công an Hà Nội - Bắc Ninh: Rực rỡ Đình Bắc, đại tiệc 7 bàn (V-League)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-cong-an-ha-noi-bac-ninh-ruc-ro-dinh-bac-v-league-c48a1822233.html"
     }
    ],
    "term": "thứ hạng của cahn gặp câu lạc bộ bóng đá bắc ninh",
@@ -53,36 +123,8 @@
     }
    ],
    "term": "tuấn voi",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-25T20:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
-     "url": "https://vnexpress.net/sieu-trang-xuat-hien-dem-giang-sinh-5159913.html"
-    }
-   ],
-   "term": "siêu trăng giáng sinh",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-25T20:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Khách quên túi xách chứa tài sản gần 5 tỉ đồng ở sân bay Tân Sơn Nhất",
-     "url": "https://laodong.vn/du-lich/tin-tuc/khach-quen-tui-xach-chua-tai-san-gan-5-ti-dong-o-san-bay-tan-son-nhat-1822504.html"
-    }
-   ],
-   "term": "cảng hàng không quốc tế tân sơn nhất",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
    "at": "2026-12-25T20:40+07:00",
@@ -91,48 +133,6 @@
    "term": "погода завтра",
    "traffic": 200,
    "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-25T20:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Weather forecast tonight and tomorrow, December 26",
-     "url": "https://news.laodong.vn/video-xa-hoi/ban-tin-du-bao-thoi-tiet-dem-nay-va-ngay-mai-2612-1822855.ldo"
-    }
-   ],
-   "term": "weather tomorrow",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-25T20:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Thanh Niên",
-     "title": "Bảng xếp hạng V-League mới nhất: Nam Định vô địch lượt đi, CLB CAHN ngậm ngùi tốp 2, HAGL thoát đáy",
-     "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-vo-dich-luot-di-clb-cahn-ngam-ngui-top-2-hagl-thoat-day-185261225211647875.htm"
-    }
-   ],
-   "term": "bxh v league",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T19:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
-     "url": "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html"
-    }
-   ],
-   "term": "đô la mỹ",
-   "traffic": 500,
-   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -351,6 +351,48 @@
  },
  "hcm": [
   {
+   "at": "2026-12-26T05:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Giá xăng dầu bán lẻ sáng nay 25.12",
+     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-sang-nay-2512-1822577.ldo"
+    }
+   ],
+   "term": "giá dầu",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T00:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "New York Post",
+     "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
+     "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/"
+    }
+   ],
+   "term": "nba",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T00:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BenhVien108",
+     "title": "nowgoal cập nhật link an toàn",
+     "url": "https://www.benhvien108.vn/dia-chi/nowgoal-cap-nhat-link-an-toan/"
+    }
+   ],
+   "term": "nowgoal",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
    "at": "2026-12-25T21:50+07:00",
    "education": false,
    "news": [
@@ -361,36 +403,22 @@
     }
    ],
    "term": "tuấn voi",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-25T21:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Đình Bắc lập cú đúp, CAHN thắng đậm Bắc Ninh",
-     "url": "https://vietnamnet.vn/dinh-bac-lap-cu-dup-cahn-thang-dam-bac-ninh-2588501.html"
+     "source": "Tin tức 24h",
+     "title": "Đình Bắc ghi 2 bàn & 1 kiến tạo, giúp Công an Hà Nội đua vô địch V-League",
+     "url": "https://www.24h.com.vn/bong-da/dinh-bac-ghi-2-ban-1-kien-tao-giup-cong-an-ha-noi-dua-vo-dich-v-league-c48a1822239.html"
     }
    ],
    "term": "thứ hạng của cahn gặp câu lạc bộ bóng đá bắc ninh",
    "traffic": 5000,
    "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-25T20:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Thời tiết Hà Nội rét nhất từ đầu mùa, nhiệt độ 3 ngày tới thấp nhất 8 độ C",
-     "url": "https://laodong.vn/du-lich/cong-dong/thoi-tiet-ha-noi-ret-nhat-tu-dau-mua-nhiet-do-3-ngay-toi-thap-nhat-8-do-c-1822620.html"
-    }
-   ],
-   "term": "thời tiết ngày mai",
-   "traffic": 20000,
-   "traffic_label": "20000+"
   },
   {
    "at": "2026-12-25T20:40+07:00",
@@ -411,14 +439,28 @@
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Weather forecast tonight and tomorrow, December 26",
-     "url": "https://news.laodong.vn/video-xa-hoi/ban-tin-du-bao-thoi-tiet-dem-nay-va-ngay-mai-2612-1822855.ldo"
+     "source": "Hindustan Times",
+     "title": "Ludhiana braces for stormy weekend as IMD issues orange alert for rain, hail | Hindustan Times",
+     "url": "https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-braces-for-stormy-weekend-as-imd-issues-orange-alert-for-rain-hail-101798219235266.html"
     }
    ],
    "term": "weather tomorrow",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T19:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The Guardian",
+     "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
+    }
+   ],
+   "term": "harry potter tv series",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-25T18:30+07:00",
@@ -447,48 +489,6 @@
    "term": "xổ số miền nam ngày 25 tháng 12",
    "traffic": 2000,
    "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-25T18:00+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Trường học ở Hà Nội chủ động ứng phó với rét đậm",
-     "url": "https://laodong.vn/giao-duc/truong-hoc-o-ha-noi-chu-dong-ung-pho-voi-ret-dam-1822836.ldo"
-    }
-   ],
-   "term": "trường học",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-25T15:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tuổi Trẻ",
-     "title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
-     "url": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm"
-    }
-   ],
-   "term": "thuế",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-25T13:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Sầu riêng lập kỷ lục xuất khẩu 4,33 tỷ USD, giá trong nước bắt đầu hạ nhiệt",
-     "url": "https://dantri.com.vn/kinh-doanh/sau-rieng-lap-ky-luc-xuat-khau-433-ty-usd-gia-trong-nuoc-bat-dau-ha-nhiet-20261225081622691.htm"
-    }
-   ],
-   "term": "báo điện tử soha",
-   "traffic": 200,
-   "traffic_label": "200+"
   }
  ]
 }
