@@ -90,8 +90,8 @@
    "lương giáo viên tiểu học",
    "lương giáo viên cấp 3 bao nhiêu tiền một tháng",
    "lương giáo viên cấp 2 bao nhiêu tiền một tháng",
-   "lương giáo viên cấp 1 bao nhiêu tiền một tháng",
    "lương giáo viên 2027",
+   "lương giáo viên cấp 1 bao nhiêu tiền một tháng",
    "lương giáo viên bao nhiêu"
   ]
  },
@@ -99,24 +99,24 @@
   "học bổng": [
    "học bổng chính phủ",
    "học bổng stem",
-   "học bổng hiệp định hungary 2027",
    "học bổng 179",
+   "học bổng chính phủ hungary 2027",
    "học bổng ueh",
-   "học bổng hungary",
    "học bổng nghị định 179",
    "học bổng stem chính phủ",
+   "học bổng ctu",
    "học bổng chính phủ hungary"
   ],
   "học phí": [
    "học phí hcmus",
-   "học phí vinschool",
    "học phí rmit",
    "học phí ueh",
    "học phí đại học bách khoa hà nội",
    "học phí neu",
    "học phí vmu",
    "học phí hust",
-   "học phí phenikaa"
+   "học phí phenikaa",
+   "học phí trường thiếu sinh quân miền bắc"
   ]
  },
  "nghe-nghiep": {
@@ -170,8 +170,8 @@
  "thi-cu": {
   "thi tốt nghiệp thpt": [
    "thi tốt nghiệp thpt 2026",
-   "thi tốt nghiệp thpt bao nhiêu môn",
    "thi tốt nghiệp thpt 2027 gồm những môn nào",
+   "thi tốt nghiệp thpt bao nhiêu môn",
    "thi tốt nghiệp thpt 2027",
    "thi tốt nghiệp thpt 2025",
    "thi tốt nghiệp thpt 2027 vào ngày nào",
@@ -220,12 +220,12 @@
    "tuyển sinh 247",
    "tuyển sinh đại học dược hà nội 2022",
    "tuyển sinh đại học dược hà nội 2022 filetype pdf",
-   "tuyển sinh lớp 10 năm 2027",
    "tuyển sinh đại học năm 2027",
    "tuyển sinh 2027",
    "tuyển sinh đầu cấp",
    "tuyển sinh đại học dược hà nội 2026",
-   "tuyển sinh 10"
+   "tuyển sinh lớp 10 năm 2027",
+   "tuyển sinh lớp 10"
   ],
   "điểm chuẩn": [
    "điểm chuẩn lớp 10 năm 2026",
