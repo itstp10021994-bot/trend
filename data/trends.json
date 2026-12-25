@@ -1,136 +1,142 @@
 {
  "current": [
   {
-   "at": "2026-12-25T09:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VietnamBiz",
-     "title": "Giá heo hơi hôm nay 25/12: Điều chỉnh nhẹ, thêm ba địa phương về mức 49.000 đồng/kg",
-     "url": "https://vietnambiz.vn/gia-heo-hoi-hom-nay-2512-dieu-chinh-nhe-them-ba-dia-phuong-ve-muc-49000-dongkg-2026122564254799.htm"
-    }
-   ],
-   "term": "giá heo hơi hôm nay",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-25T09:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Dự đoán tuổi Mùi năm Đinh Mùi 2027",
-     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/du-doan-tuoi-mui-nam-dinh-mui-2027-c64a1821714.html"
-    }
-   ],
-   "term": "thắt lưng buộc bụng",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-25T09:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Đà Nẵng - Công an Hà Nội: Nghẹt thở tới tận phút cuối (V-League)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-da-nang-cong-an-ha-noi-quang-hai-toa-sang-ruc-ro-v-league-c48a1821046.html"
-    }
-   ],
-   "term": "nguyễn quang hải",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T09:00+07:00",
-   "education": false,
-   "news": [],
-   "term": "công văn 20931/btc-cst",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T08:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Máy bay Airbus A321 hạ cánh xuống sân bay Long Thành sáng nay",
-     "url": "https://dantri.com.vn/thoi-su/may-bay-airbus-a321-ha-canh-xuong-san-bay-long-thanh-sang-nay-20261225042357337.htm"
-    }
-   ],
-   "term": "sân bay quốc tế long thành",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T08:40+07:00",
+   "at": "2026-12-25T17:00+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott ngày 24.12: Power 6/55 và Max 3D Pro",
-     "url": "https://laodong.vn/ban-doc/ket-qua-xo-so-vietlott-ngay-2412-power-655-va-max-3d-pro-1822265.ldo"
+     "title": "Kết quả xổ số miền Nam hôm nay 24.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-hom-nay-2412-1822337.ldo"
     }
    ],
-   "term": "vietlott power 6 55",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-25T08:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Quân đội nhân dân",
-     "title": "Đồng chí Thượng tá PHAN VIẾT TỊNH từ trần",
-     "url": "https://www.qdnd.vn/ban-doc/tin-buon/dong-chi-thuong-ta-phan-viet-tinh-tu-tran-1070547"
-    }
-   ],
-   "term": "thượng tá",
+   "term": "sổ xố hôm nay",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-25T08:20+07:00",
+   "at": "2026-12-25T16:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Chứng khoán mất hơn 34 điểm, nghịch lý dòng tiền trước thềm năm 2027",
-     "url": "https://vietnamnet.vn/chung-khoan-mat-hon-34-diem-nghich-ly-dong-tien-truoc-them-nam-2027-2588272.html"
+     "source": "Báo Dân trí",
+     "title": "Loạt dự án nhà ở xã hội giá từ 30 triệu đồng/m2 tại Hà Nội",
+     "url": "https://dantri.com.vn/bat-dong-san/loat-du-an-nha-o-xa-hoi-gia-tu-30-trieu-dongm2-tai-ha-noi-20261225113036263.htm"
     }
    ],
-   "term": "thị trường",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "nhà ở xã hội",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-25T08:00+07:00",
+   "at": "2026-12-25T15:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Lập tức phong tỏa, tịch thu 392 đồng tiền vàng, 18 đồng tiền bạc trị giá hơn 11.600 tỷ đồng trong vườn nhà người nông dân",
-     "url": "https://www.24h.com.vn/kinh-doanh/lap-tuc-phong-toa-tich-thu-392-dong-tien-vang-18-dong-tien-bac-tri-gia-hon-11600-ty-dong-trong-vuon-nha-nguoi-nong-dan-c161a1820883.html"
+     "source": "VnExpress",
+     "title": "Bộ Tài chính: Ngưỡng miễn thuế 1 tỷ đồng với hộ kinh doanh là phù hợp",
+     "url": "https://vnexpress.net/bo-tai-chinh-nguong-mien-thue-1-ty-dong-voi-ho-kinh-doanh-la-phu-hop-5160263.html"
     }
    ],
-   "term": "tiền",
+   "term": "thuế",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-25T14:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BBC",
+     "title": "Harry Potter fans in Bridgnorth share excitement over new TV series",
+     "url": "https://www.bbc.com/news/articles/cm8xxpr7edxwo"
+    }
+   ],
+   "term": "hbo",
    "traffic": 2000,
    "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-25T08:00+07:00",
+   "at": "2026-12-25T14:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Đường dây trộn thuốc giảm đau làm giả 71 loại đông y thu lợi 48 tỷ đồng",
+     "url": "https://vnexpress.net/duong-day-tron-thuoc-giam-dau-lam-gia-71-loai-dong-y-thu-loi-48-ty-dong-5159677.html"
+    }
+   ],
+   "term": "thuốc giả",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-25T13:50+07:00",
    "education": false,
    "news": [
     {
      "source": "CafeF",
-     "title": "Khối tài sản 322 tỷ đồng của Việt Hương trong 2 năm",
-     "url": "https://cafef.vn/khoi-tai-san-322-ty-dong-cua-viet-huong-trong-2-nam-188261224112730404.chn"
+     "title": "Niềm vui lớn của \"gã khổng lồ\" 45 tuổi giữa biển khơi Việt Nam",
+     "url": "https://cafef.vn/niem-vui-lon-cua-ga-khong-lo-45-tuoi-giua-bien-khoi-viet-nam-188261225135127246.chn"
     }
    ],
-   "term": "việt hương",
+   "term": "báo điện tử soha",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T13:40+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Cô gái được gia đình chi hơn 7 tỷ đồng để đi du học Ireland: Sau khi tốt nghiệp trở về nước làm công việc lương 8 triệu đồng/tháng",
+     "url": "https://cafef.vn/co-gai-duoc-gia-dinh-chi-hon-7-ty-dong-de-di-du-hoc-ireland-sau-khi-tot-nghiep-tro-ve-nuoc-lam-cong-viec-luong-8-trieu-dong-thang-18826122416482571.chn"
+    }
+   ],
+   "term": "du học",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-25T13:10+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Nam sinh viên gác việc học tập, đến đảo Song Tử Tây canh giữ chủ quyền Tổ quốc",
+     "url": "https://www.24h.com.vn/media-24h/nam-sinh-vien-gac-viec-hoc-tap-den-dao-song-tu-tay-canh-giu-chu-quyen-to-quoc-c762a1821888.html"
+    }
+   ],
+   "term": "máy bay trực thăng",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T12:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Saostar",
+     "title": "Phương Mỹ Chi công khai tình cảm với người thương",
+     "url": "https://www.saostar.vn/giai-tri/phuong-my-chi-cong-khai-tinh-cam-voi-nguoi-thuong-202612230307251989.html"
+    }
+   ],
+   "term": "hoài linh",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-25T12:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tuổi Trẻ",
+     "title": "Nữ 'đại gia địa ốc' Phạm Thị Hường bị cáo buộc gây thiệt hại 606 tỉ và chiếm đoạt 200 tỉ",
+     "url": "https://tuoitre.vn/cuu-bi-thu-tinh-binh-duong-cu-nhan-418000-usd-va-233-ti-dong-tu-nu-dai-gia-dia-oc-pham-thi-huong-100261225094415391.htm"
+    }
+   ],
+   "term": "bình dương",
    "traffic": 2000,
    "traffic_label": "2000+"
   }
@@ -155,6 +161,25 @@
    "term": "bộ giáo dục và đào tạo",
    "traffic": 2000,
    "traffic_label": "200+"
+  },
+  "du học": {
+   "at": "2026-12-25T13:40+07:00",
+   "education": true,
+   "first_seen": "2026-12-25T17:27+07:00",
+   "last_seen": "2026-12-25T17:27+07:00",
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Cô gái được gia đình chi hơn 7 tỷ đồng để đi du học Ireland: Sau khi tốt nghiệp trở về nước làm công việc lương 8 triệu đồng/tháng",
+     "url": "https://cafef.vn/co-gai-duoc-gia-dinh-chi-hon-7-ty-dong-de-di-du-hoc-ireland-sau-khi-tot-nghiep-tro-ve-nuoc-lam-cong-viec-luong-8-trieu-dong-thang-18826122416482571.chn"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "du học",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   "học sinh": {
    "at": "2026-12-23T17:20+07:00",
@@ -210,6 +235,25 @@
     "Cả nước"
    ],
    "term": "lịch nghỉ tết dương lịch 2027",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  "máy bay trực thăng": {
+   "at": "2026-12-25T13:10+07:00",
+   "education": true,
+   "first_seen": "2026-12-25T17:27+07:00",
+   "last_seen": "2026-12-25T17:27+07:00",
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Nam sinh viên gác việc học tập, đến đảo Song Tử Tây canh giữ chủ quyền Tổ quốc",
+     "url": "https://www.24h.com.vn/media-24h/nam-sinh-vien-gac-viec-hoc-tap-den-dao-song-tu-tay-canh-giu-chu-quyen-to-quoc-c762a1821888.html"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "máy bay trực thăng",
    "traffic": 200,
    "traffic_label": "200+"
   },
@@ -294,6 +338,132 @@
  },
  "hcm": [
   {
+   "at": "2026-12-25T16:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "thethaovanhoa.vn",
+     "title": "XSMN 25/12- Kết quả xổ số miền Nam hôm nay 25/12/2026 - Trực tiếp xổ số hôm nay ngày 25 tháng 12",
+     "url": "https://thethaovanhoa.vn/xsmn-25-12-ket-qua-xo-so-mien-nam-hom-nay-25-12-2026-truc-tiep-xo-so-hom-nay-ngay-25-thang-12-20261224144614163.htm"
+    }
+   ],
+   "term": "xs mn",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-25T15:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Bộ Tài chính: Ngưỡng miễn thuế 1 tỷ đồng với hộ kinh doanh là phù hợp",
+     "url": "https://vnexpress.net/bo-tai-chinh-nguong-mien-thue-1-ty-dong-voi-ho-kinh-doanh-la-phu-hop-5160263.html"
+    }
+   ],
+   "term": "thuế",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-25T13:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Niềm vui lớn của \"gã khổng lồ\" 45 tuổi giữa biển khơi Việt Nam",
+     "url": "https://cafef.vn/niem-vui-lon-cua-ga-khong-lo-45-tuoi-giua-bien-khoi-viet-nam-188261225135127246.chn"
+    }
+   ],
+   "term": "báo điện tử soha",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T13:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Cựu Bí thư Bình Dương Trần Văn Nam bị cáo buộc 'ưu ái' doanh nghiệp thân quen",
+     "url": "https://vnexpress.net/cuu-bi-thu-binh-duong-tran-van-nam-bi-cao-buoc-uu-ai-doanh-nghiep-than-quen-5160105.html"
+    }
+   ],
+   "term": "bình dương",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-25T13:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Nguyên nhân giá xăng dầu đồng loạt tăng, xăng E10 lên hơn 18.600 đồng/lít",
+     "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-xang-dau-dong-loat-tang-xang-e10-len-hon-18600-donglit-20261225115804953.htm"
+    }
+   ],
+   "term": "giá dầu",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T12:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Cần lộ trình trả lương theo vị trí việc làm",
+     "url": "https://vnexpress.net/can-lo-trinh-tra-luong-theo-vi-tri-viec-lam-5159892.html"
+    }
+   ],
+   "term": "tiền lương",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T11:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tiền Phong",
+     "title": "Quyết định gây bất ngờ của NSƯT Thành Lộc",
+     "url": "https://tienphong.vn/quyet-dinh-gay-bat-ngo-cua-nsut-thanh-loc-post1906084.tpo"
+    }
+   ],
+   "term": "thành lộc",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-25T11:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Bên trong kíp trực điều hành chuyến bay mới nhất ở sân bay Long Thành",
+     "url": "https://znews.vn/ben-trong-kip-truc-dieu-hanh-chuyen-bay-moi-nhat-o-san-bay-long-thanh-post1705848.html"
+    }
+   ],
+   "term": "sân bay quốc tế long thành",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-25T09:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tuổi Trẻ",
+     "title": "FIFA ra quyết định lịch sử, cầu thủ Việt Nam sẽ được hưởng lợi ra sao?",
+     "url": "https://tuoitre.vn/fifa-ra-quyet-dinh-lich-su-cau-thu-viet-nam-se-duoc-huong-loi-ra-sao-100261221205814087.htm"
+    }
+   ],
+   "term": "câu lạc bộ bóng đá barcelona",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
    "at": "2026-12-25T08:00+07:00",
    "education": false,
    "news": [
@@ -306,132 +476,6 @@
    "term": "việt hương",
    "traffic": 1000,
    "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-25T07:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Dự đoán tuổi Mùi năm Đinh Mùi 2027",
-     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/du-doan-tuoi-mui-nam-dinh-mui-2027-c64a1821714.html"
-    }
-   ],
-   "term": "đinh mùi",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-25T07:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Ví điện tử do Shark Bình sáng lập sắp ngừng hoạt động",
-     "url": "https://vnexpress.net/vi-dien-tu-do-shark-binh-sang-lap-sap-ngung-hoat-dong-5159726.html"
-    }
-   ],
-   "term": "thanh toán",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T07:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Bức xúc vì ứng dụng ngân hàng 'bảo trì' đột xuất kéo dài",
-     "url": "https://vnexpress.net/buc-xuc-vi-ung-dung-ngan-hang-bao-tri-dot-xuat-keo-dai-5159496.html"
-    }
-   ],
-   "term": "bao moi",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Không khí lạnh mạnh tràn xuống miền Bắc, tâm điểm rét đậm, rét hại khi nào?",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/khong-khi-lanh-manh-tran-xuong-mien-bac-tam-diem-ret-dam-ret-hai-khi-nao-c46a1821997.html"
-    }
-   ],
-   "term": "thời tiết",
-   "traffic": 20000,
-   "traffic_label": "20000+"
-  },
-  {
-   "at": "2026-12-25T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Giá vàng hôm nay 25/12: Bất ngờ tăng trở lại",
-     "url": "https://www.24h.com.vn/kinh-doanh/gia-vang-hom-nay-25-12-bat-ngo-tang-tro-lai-c161a1821996.html"
-    }
-   ],
-   "term": "bảo tín mạnh hải",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-25T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "FOX Weather",
-     "title": "Deadly Christmas storm drenches East Coast with hundreds of flight cancellations, 250K without power across US",
-     "url": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding"
-    }
-   ],
-   "term": "weather",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-25T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Sóc Trăng hôm nay ngày 23.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-soc-trang-hom-nay-ngay-2312-1821666.ldo"
-    }
-   ],
-   "term": "xổ số đồng nai",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-25T06:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Lập tức phong tỏa, tịch thu 392 đồng tiền vàng, 18 đồng tiền bạc trị giá hơn 11.600 tỷ đồng trong vườn nhà người nông dân",
-     "url": "https://www.24h.com.vn/kinh-doanh/lap-tuc-phong-toa-tich-thu-392-dong-tien-vang-18-dong-tien-bac-tri-gia-hon-11600-ty-dong-trong-vuon-nha-nguoi-nong-dan-c161a1820883.html"
-    }
-   ],
-   "term": "tiền",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-25T06:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "TP HCM hụt gần 52.000 tỷ đồng chỉ tiêu thu từ đất",
-     "url": "https://vnexpress.net/tp-hcm-hut-gan-52-000-ty-dong-chi-tieu-thu-tu-dat-5159883.html"
-    }
-   ],
-   "term": "đất",
-   "traffic": 100,
-   "traffic_label": "100+"
   }
  ]
 }
