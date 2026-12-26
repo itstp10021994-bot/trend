@@ -105,18 +105,17 @@
  "hoc-phi": {
   "học bổng": [
    "học bổng gachon",
-   "học bổng hiệp định hungary việt nam 2026",
-   "học bổng hungary",
+   "học bổng hiệp định hungary 2027",
    "học bổng chính phủ hungary",
    "học bổng 179 hcmus",
    "học bổng moe 2027",
    "học bổng ueh k52",
    "học bổng kkht ctu",
    "học bổng thạc sĩ việt nam",
-   "học bổng 179 chính phủ"
+   "học bổng 179 chính phủ",
+   "học bổng saigonchildren"
   ],
   "học phí": [
-   "học phí huit",
    "học phí đại học ngoại thương 2026",
    "học phí y thái bình 2026",
    "học phí rmit hà nội",
@@ -125,7 +124,8 @@
    "học phí sư phạm",
    "học phí trường đại học fpt",
    "học phí vimaru",
-   "học phí mầm non vinschool 2026"
+   "học phí mầm non vinschool 2026",
+   "học phí y phạm ngọc thạch 2026"
   ]
  },
  "nghe-nghiep": {
@@ -173,7 +173,7 @@
    "ielts listening practice test",
    "ielts cambridge",
    "ielts reading test",
-   "ieltsprime",
+   "ieltspeed",
    "ielts dictionary",
    "ielts listening practice",
    "ieltsonlinetests",
@@ -232,15 +232,15 @@
  },
  "tuyen-sinh": {
   "tuyển sinh": [
-   "tuyển sinh ajc 2027",
-   "tuyển sinh đại học thuỷ lợi 2027",
+   "tuyển sinh 10 tphcm",
    "tuyển sinh học viện báo chí và tuyên truyền",
    "tuyển sinh quân đội 2027",
-   "tuyển sinh lớp 6",
-   "tuyển sinh lớp 10 năm 2027",
    "tuyển sinh 2027",
-   "tuyển sinh 10 thi mấy môn",
-   "tuyển sinh thạc sĩ công nghệ thông tin"
+   "tuyển sinh thạc sĩ công nghệ thông tin",
+   "tuyển sinh 247 đại học 2026",
+   "tuyển sinh học viện khoa học quân sự năm 2026",
+   "tuyển sinh đại học mở hà nội",
+   "tuyển sinh lớp 6 trường lê quý đôn quận 3"
   ],
   "điểm chuẩn": [
    "điểm chuẩn học viện bưu chính viễn thông 2026",
@@ -250,9 +250,9 @@
    "điểm chuẩn haui 2025",
    "điểm chuẩn đại học công đoàn",
    "điểm chuẩn tdmu 2026",
-   "điểm chuẩn học viện ngân hàng",
    "điểm chuẩn y hải phòng 2026",
-   "điểm chuẩn học viện kỹ thuật quân sự năm 2026"
+   "điểm chuẩn học viện kỹ thuật quân sự năm 2026",
+   "điểm chuẩn học viện toà án"
   ]
  }
 }

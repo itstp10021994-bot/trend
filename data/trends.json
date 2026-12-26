@@ -1,138 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-26T04:10+07:00",
+   "at": "2026-12-26T08:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
-     "url": "https://vnexpress.net/sieu-trang-xuat-hien-dem-giang-sinh-5159913.html"
+     "source": "The Hill",
+     "title": "Greene on 2028 race: Trump is ‘last endorsement’ Republican candidate would want",
+     "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
     }
    ],
-   "term": "siêu trăng đêm giáng sinh",
+   "term": "donald trump",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-26T00:20+07:00",
+   "at": "2026-12-26T08:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "New York Post",
-     "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
-     "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/"
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Bắc hôm nay ngày 25/12/2026: XSMB thứ Sáu 25/12",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-25-12-2026-2588465.html"
     }
    ],
-   "term": "nba",
+   "term": "miền bắc (việt nam)",
+   "traffic": 100000,
+   "traffic_label": "100000+"
+  },
+  {
+   "at": "2026-12-26T08:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Công an phát thông báo quan trọng tới các gia đình cho con dùng điện thoại di dộng",
+     "url": "https://cafef.vn/cong-an-phat-thong-bao-quan-trong-toi-cac-gia-dinh-cho-con-dung-dien-thoai-di-dong-188261225201306991.chn"
+    }
+   ],
+   "term": "kênh 14",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T08:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Steady",
+     "title": "WATCH Nuggets vs Warriors Live Free Score Updates, Stats and NBA Play-by-Play (Christmas Night, Dec 25, 2026)",
+     "url": "https://steady.page/en/c8febe4e-a63b-4317-b328-0791eafd3126/posts/1314546b-bc0f-4182-be7a-c38104422a94"
+    }
+   ],
+   "term": "lakers vs 76ers",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T07:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Kicker",
+     "title": "Kritik am Bayer-Kader? Rolfes: \"Erinnert mich ein wenig an den Herbst 2022\"",
+     "url": "https://www.kicker.de/kritik-am-bayer-kader-rolfes-erinnert-mich-ein-wenig-an-den-herbst-2022-1282438/artikel"
+    }
+   ],
+   "term": "bayer 04 leverkusen",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T07:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Diario AS",
+     "title": "El Madrid no contempla el regreso de Mastantuono",
+     "url": "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n/"
+    }
+   ],
+   "term": "franco mastantuono",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Chủ nhân biệt thự dát vàng bị khởi tố",
+     "url": "https://vnexpress.net/chu-nhan-biet-thu-dat-vang-bi-khoi-to-5160327.html"
+    }
+   ],
+   "term": "chiến lợn hải dương bị bắt",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-26T00:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tuổi Trẻ",
-     "title": "GELEX bắt tay hợp tác quốc tế lĩnh vực blockchain và tài chính số",
-     "url": "https://tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm"
-    }
-   ],
-   "term": "fpt",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "BenhVien108",
-     "title": "nowgoal khuyến mãi hôm nay",
-     "url": "https://www.benhvien108.vn/dia-chi/nowgoal-khuyen-mai-hom-nay/"
-    }
-   ],
-   "term": "nowgoal",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-25T23:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VTVgo",
-     "title": "Bạn đã biết hết về siêu phẩm Harry Potter thế hệ mới sắp khởi chiếu?",
-     "url": "https://vtvgo.vn/watch/59NU"
-    }
-   ],
-   "term": "xem harry potter bản truyền hình",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T22:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "WXLV",
-     "title": "Stealing Christmas?: Trump official blocked from sending 'religious' Christmas messages",
-     "url": "https://abc45.com/news/nation-world/stealing-christmas-trump-official-blocked-from-sending-religious-christmas-messages-secretary-brooke-rollins-department-of-agriculture-injunction-christianity-easter-law"
-    }
-   ],
-   "term": "merry christmas wishes",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T22:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "The Guardian",
-     "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-    }
-   ],
-   "term": "kramatorsk",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T21:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Công an Hà Nội - Bắc Ninh: Rực rỡ Đình Bắc, đại tiệc 7 bàn (V-League)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-cong-an-ha-noi-bac-ninh-ruc-ro-dinh-bac-v-league-c48a1822233.html"
-    }
-   ],
-   "term": "thứ hạng của cahn gặp câu lạc bộ bóng đá bắc ninh",
-   "traffic": 20000,
-   "traffic_label": "20000+"
-  },
-  {
-   "at": "2026-12-25T21:20+07:00",
+   "at": "2026-12-26T06:40+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Sáu người bị bắt do tham gia phim ca nhạc 'Bạn và Bè'",
-     "url": "https://vnexpress.net/sau-nguoi-bi-bat-do-tham-gia-phim-ca-nhac-ban-va-be-5160344.html"
+     "title": "Trấn Thành: 'Cảm ơn Hari Won đã đến và thay đổi tôi'",
+     "url": "https://vnexpress.net/tran-thanh-cam-on-hari-won-da-den-va-thay-doi-toi-5160323.html"
     }
    ],
-   "term": "tuấn voi",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "lễ cưới",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
-   "at": "2026-12-25T20:40+07:00",
+   "at": "2026-12-26T06:30+07:00",
    "education": false,
-   "news": [],
-   "term": "погода завтра",
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Báo Hàn Quốc khen ngợi kỳ tích chưa từng có của HLV Kim Sang Sik ở Việt Nam",
+     "url": "https://dantri.com.vn/the-thao/bao-han-quoc-khen-ngoi-ky-tich-chua-tung-co-cua-hlv-kim-sang-sik-o-viet-nam-20261225225446282.htm"
+    }
+   ],
+   "term": "park hang-seo",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T06:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
+     "url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html"
+    }
+   ],
+   "term": "cầu",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -351,6 +357,90 @@
  },
  "hcm": [
   {
+   "at": "2026-12-26T09:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Công an phát thông báo quan trọng tới các gia đình cho con dùng điện thoại di dộng",
+     "url": "https://cafef.vn/cong-an-phat-thong-bao-quan-trong-toi-cac-gia-dinh-cho-con-dung-dien-thoai-di-dong-188261225201306991.chn"
+    }
+   ],
+   "term": "kênh 14",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T07:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Người cha 75 tuổi thua kiện khi đòi lại nhà đã tặng cho con gái",
+     "url": "https://tuoitre.vn/nguoi-cha-75-tuoi-thua-kien-khi-doi-lai-nha-da-tang-cho-con-gai-100261225193908589.htm"
+    }
+   ],
+   "term": "tuoitre",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "MU chiến thuật độc lạ, quyết \"làm gỏi” Nottingham Forest đua trụ hạng",
+     "url": "https://www.24h.com.vn/bong-da/mu-chien-thuat-doc-la-quyet-lam-goi-nottingham-forest-dua-tru-hang-c48a1821795.html"
+    }
+   ],
+   "term": "câu lạc bộ bóng đá manchester united",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T06:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả Vietlott hôm nay 25.12: Mega 6/45 và Max 3D",
+     "url": "https://laodong.vn/ban-doc/ket-qua-vietlott-hom-nay-2512-mega-645-va-max-3d-1822900.ldo"
+    }
+   ],
+   "term": "vietlott power 6 55",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T06:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Nam hôm nay ngày 24/12/2026: XSMN thứ Năm hàng tuần",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-24-12-2026-xsmn-thu-nam-hang-tuan-2588059.html"
+    }
+   ],
+   "term": "xsmn thứ 7",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T05:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Tầm di chuyển 262 km - yếu tố hút khách của VinFast Feliz 2027",
+     "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html"
+    }
+   ],
+   "term": "vinfast",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
    "at": "2026-12-26T05:00+07:00",
    "education": false,
    "news": [
@@ -361,6 +451,20 @@
     }
    ],
    "term": "giá dầu",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-26T02:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "GELEX bắt tay hợp tác quốc tế lĩnh vực blockchain và tài chính số",
+     "url": "https://tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm"
+    }
+   ],
+   "term": "fpt",
    "traffic": 200,
    "traffic_label": "200+"
   },
@@ -369,14 +473,14 @@
    "education": false,
    "news": [
     {
-     "source": "New York Post",
-     "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
-     "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/"
+     "source": "Reuters Connect",
+     "title": "NBA: Oklahoma City Thunder at Minnesota Timberwolves",
+     "url": "https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE4Nzg"
     }
    ],
    "term": "nba",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
    "at": "2026-12-26T00:30+07:00",
@@ -384,111 +488,13 @@
    "news": [
     {
      "source": "BenhVien108",
-     "title": "nowgoal cập nhật link an toàn",
-     "url": "https://www.benhvien108.vn/dia-chi/nowgoal-cap-nhat-link-an-toan/"
+     "title": "oze link mới 2026 - So sánh 3 ứng dụng cùng loại",
+     "url": "https://www.benhvien108.vn/link-moi/oze-link-moi-2026/"
     }
    ],
    "term": "nowgoal",
    "traffic": 100,
    "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T21:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Sáu người bị bắt do tham gia phim ca nhạc 'Bạn và Bè'",
-     "url": "https://vnexpress.net/sau-nguoi-bi-bat-do-tham-gia-phim-ca-nhac-ban-va-be-5160344.html"
-    }
-   ],
-   "term": "tuấn voi",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-25T21:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Đình Bắc ghi 2 bàn & 1 kiến tạo, giúp Công an Hà Nội đua vô địch V-League",
-     "url": "https://www.24h.com.vn/bong-da/dinh-bac-ghi-2-ban-1-kien-tao-giup-cong-an-ha-noi-dua-vo-dich-v-league-c48a1822239.html"
-    }
-   ],
-   "term": "thứ hạng của cahn gặp câu lạc bộ bóng đá bắc ninh",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-25T20:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
-     "url": "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html"
-    }
-   ],
-   "term": "đô la mỹ",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-25T20:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Hindustan Times",
-     "title": "Ludhiana braces for stormy weekend as IMD issues orange alert for rain, hail | Hindustan Times",
-     "url": "https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-braces-for-stormy-weekend-as-imd-issues-orange-alert-for-rain-hail-101798219235266.html"
-    }
-   ],
-   "term": "weather tomorrow",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-25T19:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "The Guardian",
-     "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
-    }
-   ],
-   "term": "harry potter tv series",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-25T18:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "www.phongkhongkhongquan.vn",
-     "title": "dự đoán kqxsmb hôm nay chính xác nhất",
-     "url": "http://phongkhongkhongquan.vn/diemdanh-20261222/du-doan-kqxsmb-hom-nay-chinh-xac-nhat/"
-    }
-   ],
-   "term": "kqxsmb",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-25T18:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vĩnh Long ngày 25.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-vinh-long-ngay-2512-1822835.ldo"
-    }
-   ],
-   "term": "xổ số miền nam ngày 25 tháng 12",
-   "traffic": 2000,
-   "traffic_label": "2000+"
   }
  ]
 }
