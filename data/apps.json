@@ -8,18 +8,18 @@
    "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-gplx-600-c%C3%A2u-h%E1%BB%8Fi/id715394226?uo=2"
   },
   {
-   "developer": "Huy Nguyen",
-   "id": "6842394852",
-   "name": "ForumFlash",
-   "rank": 2,
-   "url": "https://apps.apple.com/vn/app/forumflash/id6842394852?uo=2"
-  },
-  {
    "developer": "Duolingo",
    "id": "570060128",
    "name": "Duolingo: Language & Chess",
-   "rank": 3,
+   "rank": 2,
    "url": "https://apps.apple.com/vn/app/duolingo-language-chess/id570060128?uo=2"
+  },
+  {
+   "developer": "Huy Nguyen",
+   "id": "6842394852",
+   "name": "ForumFlash",
+   "rank": 3,
+   "url": "https://apps.apple.com/vn/app/forumflash/id6842394852?uo=2"
   },
   {
    "developer": "Xuan Sang Cao",
@@ -43,18 +43,18 @@
    "url": "https://apps.apple.com/vn/app/vnedu-connect/id1448464007?uo=2"
   },
   {
-   "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
-   "id": "6757380843",
-   "name": "4You: Learn language via video",
-   "rank": 7,
-   "url": "https://apps.apple.com/vn/app/4you-learn-language-via-video/id6757380843?uo=2"
-  },
-  {
    "developer": "Musea Journey",
    "id": "6758188139",
    "name": "Taptune: Play and Learn Music",
-   "rank": 8,
+   "rank": 7,
    "url": "https://apps.apple.com/vn/app/taptune-play-and-learn-music/id6758188139?uo=2"
+  },
+  {
+   "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
+   "id": "6757380843",
+   "name": "4You: Learn language via video",
+   "rank": 8,
+   "url": "https://apps.apple.com/vn/app/4you-learn-language-via-video/id6757380843?uo=2"
   },
   {
    "developer": "Moymer",
@@ -64,11 +64,11 @@
    "url": "https://apps.apple.com/vn/app/falou-fast-language-learning/id1460579936?uo=2"
   },
   {
-   "developer": "Xuan Sang Cao",
-   "id": "1658689120",
-   "name": "Mô Phỏng Giao Thông 2026",
+   "developer": "IdeaLabs",
+   "id": "6743074605",
+   "name": "YayTalk: Learn & Speak English",
    "rank": 10,
-   "url": "https://apps.apple.com/vn/app/m%C3%B4-ph%E1%BB%8Fng-giao-th%C3%B4ng-2026/id1658689120?uo=2"
+   "url": "https://apps.apple.com/vn/app/yaytalk-learn-speak-english/id6743074605?uo=2"
   },
   {
    "developer": "Dang Nguyen",
@@ -78,11 +78,11 @@
    "url": "https://apps.apple.com/vn/app/600-c%C3%A2u-l%C3%BD-thuy%E1%BA%BFt-gplx-2026/id1439523058?uo=2"
   },
   {
-   "developer": "IdeaLabs",
-   "id": "6743074605",
-   "name": "YayTalk: Learn & Speak English",
+   "developer": "Xuan Sang Cao",
+   "id": "1658689120",
+   "name": "Mô Phỏng Giao Thông 2026",
    "rank": 12,
-   "url": "https://apps.apple.com/vn/app/yaytalk-learn-speak-english/id6743074605?uo=2"
+   "url": "https://apps.apple.com/vn/app/m%C3%B4-ph%E1%BB%8Fng-giao-th%C3%B4ng-2026/id1658689120?uo=2"
   },
   {
    "developer": "CODEWAY TECHNOLOGIES - FZCO",
@@ -99,11 +99,11 @@
    "url": "https://apps.apple.com/vn/app/hanzii-learn-chinese-hsk/id1468400944?uo=2"
   },
   {
-   "developer": "Tran Duy",
-   "id": "1449106995",
-   "name": "Scientific Calculator Plus 991",
+   "developer": "HELLOTALK FOREIGN LANGUAGE EXCHANGE LEARNING TALK CHAT APP",
+   "id": "557130558",
+   "name": "HelloTalk - Language Learning",
    "rank": 15,
-   "url": "https://apps.apple.com/vn/app/scientific-calculator-plus-991/id1449106995?uo=2"
+   "url": "https://apps.apple.com/vn/app/hellotalk-language-learning/id557130558?uo=2"
   },
   {
    "developer": "Beijing Hortor Interactive Technology Co., Ltd.",
@@ -120,25 +120,25 @@
    "url": "https://apps.apple.com/vn/app/widget-vocabulary-learn-words/id6775767149?uo=2"
   },
   {
-   "developer": "Cuong Do",
-   "id": "6740264450",
-   "name": "LTX",
+   "developer": "Tran Duy",
+   "id": "1449106995",
+   "name": "Scientific Calculator Plus 991",
    "rank": 18,
-   "url": "https://apps.apple.com/vn/app/ltx/id6740264450?uo=2"
-  },
-  {
-   "developer": "HELLOTALK FOREIGN LANGUAGE EXCHANGE LEARNING TALK CHAT APP",
-   "id": "557130558",
-   "name": "HelloTalk - Language Learning",
-   "rank": 19,
-   "url": "https://apps.apple.com/vn/app/hellotalk-language-learning/id557130558?uo=2"
+   "url": "https://apps.apple.com/vn/app/scientific-calculator-plus-991/id1449106995?uo=2"
   },
   {
    "developer": "Elsa Corp",
    "id": "1083804886",
    "name": "ELSA Speak - English Learning",
-   "rank": 20,
+   "rank": 19,
    "url": "https://apps.apple.com/vn/app/elsa-speak-english-learning/id1083804886?uo=2"
+  },
+  {
+   "developer": "Bui Khoi",
+   "id": "6744363860",
+   "name": "Hala: Learn & Speak English AI",
+   "rank": 20,
+   "url": "https://apps.apple.com/vn/app/hala-learn-speak-english-ai/id6744363860?uo=2"
   },
   {
    "developer": "AI HAY JOINT STOCK COMPANY",
@@ -155,32 +155,32 @@
    "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-250-c%C3%A2u-gplx-a1/id6743336335?uo=2"
   },
   {
-   "developer": "Bui Khoi",
-   "id": "6744363860",
-   "name": "Hala: Learn & Speak English AI",
+   "developer": "Cuong Do",
+   "id": "6740264450",
+   "name": "LTX",
    "rank": 23,
-   "url": "https://apps.apple.com/vn/app/hala-learn-speak-english-ai/id6744363860?uo=2"
-  },
-  {
-   "developer": "Trang Nguyen Thi Thuy",
-   "id": "6850975990",
-   "name": "My VinhUni: Đoàn Trường ĐHV",
-   "rank": 24,
-   "url": "https://apps.apple.com/vn/app/my-vinhuni-%C4%91o%C3%A0n-tr%C6%B0%E1%BB%9Dng-%C4%91hv/id6850975990?uo=2"
-  },
-  {
-   "developer": "Astra AI d.o.o.",
-   "id": "6751030141",
-   "name": "Astra AI: Study & Exam Prep",
-   "rank": 25,
-   "url": "https://apps.apple.com/vn/app/astra-ai-study-exam-prep/id6751030141?uo=2"
+   "url": "https://apps.apple.com/vn/app/ltx/id6740264450?uo=2"
   },
   {
    "developer": "Tran Bao Trung",
    "id": "6850518756",
    "name": "Aimhigher: Học ngoại ngữ",
-   "rank": 26,
+   "rank": 24,
    "url": "https://apps.apple.com/vn/app/aimhigher-h%E1%BB%8Dc-ngo%E1%BA%A1i-ng%E1%BB%AF/id6850518756?uo=2"
+  },
+  {
+   "developer": "PingoLearn",
+   "id": "1601635471",
+   "name": "Lingopanda: Language Learning",
+   "rank": 25,
+   "url": "https://apps.apple.com/vn/app/lingopanda-language-learning/id1601635471?uo=2"
+  },
+  {
+   "developer": "Astra AI d.o.o.",
+   "id": "6751030141",
+   "name": "Astra AI: Study & Exam Prep",
+   "rank": 26,
+   "url": "https://apps.apple.com/vn/app/astra-ai-study-exam-prep/id6751030141?uo=2"
   },
   {
    "developer": "Itiel Maimon",
@@ -190,18 +190,18 @@
    "url": "https://apps.apple.com/vn/app/rubiks-cube-solver-tutorial/id1462586503?uo=2"
   },
   {
-   "developer": "Tho Ha Duc",
-   "id": "6497209326",
-   "name": "OLM",
-   "rank": 28,
-   "url": "https://apps.apple.com/vn/app/olm/id6497209326?uo=2"
-  },
-  {
    "developer": "OPENQUIZ COMPANY LIMITED",
    "id": "6767530658",
    "name": "OpenQuiz AI: Vocabulary Quiz",
-   "rank": 29,
+   "rank": 28,
    "url": "https://apps.apple.com/vn/app/openquiz-ai-vocabulary-quiz/id6767530658?uo=2"
+  },
+  {
+   "developer": "Trang Nguyen Thi Thuy",
+   "id": "6850975990",
+   "name": "My VinhUni: Đoàn Trường ĐHV",
+   "rank": 29,
+   "url": "https://apps.apple.com/vn/app/my-vinhuni-%C4%91o%C3%A0n-tr%C6%B0%E1%BB%9Dng-%C4%91hv/id6850975990?uo=2"
   },
   {
    "developer": "Quizlet Inc",
@@ -211,53 +211,53 @@
    "url": "https://apps.apple.com/vn/app/quizlet-ai-powered-flashcards/id546473125?uo=2"
   },
   {
-   "developer": "PingoLearn",
-   "id": "1601635471",
-   "name": "Lingopanda: Language Learning",
+   "developer": "Tho Ha Duc",
+   "id": "6497209326",
+   "name": "OLM",
    "rank": 31,
-   "url": "https://apps.apple.com/vn/app/lingopanda-language-learning/id1601635471?uo=2"
-  },
-  {
-   "developer": "ALADANH ONLINE EDUCATIONAL TECHNOLOGY",
-   "id": "6446349611",
-   "name": "Moon.vn - App học online!",
-   "rank": 32,
-   "url": "https://apps.apple.com/vn/app/moon-vn-app-h%E1%BB%8Dc-online/id6446349611?uo=2"
+   "url": "https://apps.apple.com/vn/app/olm/id6497209326?uo=2"
   },
   {
    "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
    "id": "6786938841",
    "name": "4Buddy: Learn languages",
-   "rank": 33,
+   "rank": 32,
    "url": "https://apps.apple.com/vn/app/4buddy-learn-languages/id6786938841?uo=2"
   },
   {
-   "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
-   "id": "1287426517",
-   "name": "Learn English Words - 4English",
-   "rank": 34,
-   "url": "https://apps.apple.com/vn/app/learn-english-words-4english/id1287426517?uo=2"
-  },
-  {
-   "developer": "TRUONG GIANG VU",
-   "id": "1539256137",
-   "name": "Ôn thi Bằng lái xe máy A1, A",
-   "rank": 35,
-   "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-b%E1%BA%B1ng-l%C3%A1i-xe-m%C3%A1y-a1-a/id1539256137?uo=2"
+   "developer": "ALADANH ONLINE EDUCATIONAL TECHNOLOGY",
+   "id": "6446349611",
+   "name": "Moon.vn - App học online!",
+   "rank": 33,
+   "url": "https://apps.apple.com/vn/app/moon-vn-app-h%E1%BB%8Dc-online/id6446349611?uo=2"
   },
   {
    "developer": "Monkimun Inc",
    "id": "1002043426",
    "name": "Lingokids: Games & Shows",
-   "rank": 36,
+   "rank": 34,
    "url": "https://apps.apple.com/vn/app/lingokids-games-shows/id1002043426?uo=2"
+  },
+  {
+   "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
+   "id": "1287426517",
+   "name": "Learn English Words - 4English",
+   "rank": 35,
+   "url": "https://apps.apple.com/vn/app/learn-english-words-4english/id1287426517?uo=2"
   },
   {
    "developer": "Thang Le",
    "id": "6753064856",
    "name": "TFlat: Learn Translate English",
-   "rank": 37,
+   "rank": 36,
    "url": "https://apps.apple.com/vn/app/tflat-learn-translate-english/id6753064856?uo=2"
+  },
+  {
+   "developer": "TRUONG GIANG VU",
+   "id": "1539256137",
+   "name": "Ôn thi Bằng lái xe máy A1, A",
+   "rank": 37,
+   "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-b%E1%BA%B1ng-l%C3%A1i-xe-m%C3%A1y-a1-a/id1539256137?uo=2"
   },
   {
    "developer": "VIETTEL BUSINESS SOLUTIONS CORPORATION – BRANCH OF VIETTEL GROUP",
@@ -267,11 +267,11 @@
    "url": "https://apps.apple.com/vn/app/edu-one/id1191770148?uo=2"
   },
   {
-   "developer": "VNP GROUP",
-   "id": "6746228360",
-   "name": "VocaMax: Learn English",
+   "developer": "Cratos Innovations",
+   "id": "6757110335",
+   "name": "Bloom: Watch, learn languages",
    "rank": 39,
-   "url": "https://apps.apple.com/vn/app/vocamax-learn-english/id6746228360?uo=2"
+   "url": "https://apps.apple.com/vn/app/bloom-watch-learn-languages/id6757110335?uo=2"
   },
   {
    "developer": "VIETTEL BUSINESS SOLUTIONS CORPORATION – BRANCH OF VIETTEL GROUP",
@@ -281,67 +281,67 @@
    "url": "https://apps.apple.com/vn/app/k12online/id1526783336?uo=2"
   },
   {
-   "developer": "Viettel Telecom",
-   "id": "6503053350",
-   "name": "Tammi Watch",
+   "developer": "VNP GROUP",
+   "id": "6746228360",
+   "name": "VocaMax: Learn English",
    "rank": 41,
-   "url": "https://apps.apple.com/vn/app/tammi-watch/id6503053350?uo=2"
-  },
-  {
-   "developer": "Nguyen Nhat Vu",
-   "id": "6816476445",
-   "name": "AIO English: Learn English",
-   "rank": 42,
-   "url": "https://apps.apple.com/vn/app/aio-english-learn-english/id6816476445?uo=2"
-  },
-  {
-   "developer": "Cratos Innovations",
-   "id": "6757110335",
-   "name": "Bloom: Watch, learn languages",
-   "rank": 43,
-   "url": "https://apps.apple.com/vn/app/bloom-watch-learn-languages/id6757110335?uo=2"
+   "url": "https://apps.apple.com/vn/app/vocamax-learn-english/id6746228360?uo=2"
   },
   {
    "developer": "EEO Education Ltd.",
    "id": "1226361488",
    "name": "ClassIn",
-   "rank": 44,
+   "rank": 42,
    "url": "https://apps.apple.com/vn/app/classin/id1226361488?uo=2"
   },
   {
-   "developer": "Google",
-   "id": "924620788",
-   "name": "Google Classroom",
+   "developer": "Chan Le",
+   "id": "6788578897",
+   "name": "Sa Hình Ô tô 3D",
+   "rank": 43,
+   "url": "https://apps.apple.com/vn/app/sa-h%C3%ACnh-%C3%B4-t%C3%B4-3d/id6788578897?uo=2"
+  },
+  {
+   "developer": "Viettel Telecom",
+   "id": "6503053350",
+   "name": "Tammi Watch",
+   "rank": 44,
+   "url": "https://apps.apple.com/vn/app/tammi-watch/id6503053350?uo=2"
+  },
+  {
+   "developer": "VH EDTECH JOINT STOCK COMPANY",
+   "id": "1532853682",
+   "name": "VUIHOC: Học online từ lớp 1-12",
    "rank": 45,
-   "url": "https://apps.apple.com/vn/app/google-classroom/id924620788?uo=2"
+   "url": "https://apps.apple.com/vn/app/vuihoc-h%E1%BB%8Dc-online-t%E1%BB%AB-l%E1%BB%9Bp-1-12/id1532853682?uo=2"
   },
   {
-   "developer": "KidsStar Inc.",
-   "id": "6453073591",
-   "name": "Kids Games: Gokko World",
+   "developer": "Nguyen Nhat Vu",
+   "id": "6816476445",
+   "name": "AIO English: Learn English",
    "rank": 46,
-   "url": "https://apps.apple.com/vn/app/kids-games-gokko-world/id6453073591?uo=2"
-  },
-  {
-   "developer": "D&L Technology Integration And Consulting Joint Stock Company",
-   "id": "6479559390",
-   "name": "UNETI DRM",
-   "rank": 47,
-   "url": "https://apps.apple.com/vn/app/uneti-drm/id6479559390?uo=2"
+   "url": "https://apps.apple.com/vn/app/aio-english-learn-english/id6816476445?uo=2"
   },
   {
    "developer": "CEM SOFTWARE LTD",
    "id": "6770892796",
    "name": "CubeLab: Scan, Solve & Learn",
-   "rank": 48,
+   "rank": 47,
    "url": "https://apps.apple.com/vn/app/cubelab-scan-solve-learn/id6770892796?uo=2"
   },
   {
-   "developer": "MELISOFT",
-   "id": "6770398985",
-   "name": "Bình dân học vụ số",
+   "developer": "Nanning Imback Technology Co., Ltd.",
+   "id": "1610537436",
+   "name": "YeeTalk - Chat, Talk & Learn",
+   "rank": 48,
+   "url": "https://apps.apple.com/vn/app/yeetalk-chat-talk-learn/id1610537436?uo=2"
+  },
+  {
+   "developer": "D&L Technology Integration And Consulting Joint Stock Company",
+   "id": "6479559390",
+   "name": "UNETI DRM",
    "rank": 49,
-   "url": "https://apps.apple.com/vn/app/b%C3%ACnh-d%C3%A2n-h%E1%BB%8Dc-v%E1%BB%A5-s%E1%BB%91/id6770398985?uo=2"
+   "url": "https://apps.apple.com/vn/app/uneti-drm/id6479559390?uo=2"
   },
   {
    "developer": "Mojang",
@@ -559,6 +559,58 @@
    "6850975990": 24,
    "715394226": 1,
    "924620788": 45
+  },
+  "2026-12-27": {
+   "1002043426": 34,
+   "1083804886": 19,
+   "1191770148": 38,
+   "1196524622": 50,
+   "1226361488": 42,
+   "1287426517": 35,
+   "1439523058": 11,
+   "1448464007": 6,
+   "1449106995": 18,
+   "1460579936": 9,
+   "1462586503": 27,
+   "1468400944": 14,
+   "1526783336": 40,
+   "1532853682": 45,
+   "1539256137": 37,
+   "1542571008": 5,
+   "1567885193": 21,
+   "1596868497": 16,
+   "1601635471": 25,
+   "1610537436": 48,
+   "1658689120": 12,
+   "546473125": 30,
+   "557130558": 15,
+   "570060128": 2,
+   "6446349611": 33,
+   "6478287397": 13,
+   "6479559390": 49,
+   "6497209326": 31,
+   "6503053350": 44,
+   "6740264450": 23,
+   "6740868842": 4,
+   "6743074605": 10,
+   "6743336335": 22,
+   "6744363860": 20,
+   "6746228360": 41,
+   "6751030141": 26,
+   "6753064856": 36,
+   "6757110335": 39,
+   "6757380843": 8,
+   "6758188139": 7,
+   "6767530658": 28,
+   "6770892796": 47,
+   "6775767149": 17,
+   "6786938841": 32,
+   "6788578897": 43,
+   "6816476445": 46,
+   "6842394852": 3,
+   "6850518756": 24,
+   "6850975990": 29,
+   "715394226": 1
   }
  }
 }

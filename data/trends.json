@@ -1,32 +1,88 @@
 {
  "current": [
   {
-   "at": "2026-12-26T22:20+07:00",
+   "at": "2026-12-27T02:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Everton vs Sunderland football prediction in the Premier League",
-     "url": "https://news.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-everton-vs-sunderland-tai-premier-league-1823202.ldo"
+     "source": "Tin tức 24h",
+     "title": "Trực tiếp bóng đá Hull City - Liverpool: Chiesa căng ngang nguy hiểm (Ngoại hạng Anh) (Hết giờ)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-hull-city-liverpool-chiesa-cang-ngang-nguy-hiem-ngoai-hang-anh-het-gio-c48a1822407.html"
     }
    ],
-   "term": "everton vs sunderland",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "thứ hạng của hull city gặp liverpool",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
-   "at": "2026-12-26T21:50+07:00",
+   "at": "2026-12-27T02:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "The Guardian",
-     "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live"
+     "source": "Vietnam.vn",
+     "title": "Anh hùng LLVT nhân dân Nguyễn Quang Hùng: Người “vít cổ” B-52 bằng bản lĩnh, trí tuệ Việt Nam",
+     "url": "https://www.vietnam.vn/anh-hung-llvt-nhan-dan-nguyen-quang-hung-nguoi-vit-co-b-52-bang-ban-linh-tri-tue-viet-nam"
     }
    ],
-   "term": "tottenham – bournemouth",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "b52",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-27T02:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Newcastle vs Man City, 03h00 ngày 27/12: Quậy tung tổ Chích chòe!",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-newcastle-vs-man-city-03h00-ngay-27-12-quay-tung-to-chich-choe-5336362612.html"
+    }
+   ],
+   "term": "newcastle đấu với man city",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-26T23:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Steady",
+     "title": "【@~Live StReAmS+++】Hull City vs Liverpool Live FREE EPL",
+     "url": "https://steady.page/en/ncfnhx/posts/fc8ffe28-4fb7-4e23-b4b3-7ac1b786cf51"
+    }
+   ],
+   "term": "man city – hull city",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T23:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BBC",
+     "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
+     "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t"
+    }
+   ],
+   "term": "fulham – brighton",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T22:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Sky Sports",
+     "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
+     "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score"
+    }
+   ],
+   "term": "brentford",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
    "at": "2026-12-26T21:50+07:00",
@@ -43,18 +99,18 @@
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-26T21:30+07:00",
+   "at": "2026-12-26T21:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá West Ham vs Norwich, 22h00 ngày 26/12: Búa tạ gặp thách thức",
-     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-west-ham-vs-norwich-22h00-ngay-26-12-bua-ta-gap-thach-thuc-5336382612.html"
+     "source": "Sky Sports",
+     "title": "Spurs vs Bournemouth LIVE! Premier League match updates, team news and score",
+     "url": "https://www.skysports.com/football/live-blog/13623743/spurs-vs-bournemouth-live-premier-league-match-updates-team-news-and-score"
     }
    ],
-   "term": "west ham đấu với norwich",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "spurs vs bournemouth",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
    "at": "2026-12-26T21:30+07:00",
@@ -67,72 +123,22 @@
     }
    ],
    "term": "wolves đấu với swansea",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
    "at": "2026-12-26T21:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott hôm nay 26.12: Power 6/55 và Max 3D Pro",
-     "url": "https://laodong.vn/kinh-doanh/ket-qua-xo-so-vietlott-hom-nay-2612-power-655-va-max-3d-pro-1823340.ldo"
+     "source": "Thể Thao 247",
+     "title": "Nhận định West Ham vs Norwich: Chủ nhà tìm cách xuyên phá, 22h00 ngày 26/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-west-ham-vs-norwich-chu-nha-tim-cach-xuyen-pha-22h00-ngay-26-12-2026-c288-d453053.html"
     }
    ],
-   "term": "số vietlott",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-26T21:20+07:00",
-   "education": false,
-   "news": [],
-   "term": "thứ hạng của catphcm gặp câu lạc bộ bóng đá bình phước",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-26T21:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Ipswich vs Brentford, 22h00 ngày 26/12: Đánh rắn mất đầu",
-     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-ipswich-vs-brentford-22h00-ngay-26-12-danh-ran-mat-dau-5336392612.html"
-    }
-   ],
-   "term": "ipswich town đấu với brentford",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-26T21:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Trực tiếp bóng đá Tottenham - Bournemouth: Gà trống gặp đối thủ khắc tinh (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-tottenham-bournemouth-ga-trong-gap-doi-thu-khac-tinh-ngoai-hang-anh-c48a1822400.html"
-    }
-   ],
-   "term": "tottenham đấu với bournemouth",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-26T21:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Fulham vs Brighton, 22h00 ngày 26/12: Craven Cottage dễ đến khó về",
-     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-fulham-vs-brighton-22h00-ngay-26-12-craven-cottage-de-den-kho-ve-5336452612.html"
-    }
-   ],
-   "term": "fulham đấu với brighton",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "west ham đấu với norwich",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -389,6 +395,48 @@
  },
  "hcm": [
   {
+   "at": "2026-12-27T02:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Trực tiếp trước trận Newcastle vs Man City, Hull vs Liverpool, Aston Villa vs Leeds",
+     "url": "https://bongdaplus.vn/video/truc-tiep-truoc-tran-newcastle-vs-man-city-hull-vs-liverpool-aston-villa-vs-leeds-1047062612.html"
+    }
+   ],
+   "term": "newcastle đấu với man city",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T02:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "Anh hùng LLVT nhân dân Nguyễn Quang Hùng: Người “vít cổ” B-52 bằng bản lĩnh, trí tuệ Việt Nam",
+     "url": "https://www.vietnam.vn/anh-hung-llvt-nhan-dan-nguyen-quang-hung-nguoi-vit-co-b-52-bang-ban-linh-tri-tue-viet-nam"
+    }
+   ],
+   "term": "b52",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T02:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Trực tiếp bóng đá Hull City - Liverpool: Chiesa căng ngang nguy hiểm (Ngoại hạng Anh) (Hết giờ)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-hull-city-liverpool-chiesa-cang-ngang-nguy-hiem-ngoai-hang-anh-het-gio-c48a1822407.html"
+    }
+   ],
+   "term": "liverpool vs",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
    "at": "2026-12-26T21:30+07:00",
    "education": false,
    "news": [],
@@ -401,23 +449,23 @@
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Fulham vs Brighton, 22h00 ngày 26/12: Craven Cottage dễ đến khó về",
-     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-fulham-vs-brighton-22h00-ngay-26-12-craven-cottage-de-den-kho-ve-5336452612.html"
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Fulham - Brighton: Vùi dập đối thủ (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-fulham-brighton-vui-dap-doi-thu-ngoai-hang-anh-c48a1822482.html"
     }
    ],
    "term": "fulham đấu với brighton",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-26T21:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Ipswich vs Brentford, 22h00 ngày 26/12: Đánh rắn mất đầu",
-     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-ipswich-vs-brentford-22h00-ngay-26-12-danh-ran-mat-dau-5336392612.html"
+     "source": "Thể Thao 247",
+     "title": "Nhận định Ipswich vs Brentford: Cơ hội vàng cho Brentford, 22h00 ngày 26/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-ipswich-vs-brentford-co-hoi-vang-cho-brentford-22h00-ngay-26-12-2026-c288-d453178.html"
     }
    ],
    "term": "ipswich town đấu với brentford",
@@ -429,14 +477,14 @@
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Everton vs Sunderland, 22h00 ngày 26/12: Đòi nợ Mèo đen",
-     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-everton-vs-sunderland-22h00-ngay-26-12-doi-no-meo-den-5336342612.html"
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Everton - Sunderland: Siêu phẩm sút xa, trận thứ 600 buồn thảm của Moyes (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-sunderland-sieu-pham-sut-xa-tran-thu-600-buon-tham-cua-moyes-ngoai-hang-anh-c48a1822486.html"
     }
    ],
    "term": "everton đấu với sunderland",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2026-12-26T21:10+07:00",
@@ -444,8 +492,8 @@
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Trực tiếp bóng đá Tottenham - Bournemouth: Gà trống gặp đối thủ khắc tinh (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-tottenham-bournemouth-ga-trong-gap-doi-thu-khac-tinh-ngoai-hang-anh-c48a1822400.html"
+     "title": "Video bóng đá Tottenham - Bournemouth: Maddison sắm vai người hùng (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-tottenham-bournemouth-maddison-sam-vai-nguoi-hung-ngoai-hang-anh-c48a1822474.html"
     }
    ],
    "term": "tottenham đấu với bournemouth",
@@ -457,9 +505,9 @@
    "education": false,
    "news": [
     {
-     "source": "Thanh Niên",
-     "title": "Rét đậm, rét hại mạnh nhất đêm nay và đêm mai 27.12",
-     "url": "https://thanhnien.vn/ret-dam-ret-hai-manh-nhat-dem-nay-va-dem-mai-2712-185261226085205403.htm"
+     "source": "Laodong.vn",
+     "title": "Dự báo thời tiết ngày mai 27.12 trên cả nước",
+     "url": "https://laodong.vn/moi-truong/du-bao-thoi-tiet-ngay-mai-2712-tren-ca-nuoc-1823348.ldo"
     }
    ],
    "term": "thời tiết ngày mai",
@@ -471,56 +519,14 @@
    "education": false,
    "news": [
     {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Cần cẩu đổ ra đường, người đi xe máy bị đứt lìa cẳng chân",
-     "url": "https://tuoitre.vn/can-cau-do-ra-duong-nguoi-di-xe-may-bi-dut-lia-cang-chan-100261226120327557.htm"
+     "source": "VnExpress",
+     "title": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM",
+     "url": "https://vnexpress.net/can-cau-sap-de-bep-xe-may-nguoi-dan-ong-bi-thuong-nang-5160472.html"
     }
    ],
    "term": "cần cẩu",
    "traffic": 100,
    "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T20:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Newsweek",
-     "title": "Map Shows Where Millions Could Be Hit By Bomb Cyclone Days After Christmas",
-     "url": "https://www.newsweek.com/map-shows-where-millions-could-be-hit-by-bomb-cyclone-days-after-christmas-12874912"
-    }
-   ],
-   "term": "weather tomorrow",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T19:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "2 nhân viên điện lực và chủ điểm phế liệu bị bắt vì trộm dây cáp điện",
-     "url": "https://laodong.vn/phap-luat/2-nhan-vien-dien-luc-va-chu-diem-phe-lieu-bi-bat-vi-trom-day-cap-dien-1823177.ldo"
-    }
-   ],
-   "term": "lạng sơn",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T18:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Lãi suất ngân hàng hôm nay 26.12: Lãi suất đặc biệt lên tới 10%",
-     "url": "https://laodong.vn/kinh-doanh/lai-suat-ngan-hang-hom-nay-2612-lai-suat-dac-biet-len-toi-10-1823041.ldo"
-    }
-   ],
-   "term": "vietinbank",
-   "traffic": 500,
-   "traffic_label": "500+"
   }
  ]
 }
