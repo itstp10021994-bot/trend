@@ -1,138 +1,138 @@
 {
  "current": [
   {
-   "at": "2026-12-26T15:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Cuộc hội ngộ đặc biệt của \"O du kích nhỏ\" và phi công Mỹ hơn 30 năm trước",
-     "url": "https://dantri.com.vn/thoi-su/cuoc-hoi-ngo-dac-biet-cua-o-du-kich-nho-va-phi-cong-my-hon-30-nam-truoc-20261224153918805.htm"
-    }
-   ],
-   "term": "o du kích nhỏ",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T15:50+07:00",
+   "at": "2026-12-26T22:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Bác sĩ nói về điều trị đái tháo đường bằng tế bào gốc",
-     "url": "https://laodong.vn/ban-tin/bac-si-noi-ve-dieu-tri-dai-thao-duong-bang-te-bao-goc-1822955.ldo"
+     "title": "Everton vs Sunderland football prediction in the Premier League",
+     "url": "https://news.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-everton-vs-sunderland-tai-premier-league-1823202.ldo"
     }
    ],
-   "term": "đái tháo đường",
+   "term": "everton vs sunderland",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-26T14:50+07:00",
+   "at": "2026-12-26T21:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The Guardian",
+     "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live"
+    }
+   ],
+   "term": "tottenham – bournemouth",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T21:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "bongda.com.vn",
+     "title": "Thomas Frank khẳng định Arsenal mạnh nhất Ngoại hạng Anh",
+     "url": "https://bongda.com.vn/thomas-frank-khang-dinh-arsenal-manh-nhat-ngoai-hang-anh-d860254.html"
+    }
+   ],
+   "term": "vô địch anh",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T21:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá West Ham vs Norwich, 22h00 ngày 26/12: Búa tạ gặp thách thức",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-west-ham-vs-norwich-22h00-ngay-26-12-bua-ta-gap-thach-thuc-5336382612.html"
+    }
+   ],
+   "term": "west ham đấu với norwich",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T21:30+07:00",
    "education": false,
    "news": [
     {
      "source": "Thể Thao 247",
-     "title": "Nhận định Western Sydney Wanderers vs Newcastle Jets: Chủ nhà tìm đà bứt phá, 15h40 ngày 26/12/2026",
-     "url": "https://thethao247.vn/395-nhan-dinh-western-sydney-wanderers-vs-newcastle-jets-chu-nha-tim-da-but-pha-15h40-ngay-26-12-2026-c288-d453100.html"
+     "title": "Nhận định Wolves vs Swansea: Lợi thế Molineux trước hàng công Swansea, 22h00 ngày 26/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-wolves-vs-swansea-loi-the-molineux-truoc-hang-cong-swansea-22h00-ngay-26-12-2026-c288-d453153.html"
     }
    ],
-   "term": "ws wanderers đấu với newcastle jets",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T14:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "The Kyiv Independent",
-     "title": "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says",
-     "url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/"
-    }
-   ],
-   "term": "dobropillia",
+   "term": "wolves đấu với swansea",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-26T14:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Nhà mạng Việt triển khai 5G SA cho phép đổi tên mạng",
-     "url": "https://vnexpress.net/nha-mang-viet-trien-khai-5g-sa-cho-phep-doi-ten-mang-5160453.html"
-    }
-   ],
-   "term": "5g",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T13:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Hà Tĩnh",
-     "title": "TOP 4 iPhone cũ đáng mua nhất tại 24hStore",
-     "url": "https://baohatinh.vn/top-4-iphone-cu-dang-mua-nhat-tai-24hstore-post323380.html"
-    }
-   ],
-   "term": "iphone 15",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T13:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Thanh Niên",
-     "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
-     "url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm"
-    }
-   ],
-   "term": "sun group",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T12:50+07:00",
+   "at": "2026-12-26T21:30+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Trà Vinh ngày 25.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tra-vinh-ngay-2512-1822841.ldo"
+     "title": "Kết quả xổ số Vietlott hôm nay 26.12: Power 6/55 và Max 3D Pro",
+     "url": "https://laodong.vn/kinh-doanh/ket-qua-xo-so-vietlott-hom-nay-2612-power-655-va-max-3d-pro-1823340.ldo"
     }
    ],
-   "term": "xsmn ngày 25 12",
-   "traffic": 20000,
-   "traffic_label": "20000+"
+   "term": "số vietlott",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-26T12:50+07:00",
+   "at": "2026-12-26T21:20+07:00",
    "education": false,
    "news": [],
-   "term": "khách hàng cá nhân sẽ chuyển sang giao dịch qua ứng dụng để tăng bảo mật sinh trắc học",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "thứ hạng của catphcm gặp câu lạc bộ bóng đá bình phước",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-26T12:30+07:00",
+   "at": "2026-12-26T21:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Diario AS",
-     "title": "Obsesión Nico Paz",
-     "url": "https://as.com/futbol/internacional/obsesion-nico-paz-f202612-n/"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Ipswich vs Brentford, 22h00 ngày 26/12: Đánh rắn mất đầu",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-ipswich-vs-brentford-22h00-ngay-26-12-danh-ran-mat-dau-5336392612.html"
     }
    ],
-   "term": "nico paz",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "ipswich town đấu với brentford",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-26T21:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Trực tiếp bóng đá Tottenham - Bournemouth: Gà trống gặp đối thủ khắc tinh (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-tottenham-bournemouth-ga-trong-gap-doi-thu-khac-tinh-ngoai-hang-anh-c48a1822400.html"
+    }
+   ],
+   "term": "tottenham đấu với bournemouth",
+   "traffic": 10000,
+   "traffic_label": "10000+"
+  },
+  {
+   "at": "2026-12-26T21:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Fulham vs Brighton, 22h00 ngày 26/12: Craven Cottage dễ đến khó về",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-fulham-vs-brighton-22h00-ngay-26-12-craven-cottage-de-den-kho-ve-5336452612.html"
+    }
+   ],
+   "term": "fulham đấu với brighton",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ],
  "education": {
@@ -389,132 +389,138 @@
  },
  "hcm": [
   {
-   "at": "2026-12-26T14:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Vietnam.vn",
-     "title": "Der teuerste Spieler vietnamesischer Herkunft weltweit kehrt nach Vietnam zurück, um sein Heimatland zu besuchen.",
-     "url": "https://www.vietnam.vn/de/cau-thu-goc-viet-dat-gia-nhat-the-gioi-tro-ve-viet-nam-tham-que"
-    }
-   ],
-   "term": "ibrahim maza",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T14:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả Vietlott hôm nay 25.12: Mega 6/45 và Max 3D",
-     "url": "https://laodong.vn/ban-doc/ket-qua-vietlott-hom-nay-2512-mega-645-va-max-3d-1822900.ldo"
-    }
-   ],
-   "term": "vietlott mega 6/45",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T13:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "NSƯT Việt Hoàn 60 tuổi khoe ảnh em bé mới sinh",
-     "url": "https://cafef.vn/nsut-viet-hoan-60-tuoi-khoe-anh-em-be-moi-sinh-188261226072113337.chn"
-    }
-   ],
-   "term": "việt hoàn",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T12:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "6,13 triệu người được tăng lương hưu, trợ cấp BHXH, hưu trí xã hội",
-     "url": "https://dantri.com.vn/noi-vu/613-trieu-nguoi-duoc-tang-luong-huu-tro-cap-bhxh-huu-tri-xa-hoi-20261226090426392.htm"
-    }
-   ],
-   "term": "hưu trí",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-26T11:50+07:00",
+   "at": "2026-12-26T21:30+07:00",
    "education": false,
    "news": [],
-   "term": "dân trí",
+   "term": "thứ hạng của catphcm gặp câu lạc bộ bóng đá bình phước",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-26T10:40+07:00",
+   "at": "2026-12-26T21:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Fulham vs Brighton, 22h00 ngày 26/12: Craven Cottage dễ đến khó về",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-fulham-vs-brighton-22h00-ngay-26-12-craven-cottage-de-den-kho-ve-5336452612.html"
+    }
+   ],
+   "term": "fulham đấu với brighton",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T21:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Ipswich vs Brentford, 22h00 ngày 26/12: Đánh rắn mất đầu",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-ipswich-vs-brentford-22h00-ngay-26-12-danh-ran-mat-dau-5336392612.html"
+    }
+   ],
+   "term": "ipswich town đấu với brentford",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T21:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Everton vs Sunderland, 22h00 ngày 26/12: Đòi nợ Mèo đen",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-everton-vs-sunderland-22h00-ngay-26-12-doi-no-meo-den-5336342612.html"
+    }
+   ],
+   "term": "everton đấu với sunderland",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T21:10+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "11 loại tài khoản này phải liên kết xác thực với VNeID trước ngày 31/12/2026",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/11-loai-tai-khoan-nay-phai-lien-ket-xac-thuc-voi-vneid-truoc-ngay-31-12-2026-c46a1821991.html"
+     "title": "Trực tiếp bóng đá Tottenham - Bournemouth: Gà trống gặp đối thủ khắc tinh (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-tottenham-bournemouth-ga-trong-gap-doi-thu-khac-tinh-ngoai-hang-anh-c48a1822400.html"
     }
    ],
-   "term": "xác thực",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "tottenham đấu với bournemouth",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-26T09:20+07:00",
+   "at": "2026-12-26T20:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Dàn ca sĩ Việt đồng loạt xóa sổ MV chục triệu view",
-     "url": "https://www.24h.com.vn/giai-tri/dan-ca-si-viet-dong-loat-xoa-so-mv-chuc-trieu-view-c731a1822311.html"
+     "source": "Thanh Niên",
+     "title": "Rét đậm, rét hại mạnh nhất đêm nay và đêm mai 27.12",
+     "url": "https://thanhnien.vn/ret-dam-ret-hai-manh-nhat-dem-nay-va-dem-mai-2712-185261226085205403.htm"
     }
    ],
-   "term": "kênh 14",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "thời tiết ngày mai",
+   "traffic": 10000,
+   "traffic_label": "10000+"
   },
   {
-   "at": "2026-12-26T09:20+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Mẹ Trấn Thành trải lòng khi con trai, con dâu kỷ niệm 10 năm ngày cưới",
-     "url": "https://dantri.com.vn/giai-tri/me-tran-thanh-trai-long-khi-con-trai-con-dau-ky-niem-10-nam-ngay-cuoi-20261226095859642.htm"
-    }
-   ],
-   "term": "lễ cưới",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T07:10+07:00",
+   "at": "2026-12-26T20:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Báo Tuổi Trẻ",
-     "title": "Một công chức bị phạt tù, khai trừ Đảng vẫn được xếp loại hoàn thành tốt nhiệm vụ, chủ tịch xã nói gì?",
-     "url": "https://tuoitre.vn/mot-cong-chuc-bi-phat-tu-khai-tru-dang-van-duoc-xep-loai-hoan-thanh-tot-nhiem-vu-chu-tich-xa-noi-gi-100261226090343394.htm"
+     "title": "Cần cẩu đổ ra đường, người đi xe máy bị đứt lìa cẳng chân",
+     "url": "https://tuoitre.vn/can-cau-do-ra-duong-nguoi-di-xe-may-bi-dut-lia-cang-chan-100261226120327557.htm"
     }
    ],
-   "term": "tuoitre",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-26T07:10+07:00",
-   "education": false,
-   "news": [],
-   "term": "youtube youtube",
+   "term": "cần cẩu",
    "traffic": 100,
    "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T20:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Newsweek",
+     "title": "Map Shows Where Millions Could Be Hit By Bomb Cyclone Days After Christmas",
+     "url": "https://www.newsweek.com/map-shows-where-millions-could-be-hit-by-bomb-cyclone-days-after-christmas-12874912"
+    }
+   ],
+   "term": "weather tomorrow",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T19:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "2 nhân viên điện lực và chủ điểm phế liệu bị bắt vì trộm dây cáp điện",
+     "url": "https://laodong.vn/phap-luat/2-nhan-vien-dien-luc-va-chu-diem-phe-lieu-bi-bat-vi-trom-day-cap-dien-1823177.ldo"
+    }
+   ],
+   "term": "lạng sơn",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T18:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Lãi suất ngân hàng hôm nay 26.12: Lãi suất đặc biệt lên tới 10%",
+     "url": "https://laodong.vn/kinh-doanh/lai-suat-ngan-hang-hom-nay-2612-lai-suat-dac-biet-len-toi-10-1823041.ldo"
+    }
+   ],
+   "term": "vietinbank",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ]
 }
