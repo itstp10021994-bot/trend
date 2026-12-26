@@ -1,142 +1,136 @@
 {
  "current": [
   {
-   "at": "2026-12-26T08:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "The Hill",
-     "title": "Greene on 2028 race: Trump is ‘last endorsement’ Republican candidate would want",
-     "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
-    }
-   ],
-   "term": "donald trump",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T08:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Bắc hôm nay ngày 25/12/2026: XSMB thứ Sáu 25/12",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-25-12-2026-2588465.html"
-    }
-   ],
-   "term": "miền bắc (việt nam)",
-   "traffic": 100000,
-   "traffic_label": "100000+"
-  },
-  {
-   "at": "2026-12-26T08:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Công an phát thông báo quan trọng tới các gia đình cho con dùng điện thoại di dộng",
-     "url": "https://cafef.vn/cong-an-phat-thong-bao-quan-trong-toi-cac-gia-dinh-cho-con-dung-dien-thoai-di-dong-188261225201306991.chn"
-    }
-   ],
-   "term": "kênh 14",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T08:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Steady",
-     "title": "WATCH Nuggets vs Warriors Live Free Score Updates, Stats and NBA Play-by-Play (Christmas Night, Dec 25, 2026)",
-     "url": "https://steady.page/en/c8febe4e-a63b-4317-b328-0791eafd3126/posts/1314546b-bc0f-4182-be7a-c38104422a94"
-    }
-   ],
-   "term": "lakers vs 76ers",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T07:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Kicker",
-     "title": "Kritik am Bayer-Kader? Rolfes: \"Erinnert mich ein wenig an den Herbst 2022\"",
-     "url": "https://www.kicker.de/kritik-am-bayer-kader-rolfes-erinnert-mich-ein-wenig-an-den-herbst-2022-1282438/artikel"
-    }
-   ],
-   "term": "bayer 04 leverkusen",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T07:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Diario AS",
-     "title": "El Madrid no contempla el regreso de Mastantuono",
-     "url": "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n/"
-    }
-   ],
-   "term": "franco mastantuono",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T07:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Chủ nhân biệt thự dát vàng bị khởi tố",
-     "url": "https://vnexpress.net/chu-nhan-biet-thu-dat-vang-bi-khoi-to-5160327.html"
-    }
-   ],
-   "term": "chiến lợn hải dương bị bắt",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-26T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Trấn Thành: 'Cảm ơn Hari Won đã đến và thay đổi tôi'",
-     "url": "https://vnexpress.net/tran-thanh-cam-on-hari-won-da-den-va-thay-doi-toi-5160323.html"
-    }
-   ],
-   "term": "lễ cưới",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T06:30+07:00",
+   "at": "2026-12-26T15:50+07:00",
    "education": false,
    "news": [
     {
      "source": "Báo Dân trí",
-     "title": "Báo Hàn Quốc khen ngợi kỳ tích chưa từng có của HLV Kim Sang Sik ở Việt Nam",
-     "url": "https://dantri.com.vn/the-thao/bao-han-quoc-khen-ngoi-ky-tich-chua-tung-co-cua-hlv-kim-sang-sik-o-viet-nam-20261225225446282.htm"
+     "title": "Cuộc hội ngộ đặc biệt của \"O du kích nhỏ\" và phi công Mỹ hơn 30 năm trước",
+     "url": "https://dantri.com.vn/thoi-su/cuoc-hoi-ngo-dac-biet-cua-o-du-kich-nho-va-phi-cong-my-hon-30-nam-truoc-20261224153918805.htm"
     }
    ],
-   "term": "park hang-seo",
+   "term": "o du kích nhỏ",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T15:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Bác sĩ nói về điều trị đái tháo đường bằng tế bào gốc",
+     "url": "https://laodong.vn/ban-tin/bac-si-noi-ve-dieu-tri-dai-thao-duong-bang-te-bao-goc-1822955.ldo"
+    }
+   ],
+   "term": "đái tháo đường",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T14:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Western Sydney Wanderers vs Newcastle Jets: Chủ nhà tìm đà bứt phá, 15h40 ngày 26/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-western-sydney-wanderers-vs-newcastle-jets-chu-nha-tim-da-but-pha-15h40-ngay-26-12-2026-c288-d453100.html"
+    }
+   ],
+   "term": "ws wanderers đấu với newcastle jets",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T14:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The Kyiv Independent",
+     "title": "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says",
+     "url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/"
+    }
+   ],
+   "term": "dobropillia",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-26T06:20+07:00",
+   "at": "2026-12-26T14:30+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
-     "url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html"
+     "title": "Nhà mạng Việt triển khai 5G SA cho phép đổi tên mạng",
+     "url": "https://vnexpress.net/nha-mang-viet-trien-khai-5g-sa-cho-phep-doi-ten-mang-5160453.html"
     }
    ],
-   "term": "cầu",
+   "term": "5g",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T13:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Hà Tĩnh",
+     "title": "TOP 4 iPhone cũ đáng mua nhất tại 24hStore",
+     "url": "https://baohatinh.vn/top-4-iphone-cu-dang-mua-nhat-tai-24hstore-post323380.html"
+    }
+   ],
+   "term": "iphone 15",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T13:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Thanh Niên",
+     "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
+     "url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm"
+    }
+   ],
+   "term": "sun group",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T12:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số Trà Vinh ngày 25.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tra-vinh-ngay-2512-1822841.ldo"
+    }
+   ],
+   "term": "xsmn ngày 25 12",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-26T12:50+07:00",
+   "education": false,
+   "news": [],
+   "term": "khách hàng cá nhân sẽ chuyển sang giao dịch qua ứng dụng để tăng bảo mật sinh trắc học",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T12:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Diario AS",
+     "title": "Obsesión Nico Paz",
+     "url": "https://as.com/futbol/internacional/obsesion-nico-paz-f202612-n/"
+    }
+   ],
+   "term": "nico paz",
    "traffic": 500,
    "traffic_label": "500+"
   }
@@ -181,6 +175,25 @@
    "traffic": 500,
    "traffic_label": "500+"
   },
+  "giáo viên": {
+   "at": "2026-12-26T13:50+07:00",
+   "education": true,
+   "first_seen": "2026-12-26T16:07+07:00",
+   "last_seen": "2026-12-26T16:07+07:00",
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Vì sao gần 1.700 giáo viên ở TPHCM có nguy cơ mất cơ hội thăng hạng",
+     "url": "https://www.24h.com.vn/giao-duc/vi-sao-gan-1700-giao-vien-o-tphcm-co-nguy-co-mat-co-hoi-thang-hang-c216a1822318.html"
+    }
+   ],
+   "places": [
+    "Hà Nội"
+   ],
+   "term": "giáo viên",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
   "học sinh": {
    "at": "2026-12-23T17:20+07:00",
    "education": true,
@@ -218,6 +231,25 @@
    "term": "học viện báo chí và tuyên truyền",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  "lễ cưới": {
+   "at": "2026-12-26T09:20+07:00",
+   "education": true,
+   "first_seen": "2026-12-26T16:07+07:00",
+   "last_seen": "2026-12-26T16:07+07:00",
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Mẹ Trấn Thành trải lòng khi con trai, con dâu kỷ niệm 10 năm ngày cưới",
+     "url": "https://dantri.com.vn/giai-tri/me-tran-thanh-trai-long-khi-con-trai-con-dau-ky-niem-10-nam-ngay-cuoi-20261226095859642.htm"
+    }
+   ],
+   "places": [
+    "TP.HCM"
+   ],
+   "term": "lễ cưới",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   "lịch nghỉ tết dương lịch 2027": {
    "at": "2026-12-24T08:20+07:00",
@@ -357,16 +389,108 @@
  },
  "hcm": [
   {
-   "at": "2026-12-26T09:20+07:00",
+   "at": "2026-12-26T14:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "Der teuerste Spieler vietnamesischer Herkunft weltweit kehrt nach Vietnam zurück, um sein Heimatland zu besuchen.",
+     "url": "https://www.vietnam.vn/de/cau-thu-goc-viet-dat-gia-nhat-the-gioi-tro-ve-viet-nam-tham-que"
+    }
+   ],
+   "term": "ibrahim maza",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T14:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả Vietlott hôm nay 25.12: Mega 6/45 và Max 3D",
+     "url": "https://laodong.vn/ban-doc/ket-qua-vietlott-hom-nay-2512-mega-645-va-max-3d-1822900.ldo"
+    }
+   ],
+   "term": "vietlott mega 6/45",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T13:50+07:00",
    "education": false,
    "news": [
     {
      "source": "CafeF",
-     "title": "Công an phát thông báo quan trọng tới các gia đình cho con dùng điện thoại di dộng",
-     "url": "https://cafef.vn/cong-an-phat-thong-bao-quan-trong-toi-cac-gia-dinh-cho-con-dung-dien-thoai-di-dong-188261225201306991.chn"
+     "title": "NSƯT Việt Hoàn 60 tuổi khoe ảnh em bé mới sinh",
+     "url": "https://cafef.vn/nsut-viet-hoan-60-tuoi-khoe-anh-em-be-moi-sinh-188261226072113337.chn"
+    }
+   ],
+   "term": "việt hoàn",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T12:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "6,13 triệu người được tăng lương hưu, trợ cấp BHXH, hưu trí xã hội",
+     "url": "https://dantri.com.vn/noi-vu/613-trieu-nguoi-duoc-tang-luong-huu-tro-cap-bhxh-huu-tri-xa-hoi-20261226090426392.htm"
+    }
+   ],
+   "term": "hưu trí",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-26T11:50+07:00",
+   "education": false,
+   "news": [],
+   "term": "dân trí",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-26T10:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "11 loại tài khoản này phải liên kết xác thực với VNeID trước ngày 31/12/2026",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/11-loai-tai-khoan-nay-phai-lien-ket-xac-thuc-voi-vneid-truoc-ngay-31-12-2026-c46a1821991.html"
+    }
+   ],
+   "term": "xác thực",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-26T09:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Dàn ca sĩ Việt đồng loạt xóa sổ MV chục triệu view",
+     "url": "https://www.24h.com.vn/giai-tri/dan-ca-si-viet-dong-loat-xoa-so-mv-chuc-trieu-view-c731a1822311.html"
     }
    ],
    "term": "kênh 14",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-26T09:20+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Mẹ Trấn Thành trải lòng khi con trai, con dâu kỷ niệm 10 năm ngày cưới",
+     "url": "https://dantri.com.vn/giai-tri/me-tran-thanh-trai-long-khi-con-trai-con-dau-ky-niem-10-nam-ngay-cuoi-20261226095859642.htm"
+    }
+   ],
+   "term": "lễ cưới",
    "traffic": 100,
    "traffic_label": "100+"
   },
@@ -376,123 +500,19 @@
    "news": [
     {
      "source": "Báo Tuổi Trẻ",
-     "title": "Người cha 75 tuổi thua kiện khi đòi lại nhà đã tặng cho con gái",
-     "url": "https://tuoitre.vn/nguoi-cha-75-tuoi-thua-kien-khi-doi-lai-nha-da-tang-cho-con-gai-100261225193908589.htm"
+     "title": "Một công chức bị phạt tù, khai trừ Đảng vẫn được xếp loại hoàn thành tốt nhiệm vụ, chủ tịch xã nói gì?",
+     "url": "https://tuoitre.vn/mot-cong-chuc-bi-phat-tu-khai-tru-dang-van-duoc-xep-loai-hoan-thanh-tot-nhiem-vu-chu-tich-xa-noi-gi-100261226090343394.htm"
     }
    ],
    "term": "tuoitre",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T07:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "MU chiến thuật độc lạ, quyết \"làm gỏi” Nottingham Forest đua trụ hạng",
-     "url": "https://www.24h.com.vn/bong-da/mu-chien-thuat-doc-la-quyet-lam-goi-nottingham-forest-dua-tru-hang-c48a1821795.html"
-    }
-   ],
-   "term": "câu lạc bộ bóng đá manchester united",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T06:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả Vietlott hôm nay 25.12: Mega 6/45 và Max 3D",
-     "url": "https://laodong.vn/ban-doc/ket-qua-vietlott-hom-nay-2512-mega-645-va-max-3d-1822900.ldo"
-    }
-   ],
-   "term": "vietlott power 6 55",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T06:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Nam hôm nay ngày 24/12/2026: XSMN thứ Năm hàng tuần",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-24-12-2026-xsmn-thu-nam-hang-tuan-2588059.html"
-    }
-   ],
-   "term": "xsmn thứ 7",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-26T05:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Tầm di chuyển 262 km - yếu tố hút khách của VinFast Feliz 2027",
-     "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html"
-    }
-   ],
-   "term": "vinfast",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T05:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Giá xăng dầu bán lẻ sáng nay 25.12",
-     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-sang-nay-2512-1822577.ldo"
-    }
-   ],
-   "term": "giá dầu",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-26T02:00+07:00",
+   "at": "2026-12-26T07:10+07:00",
    "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "GELEX bắt tay hợp tác quốc tế lĩnh vực blockchain và tài chính số",
-     "url": "https://tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm"
-    }
-   ],
-   "term": "fpt",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T00:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Reuters Connect",
-     "title": "NBA: Oklahoma City Thunder at Minnesota Timberwolves",
-     "url": "https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE4Nzg"
-    }
-   ],
-   "term": "nba",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T00:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "BenhVien108",
-     "title": "oze link mới 2026 - So sánh 3 ứng dụng cùng loại",
-     "url": "https://www.benhvien108.vn/link-moi/oze-link-moi-2026/"
-    }
-   ],
-   "term": "nowgoal",
+   "news": [],
+   "term": "youtube youtube",
    "traffic": 100,
    "traffic_label": "100+"
   }
