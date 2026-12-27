@@ -1,136 +1,130 @@
 {
  "current": [
   {
-   "at": "2026-12-27T16:40+07:00",
+   "at": "2026-12-27T23:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Nam hôm nay ngày 27/12/2026",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-27-12-2026-xsmn-chu-nhat-2588949.html"
+     "source": "Vietstock",
+     "title": "Chân dung SBI Holdings, tập đoàn Nhật xem xét cùng FPT đầu tư 49% vào sàn tài sản mã hóa VIXEX",
+     "url": "https://vietstock.vn/2026/12/chan-dung-sbi-holdings-tap-doan-nhat-xem-xet-cung-fpt-dau-tu-49-vao-san-tai-san-ma-hoa-vixex-737-1528115.htm"
     }
    ],
-   "term": "xổ số miền nam ngày 27 tháng 12",
-   "traffic": 50000,
-   "traffic_label": "50000+"
-  },
-  {
-   "at": "2026-12-27T16:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Giá vàng hôm nay 27.12: Trượt giá sau 2 tuần, người mua lỗ tới 5,5 triệu đồng/lượng",
-     "url": "https://laodong.vn/tien-te-dau-tu/gia-vang-hom-nay-2712-truot-gia-sau-2-tuan-nguoi-mua-lo-toi-55-trieu-dongluong-1823481.ldo"
-    }
-   ],
-   "term": "giá vàng sjc",
+   "term": "fpt",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T16:30+07:00",
+   "at": "2026-12-27T23:30+07:00",
    "education": false,
    "news": [],
-   "term": "thứ hạng của melbourne city gặp auckland fc",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-27T16:30+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Thanh tra: 9 vi phạm tại Đại học Phenikaa, Duy Tân, Nguyễn Tất Thành",
-     "url": "https://vnexpress.net/thanh-tra-9-vi-pham-tai-dai-hoc-phenikaa-duy-tan-nguyen-tat-thanh-5160733.html"
-    }
-   ],
-   "term": "trường đại học",
+   "term": "rakhoi trực tiếp bóng đá",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T16:20+07:00",
+   "at": "2026-12-27T23:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "www.suaralandak.co.id",
-     "title": "Melbourne City Adds Mackenzie Hawkesby for Sydney FC Clash",
-     "url": "https://www.suaralandak.co.id/en/melbourne-city-hawkesby-sydney-clash"
+     "source": "Znews",
+     "title": "Việt Thắng ôm chặt Công Phượng",
+     "url": "https://znews.vn/viet-thang-om-chat-cong-phuong-post1706195.html"
     }
    ],
-   "term": "a league",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T15:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Financial Times",
-     "title": "China’s robot takeover",
-     "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1"
-    }
-   ],
-   "term": "robot",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T15:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tiền Phong",
-     "title": "Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết",
-     "url": "https://tienphong.vn/thu-tuong-chi-tra-gop-2-thang-luong-huu-tro-cap-dip-tet-post1906587.tpo"
-    }
-   ],
-   "term": "trợ cấp",
+   "term": "bong da truc tuyen",
    "traffic": 2000,
    "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-27T15:20+07:00",
+   "at": "2026-12-27T23:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thể Thao 247",
-     "title": "Nhận định Adelaide United vs Central Coast Mariners: Cơ hội cắt mạch không thắng, 16h00 ngày 27/12/2026",
-     "url": "https://thethao247.vn/395-nhan-dinh-adelaide-united-vs-central-coast-mariners-co-hoi-cat-mach-khong-thang-16h00-ngay-27-12-2026-c288-d453191.html"
+     "source": "yeuthethao.net.vn",
+     "title": "Vì sao vuột mất Liam Delap lại là điều may mắn cho Man Utd?",
+     "url": "https://yeuthethao.net.vn/vi-sao-vuot-mat-liam-delap-lai-la-dieu-may-man-cho-man-utd-d907691.html"
     }
    ],
-   "term": "adelaide utd đấu với central coast",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T15:00+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Thanh Niên",
-     "title": "14 năm chăm người yêu bị suy thận, mỗi ngày đi hơn 10 km sang thăm",
-     "url": "https://thanhnien.vn/14-nam-cham-nguoi-yeu-suy-than-moi-ngay-di-hon-10-km-sang-tham-18526122410542568.htm"
-    }
-   ],
-   "term": "thận",
+   "term": "liam delap",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T14:30+07:00",
-   "education": true,
+   "at": "2026-12-27T23:30+07:00",
+   "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Lương nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp",
-     "url": "https://laodong.vn/thoi-su/luong-nha-giao-duoc-xep-cao-nhat-trong-he-thong-thang-bac-luong-hanh-chinh-su-nghiep-1823488.ldo"
+     "source": "www.phongkhongkhongquan.vn",
+     "title": "xem trực tiếp bóng chuyền nữ hôm nay - Ứng dụng trên Google Play",
+     "url": "http://phongkhongkhongquan.vn/sukien-20261227/xem-truc-tiep-bong-chuyen-nu-hom-nay/"
     }
    ],
-   "term": "nhà giáo",
+   "term": "xem bong chuyen truc tiep hom nay",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T23:30+07:00",
+   "education": false,
+   "news": [],
+   "term": "xem đá bóng trực tiếp",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T23:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "ABC13 Houston",
+     "title": "Person killed in rollover crash on US-90 near S. Lake Houston Parkway, HCSO says",
+     "url": "https://abc13.com/story/person-killed-rollover-crash-us-90-south-lake-houston-parkway-harris-county-sheriffs-office-says/20199795/"
+    }
+   ],
+   "term": "90",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T23:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Yahoo Autos",
+     "title": "Coca-Cola Can Clean Your Battery Terminals, But Here's Why You Probably Shouldn't Use It",
+     "url": "https://autos.yahoo.com/ownership/articles/coca-cola-clean-battery-terminals-151500328.html"
+    }
+   ],
+   "term": "cola",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T23:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thanh Niên",
+     "title": "Chức vô địch lịch sử của bóng chuyền TP.Đồng Nai",
+     "url": "https://thanhnien.vn/chuc-vo-dich-lich-su-cua-bong-chuyen-tpdong-nai-185261227211553821.htm"
+    }
+   ],
+   "term": "xem trực tiếp bóng chuyền hôm nay",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T23:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Văn nghệ quân đội",
+     "title": "trực tiếp bóng đá xoilac 80 - Ứng dụng trên Google Play",
+     "url": "http://vannghequandoi.com.vn/sukien-20261227/truc-tiep-bong-da-xoilac-80/"
+    }
+   ],
+   "term": "xoilac xem bong da",
    "traffic": 500,
    "traffic_label": "500+"
   }
@@ -484,144 +478,144 @@
  },
  "hcm": [
   {
-   "at": "2026-12-27T16:50+07:00",
+   "at": "2026-12-27T23:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Nam hôm nay ngày 27/12/2026",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-27-12-2026-xsmn-chu-nhat-2588949.html"
+     "source": "www.phongkhongkhongquan.vn",
+     "title": "gà vàng tivi trực tiếp bóng đá hôm nay - Ứng dụng trên Google Play",
+     "url": "http://phongkhongkhongquan.vn/sukien-20261227/ga-vang-tivi-truc-tiep-bong-da-hom-nay/"
     }
    ],
-   "term": "xsmn hôm xổ số miền nam",
-   "traffic": 5000,
-   "traffic_label": "5000+"
+   "term": "gavang tv trực tiếp",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-27T16:50+07:00",
+   "at": "2026-12-27T23:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "thethaovanhoa.vn",
-     "title": "XSMN 27/12- Kết quả xổ số miền Nam hôm nay 27/12/2026 - Trực tiếp xổ số hôm nay ngày 27 tháng 12",
-     "url": "https://thethaovanhoa.vn/xsmn-27-12-ket-qua-xo-so-mien-nam-hom-nay-27-12-2026-truc-tiep-xo-so-hom-nay-ngay-27-thang-12-20261226142748858.htm"
+     "source": "jadwallive.com",
+     "title": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
+     "url": "https://jadwallive.com/pt/news/22061"
     }
    ],
-   "term": "so xo hom nay",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "joão pedro",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-27T15:30+07:00",
+   "at": "2026-12-27T23:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tiền Phong",
-     "title": "Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết",
-     "url": "https://tienphong.vn/thu-tuong-chi-tra-gop-2-thang-luong-huu-tro-cap-dip-tet-post1906587.tpo"
+     "source": "BBC",
+     "title": "Coventry 1-3 Chelsea: Joao Pedro marks comeback from injury with a hat-trick",
+     "url": "https://www.bbc.com/sport/football/live/cwe99j48e2jdt"
     }
    ],
-   "term": "trợ cấp",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "chelsea fc",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-27T14:30+07:00",
+   "at": "2026-12-27T22:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Tử vi 12 con giáp hôm nay 27/12: Ngọ vượng phát, Thìn tài lộc dồi dào",
-     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-27-12-ngo-vuong-phat-thin-tai-loc-doi-dao-c64a1822423.html"
+     "title": "Trực tiếp bóng đá MU - Nottingham Forest: Rashford lĩnh xướng hàng công (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-nottingham-forest-thang-de-thoat-vung-nguy-hiem-ngoai-hang-anh-c48a1822641.html"
     }
    ],
-   "term": "giáp",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "man utd đấu với nottm forest",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
-   "at": "2026-12-27T13:40+07:00",
+   "at": "2026-12-27T22:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "CafeF",
-     "title": "Lập công ty 1.000 tỷ làm robot, tỷ phú Phạm Nhật Vượng đã có khách hàng đầu tiên với 2 hợp đồng trị giá 2 triệu USD",
-     "url": "https://cafef.vn/lap-cong-ty-1000-ty-lam-robot-ty-phu-pham-nhat-vuong-da-co-khach-hang-dau-tien-voi-2-hop-dong-tri-gia-2-trieu-usd-188261227130318982.chn"
+     "source": "Laodong.vn",
+     "title": "Nhận định Al Nassr vs Al Wasl tại AFC Champions League",
+     "url": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo"
     }
    ],
-   "term": "phạm nhật vượng",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "al-nassr đấu với al wasl",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-27T13:30+07:00",
+   "at": "2026-12-27T21:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Việt Thắng ôm chặt Công Phượng",
-     "url": "https://znews.vn/viet-thang-om-chat-cong-phuong-post1706195.html"
+     "source": "Tin tức 24h",
+     "title": "Trực tiếp bóng đá Coventry - Chelsea: Đội khách bảo vệ thành quả (Hết giờ)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-coventry-chelsea-the-blues-doi-dien-hiem-hoa-tu-lampard-ngoai-hang-anh-c48a1822647.html"
     }
    ],
-   "term": "nguyễn công phượng",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "trực tiếp bóng đá hôm nay",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-27T13:10+07:00",
+   "at": "2026-12-27T19:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Công an TP HCM bắt 455 nghi phạm ma túy, 12 người nước ngoài mang lệnh truy nã",
-     "url": "https://vnexpress.net/cong-an-tp-hcm-bat-455-nghi-pham-ma-tuy-12-nguoi-nuoc-ngoai-mang-lenh-truy-na-5160498.html"
+     "source": "Laodong.vn",
+     "title": "Áp thấp mới có khả năng mạnh lên thành bão trong 24 giờ tới",
+     "url": "https://laodong.vn/du-lich/cong-dong/ap-thap-moi-co-kha-nang-manh-len-thanh-bao-trong-24-gio-toi-1823672.html"
     }
    ],
-   "term": "báo điện tử soha",
+   "term": "bão áp thấp nhiệt đới",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-27T12:30+07:00",
+   "at": "2026-12-27T18:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Sức khỏe & Đời sống",
-     "title": "Nghỉ hưu trước tuổi có bị giảm lương hưu?",
-     "url": "https://suckhoedoisong.vn/nghi-huu-truoc-tuoi-co-bi-giam-luong-huu-169261227150656888.htm"
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số Kiên Giang hôm nay 27.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-kien-giang-hom-nay-2712-1823675.ldo"
     }
    ],
-   "term": "nghỉ hưu",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "xổ số miền nam ngày 27 tháng 12",
+   "traffic": 10000,
+   "traffic_label": "10000+"
   },
   {
-   "at": "2026-12-27T12:00+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Viện kiểm sát: Bà Tuyết Hồng không có thẩm quyền ban hành quyết định bãi nhiệm chồng",
-     "url": "https://tuoitre.vn/vien-kiem-sat-ba-tuyet-hong-khong-co-tham-quyen-ban-hanh-quyet-dinh-bai-nhiem-chong-100261227105743599.htm"
-    }
-   ],
-   "term": "tuổi trẻ",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T11:50+07:00",
+   "at": "2026-12-27T18:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "SkyDoor News",
-     "title": "Đoàn kết, thống nhất, nỗ lực hoàn thành xuất sắc nhiệm vụ được giao",
-     "url": "https://tin.skydoor.net/news/da-nang/doan-ket-thong-nhat-no-luc-hoan-thanh-xuat-sac-nhiem-vu-duoc-8501756"
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Bắc hôm nay ngày 26/12/2026: XSMB thứ Bảy hàng tuần",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-26-12-2026-xsmb-thu-bay-hang-tuan-2588666.html"
     }
    ],
-   "term": "công an xã",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "xsmb",
+   "traffic": 10000,
+   "traffic_label": "10000+"
+  },
+  {
+   "at": "2026-12-27T17:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Quy định mới về VNeID sắp áp dụng, hàng chục triệu người dân cần lưu ý",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/quy-dinh-moi-ve-vneid-sap-ap-dung-hang-chuc-trieu-nguoi-dan-can-luu-y-c46a1819625.html"
+    }
+   ],
+   "term": "vneid",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ]
 }

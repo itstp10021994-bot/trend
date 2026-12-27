@@ -78,7 +78,6 @@
  },
  "giao-vien": {
   "dạy thêm": [
-   "dạy thêm quá 200 giờ",
    "dạy thêm lớp 5",
    "dạy thêm mã ngành nghề kinh doanh",
    "dạy thêm toán lớp 6",
@@ -87,7 +86,8 @@
    "dạy thêm học thêm là gì",
    "dạy thêm gần đây",
    "dạy thêm vật lý 11 kết nối tri thức",
-   "dạy thêm khoa học tự nhiên 7"
+   "dạy thêm khoa học tự nhiên 7",
+   "dạy thêm đúng quy định"
   ],
   "lương giáo viên": [
    "lương giáo viên nước ngoài dạy tiếng anh",
@@ -105,17 +105,18 @@
  "hoc-phi": {
   "học bổng": [
    "học bổng trần đại nghĩa vĩnh long 2027",
+   "học bổng trần đại nghĩa 2025 2026",
    "học bổng gachon",
-   "học bổng hiệp định hungary 2027",
    "học bổng trần đại nghĩa",
    "học bổng hungary",
-   "học bổng chính phủ hungary",
    "học bổng 179 hcmus",
    "học bổng trần đại nghĩa vĩnh long",
    "học bổng moe 2027",
-   "học bổng ueh k52"
+   "học bổng ueh k52",
+   "học bổng kkht ctu"
   ],
   "học phí": [
+   "học phí agu",
    "học phí đại học ngoại thương 2026",
    "học phí y thái bình 2026",
    "học phí rmit hà nội",
@@ -124,8 +125,7 @@
    "học phí sư phạm",
    "học phí trường đại học fpt",
    "học phí vimaru",
-   "học phí mầm non vinschool 2026",
-   "học phí y phạm ngọc thạch 2026"
+   "học phí mầm non vinschool 2026"
   ]
  },
  "nghe-nghiep": {
@@ -168,14 +168,14 @@
    "học tiếng anh lớp 2 bài 4"
   ],
   "ielts": [
-   "ielts ignite",
    "ielts writing",
    "ielts speaking",
    "ielts cambridge",
    "ielts reading test",
+   "ieltspeed",
    "ielts dictionary",
-   "ielts là gì",
-   "ielts online tests",
+   "ielts writing task 1",
+   "ieltsonlinetests",
    "ielts reading",
    "ielts test"
   ]
@@ -232,17 +232,18 @@
  },
  "tuyen-sinh": {
   "tuyển sinh": [
-   "tuyển sinh thạc sĩ đại học đồng tháp 2027",
+   "tuyển sinh trung cấp quân sự 2027",
+   "tuyển sinh trung cấp quân sự",
    "tuyển sinh học viện tài chính 2027",
    "tuyển sinh 10 tphcm",
+   "tuyển sinh 10 tphcm 2027",
    "tuyển sinh quân đội năm 2027",
    "tuyển sinh quân đội 2027",
-   "tuyển sinh lớp 10 năm 2027 thi mấy môn",
    "tuyển sinh 2027",
-   "tuyển sinh đại học",
-   "tuyển sinh thạc sĩ công nghệ thông tin"
+   "tuyển sinh đại học"
   ],
   "điểm chuẩn": [
+   "điểm chuẩn ueh",
    "điểm chuẩn học viện bưu chính viễn thông 2026",
    "điểm chuẩn đại học y hải phòng 2026",
    "điểm chuẩn fpt",
@@ -251,8 +252,7 @@
    "điểm chuẩn đại học công đoàn",
    "điểm chuẩn tdmu 2026",
    "điểm chuẩn y hải phòng 2026",
-   "điểm chuẩn học viện kỹ thuật quân sự năm 2026",
-   "điểm chuẩn học viện toà án"
+   "điểm chuẩn học viện kỹ thuật quân sự năm 2026"
   ]
  }
 }
