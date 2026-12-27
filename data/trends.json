@@ -1,132 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-27T23:40+07:00",
+   "at": "2026-12-28T04:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Vietstock",
-     "title": "Chân dung SBI Holdings, tập đoàn Nhật xem xét cùng FPT đầu tư 49% vào sàn tài sản mã hóa VIXEX",
-     "url": "https://vietstock.vn/2026/12/chan-dung-sbi-holdings-tap-doan-nhat-xem-xet-cung-fpt-dau-tu-49-vao-san-tai-san-ma-hoa-vixex-737-1528115.htm"
+     "source": "Báo Nghệ An",
+     "title": "Ipswich vẫn trong vùng nguy hiểm, Brentford đứng thứ bảy",
+     "url": "https://baonghean.vn/ipswich-van-trong-vung-nguy-hiem-brentford-dung-thu-bay-10358753.html"
     }
    ],
-   "term": "fpt",
+   "term": "kết quả bóng đá anh",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-28T03:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Nóng bỏng bảng xếp hạng Ngoại hạng Anh: Man City thở phào, Aston Villa đe dọa Liverpool",
+     "url": "https://www.24h.com.vn/bong-da/nong-bong-bang-xep-hang-ngoai-hang-anh-man-city-tho-phao-aston-villa-de-doa-liverpool-c48a1822490.html"
+    }
+   ],
+   "term": "bxh anh",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T23:30+07:00",
-   "education": false,
-   "news": [],
-   "term": "rakhoi trực tiếp bóng đá",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T23:30+07:00",
+   "at": "2026-12-28T02:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Việt Thắng ôm chặt Công Phượng",
-     "url": "https://znews.vn/viet-thang-om-chat-cong-phuong-post1706195.html"
+     "source": "Vietnam.vn",
+     "title": "Anh hùng LLVT nhân dân Nguyễn Quang Hùng: Người “vít cổ” B-52 bằng bản lĩnh, trí tuệ Việt Nam",
+     "url": "https://www.vietnam.vn/anh-hung-llvt-nhan-dan-nguyen-quang-hung-nguoi-vit-co-b-52-bang-ban-linh-tri-tue-viet-nam"
     }
    ],
-   "term": "bong da truc tuyen",
+   "term": "b52",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-28T02:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BBC",
+     "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+    }
+   ],
+   "term": "palace vs arsenal",
    "traffic": 2000,
    "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-27T23:30+07:00",
+   "at": "2026-12-28T01:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "yeuthethao.net.vn",
-     "title": "Vì sao vuột mất Liam Delap lại là điều may mắn cho Man Utd?",
-     "url": "https://yeuthethao.net.vn/vi-sao-vuot-mat-liam-delap-lai-la-dieu-may-man-cho-man-utd-d907691.html"
+     "source": "Tin tức 24h",
+     "title": "Arsenal loay hoay bài toán tuyến giữa, lãng phí 75 triệu bảng cho Bruno?",
+     "url": "https://www.24h.com.vn/bong-da/arsenal-loay-hoay-bai-toan-tuyen-giua-lang-phi-75-trieu-bang-cho-bruno-c48a1821984.html"
     }
    ],
-   "term": "liam delap",
+   "term": "bxh ngoại hạng anh",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T23:30+07:00",
+   "at": "2026-12-28T01:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "www.phongkhongkhongquan.vn",
-     "title": "xem trực tiếp bóng chuyền nữ hôm nay - Ứng dụng trên Google Play",
-     "url": "http://phongkhongkhongquan.vn/sukien-20261227/xem-truc-tiep-bong-chuyen-nu-hom-nay/"
+     "source": "Báo Thanh Niên",
+     "title": "Bảng xếp hạng Ngoại hạng Anh mới nhất: Man City vững tốp 2, M.U vẫn chôn chân dưới đáy",
+     "url": "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-vung-top-2-mu-van-chon-chan-duoi-day-185261227050802.htm"
     }
    ],
-   "term": "xem bong chuyen truc tiep hom nay",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "bảng xếp hạng bóng đá",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-27T23:30+07:00",
-   "education": false,
-   "news": [],
-   "term": "xem đá bóng trực tiếp",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T23:30+07:00",
+   "at": "2026-12-28T01:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "ABC13 Houston",
-     "title": "Person killed in rollover crash on US-90 near S. Lake Houston Parkway, HCSO says",
-     "url": "https://abc13.com/story/person-killed-rollover-crash-us-90-south-lake-houston-parkway-harris-county-sheriffs-office-says/20199795/"
+     "source": "Báo Gia Lai",
+     "title": "Trực tiếp bóng đá ngày 27-12: Xem MU và Arsenal thi đấu trên kênh nào?",
+     "url": "https://baogialai.com.vn/truc-tiep-bong-da-ngay-27-12-xem-mu-va-arsenal-thi-dau-tren-kenh-nao-post610050.html"
     }
    ],
-   "term": "90",
+   "term": "lịch thi đấu ngoại hạng anh",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-28T01:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Al Nassr - Al Wasl: Kịch tính 3 bàn và thẻ đỏ (Cúp C1 châu Á)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-wasl-kich-tinh-3-ban-va-the-do-cup-c1-chau-a-c48a1822699.html"
+    }
+   ],
+   "term": "thứ hạng của al-nassr gặp al wasl",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-28T01:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Crystal Palace vs Arsenal: Bài toán khoảng trống sau lưng hàng thủ, 02h00 ngày 28/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-crystal-palace-vs-arsenal-bai-toan-khoang-trong-sau-lung-hang-thu-02h00-ngay-28-12-2026-c288-d453424.html"
+    }
+   ],
+   "term": "crystal palace đấu với arsenal",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-28T00:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "It is no coincidence that Bayern is interested in Marcus Rashford",
+     "url": "https://news.laodong.vn/bong-da-quoc-te/khong-phai-ngau-nhien-bayern-quan-tam-den-marcus-rashford-1823800.ldo"
+    }
+   ],
+   "term": "marcus rashford",
    "traffic": 200,
    "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T23:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Yahoo Autos",
-     "title": "Coca-Cola Can Clean Your Battery Terminals, But Here's Why You Probably Shouldn't Use It",
-     "url": "https://autos.yahoo.com/ownership/articles/coca-cola-clean-battery-terminals-151500328.html"
-    }
-   ],
-   "term": "cola",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T23:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thanh Niên",
-     "title": "Chức vô địch lịch sử của bóng chuyền TP.Đồng Nai",
-     "url": "https://thanhnien.vn/chuc-vo-dich-lich-su-cua-bong-chuyen-tpdong-nai-185261227211553821.htm"
-    }
-   ],
-   "term": "xem trực tiếp bóng chuyền hôm nay",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T23:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Văn nghệ quân đội",
-     "title": "trực tiếp bóng đá xoilac 80 - Ứng dụng trên Google Play",
-     "url": "http://vannghequandoi.com.vn/sukien-20261227/truc-tiep-bong-da-xoilac-80/"
-    }
-   ],
-   "term": "xoilac xem bong da",
-   "traffic": 500,
-   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -478,32 +490,116 @@
  },
  "hcm": [
   {
+   "at": "2026-12-28T03:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "Anh hùng LLVT nhân dân Nguyễn Quang Hùng: Người “vít cổ” B-52 bằng bản lĩnh, trí tuệ Việt Nam",
+     "url": "https://www.vietnam.vn/anh-hung-llvt-nhan-dan-nguyen-quang-hung-nguoi-vit-co-b-52-bang-ban-linh-tri-tue-viet-nam"
+    }
+   ],
+   "term": "b52",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-28T01:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Arsenal loay hoay bài toán tuyến giữa, lãng phí 75 triệu bảng cho Bruno?",
+     "url": "https://www.24h.com.vn/bong-da/arsenal-loay-hoay-bai-toan-tuyen-giua-lang-phi-75-trieu-bang-cho-bruno-c48a1821984.html"
+    }
+   ],
+   "term": "bxh ngoại hạng anh",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-28T01:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá MU - Nottingham Forest: Rashford tỏa sáng (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-mu-nottingham-forest-quy-do-lan-luot-ngoai-hang-anh-c48a1822698.html"
+    }
+   ],
+   "term": "thứ hạng của man utd gặp nottingham forest",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-28T01:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Crystal Palace vs Arsenal: Bài toán khoảng trống sau lưng hàng thủ, 02h00 ngày 28/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-crystal-palace-vs-arsenal-bai-toan-khoang-trong-sau-lung-hang-thu-02h00-ngay-28-12-2026-c288-d453424.html"
+    }
+   ],
+   "term": "crystal palace đấu với arsenal",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-28T01:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Al Nassr - Al Wasl: Kịch tính 3 bàn và thẻ đỏ (Cúp C1 châu Á)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-wasl-kich-tinh-3-ban-va-the-do-cup-c1-chau-a-c48a1822699.html"
+    }
+   ],
+   "term": "thứ hạng của al-nassr gặp al wasl",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2026-12-28T00:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BBC",
+     "title": "Nottingham Forest",
+     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+    }
+   ],
+   "term": "man utd – nottm forest",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
    "at": "2026-12-27T23:50+07:00",
    "education": false,
    "news": [
     {
      "source": "www.phongkhongkhongquan.vn",
-     "title": "gà vàng tivi trực tiếp bóng đá hôm nay - Ứng dụng trên Google Play",
-     "url": "http://phongkhongkhongquan.vn/sukien-20261227/ga-vang-tivi-truc-tiep-bong-da-hom-nay/"
+     "title": "blv gà siêu phệ trực tiếp bóng đá hôm nay - Ứng dụng trên Google Play",
+     "url": "http://phongkhongkhongquan.vn/sukien-20261228/blv-ga-sieu-phe-truc-tiep-bong-da-hom-nay/"
     }
    ],
    "term": "gavang tv trực tiếp",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
    "at": "2026-12-27T23:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "jadwallive.com",
-     "title": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
-     "url": "https://jadwallive.com/pt/news/22061"
+     "source": "Tin tức 24h",
+     "title": "Nóng bảng xếp hạng Ngoại hạng Anh: MU thoát nhóm \"cầm đèn đỏ\", Chelsea tăng 2 bậc",
+     "url": "https://www.24h.com.vn/bong-da/nong-bang-xep-hang-ngoai-hang-anh-mu-thoat-nhom-cam-den-do-chelsea-tang-2-bac-c48a1822700.html"
     }
    ],
-   "term": "joão pedro",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "thứ hạng của coventry gặp chelsea",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
    "at": "2026-12-27T23:00+07:00",
@@ -511,111 +607,27 @@
    "news": [
     {
      "source": "BBC",
-     "title": "Coventry 1-3 Chelsea: Joao Pedro marks comeback from injury with a hat-trick",
-     "url": "https://www.bbc.com/sport/football/live/cwe99j48e2jdt"
+     "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+     "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+    }
+   ],
+   "term": "man utd vs nottm forest",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-27T23:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Nghệ An",
+     "title": "Pedro scored three goals, Chelsea celebrated while Coventry worried about relegation.",
+     "url": "https://baonghean.vn/en/pedro-ghi-ba-ban-chelsea-huong-niem-vui-con-coventry-lo-tru-hang-10358798.html"
     }
    ],
    "term": "chelsea fc",
    "traffic": 100,
    "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T22:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Trực tiếp bóng đá MU - Nottingham Forest: Rashford lĩnh xướng hàng công (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-nottingham-forest-thang-de-thoat-vung-nguy-hiem-ngoai-hang-anh-c48a1822641.html"
-    }
-   ],
-   "term": "man utd đấu với nottm forest",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-27T22:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Nhận định Al Nassr vs Al Wasl tại AFC Champions League",
-     "url": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo"
-    }
-   ],
-   "term": "al-nassr đấu với al wasl",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-27T21:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Trực tiếp bóng đá Coventry - Chelsea: Đội khách bảo vệ thành quả (Hết giờ)",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-coventry-chelsea-the-blues-doi-dien-hiem-hoa-tu-lampard-ngoai-hang-anh-c48a1822647.html"
-    }
-   ],
-   "term": "trực tiếp bóng đá hôm nay",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-27T19:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Áp thấp mới có khả năng mạnh lên thành bão trong 24 giờ tới",
-     "url": "https://laodong.vn/du-lich/cong-dong/ap-thap-moi-co-kha-nang-manh-len-thanh-bao-trong-24-gio-toi-1823672.html"
-    }
-   ],
-   "term": "bão áp thấp nhiệt đới",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T18:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Kiên Giang hôm nay 27.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-kien-giang-hom-nay-2712-1823675.ldo"
-    }
-   ],
-   "term": "xổ số miền nam ngày 27 tháng 12",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-27T18:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Bắc hôm nay ngày 26/12/2026: XSMB thứ Bảy hàng tuần",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-26-12-2026-xsmb-thu-bay-hang-tuan-2588666.html"
-    }
-   ],
-   "term": "xsmb",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-27T17:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Quy định mới về VNeID sắp áp dụng, hàng chục triệu người dân cần lưu ý",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/quy-dinh-moi-ve-vneid-sap-ap-dung-hang-chuc-trieu-nguoi-dan-can-luu-y-c46a1819625.html"
-    }
-   ],
-   "term": "vneid",
-   "traffic": 2000,
-   "traffic_label": "2000+"
   }
  ]
 }
