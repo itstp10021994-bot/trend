@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-27T06:00+07:00",
+   "at": "2026-12-27T09:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Nghỉ hưu 5 tháng, người đàn ông Phú Thọ bất ngờ khi bị thu hồi hợp đồng lao động",
+     "url": "https://vietnamnet.vn/phu-tho-nghi-huu-5-thang-nguoi-dan-ong-bat-ngo-bi-thu-hoi-hdld-2583929.html"
+    }
+   ],
+   "term": "nghỉ hưu",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T08:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thanh Niên",
+     "title": "Siêu đô thị lấn biển Cần Giờ ở TP.HCM nhìn từ trực thăng",
+     "url": "https://thanhnien.vn/sieu-do-thi-lan-bien-can-gio-o-tphcm-nhin-tu-truc-thang-18526122521333618.htm"
+    }
+   ],
+   "term": "siêu dự án",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T08:10+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott hôm nay 26.12: Power 6/55 và Max 3D Pro",
-     "url": "https://laodong.vn/kinh-doanh/ket-qua-xo-so-vietlott-hom-nay-2612-power-655-va-max-3d-pro-1823340.ldo"
+     "title": "Điều động nhiều sĩ quan cấp tá làm Trưởng Công an xã, Phó Công an phường",
+     "url": "https://laodong.vn/phap-luat/dieu-dong-nhieu-si-quan-cap-ta-lam-truong-cong-an-xa-pho-cong-an-phuong-1823240.ldo"
     }
    ],
-   "term": "vietlott mega 6/45",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "công an xã",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
-   "at": "2026-12-27T06:00+07:00",
+   "at": "2026-12-27T08:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Diario AS",
-     "title": "Julián Alvarez pierde el colmillo",
-     "url": "https://as.com/futbol/primera/julian-alvarez-pierde-el-colmillo-f202612-n/"
+     "source": "Punch Newspapers",
+     "title": "I could match Ronaldo, but not Messi – Eden Hazard",
+     "url": "https://punchng.com/i-could-match-ronaldo-but-not-messi-eden-hazard/"
     }
    ],
-   "term": "julián alvarez",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T05:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Thanh Niên",
-     "title": "Bảng xếp hạng Ngoại hạng Anh mới nhất: Man City vững tốp 2, M.U vẫn chôn chân dưới đáy",
-     "url": "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-vung-top-2-mu-van-chon-chan-duoi-day-185261227050802.htm"
-    }
-   ],
-   "term": "kết quả bóng đá anh",
+   "term": "eden hazard",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T05:20+07:00",
+   "at": "2026-12-27T08:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Goal.com",
-     "title": "'Perfect time to leave Arsenal' - William Saliba exit predicted as ex-Gunners captain issues transfer warning to Mikel Arteta",
-     "url": "https://www.goal.com/en-in/news/arsenal-william-saliba-transfer-mikel-arteta-real-madrid/bltfe6341deb65bfb5a"
+     "source": "Business Insider",
+     "title": "Watch the Tesla Cybercab deliver itself to its first owner",
+     "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
     }
    ],
-   "term": "william saliba",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T05:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Nghệ An",
-     "title": "Manchester City chase the top spot, Newcastle suffer a home defeat.",
-     "url": "https://baonghean.vn/en/manchester-city-bam-duoi-ngoi-dau-newcastle-trang-tay-tren-san-nha-10358765.html"
-    }
-   ],
-   "term": "mc vs newcastle",
+   "term": "tesla",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T05:10+07:00",
+   "at": "2026-12-27T07:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html"
+     "source": "VnExpress",
+     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
+     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
     }
    ],
-   "term": "thứ hạng của newcastle gặp man city",
-   "traffic": 20000,
-   "traffic_label": "20000+"
-  },
-  {
-   "at": "2026-12-27T05:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Dự đoán tỷ số MU - Nottingham Forest: Hiểm họa rình rập ở Old Trafford",
-     "url": "https://www.24h.com.vn/bong-da/du-doan-ty-so-mu-nottingham-forest-hiem-hoa-rinh-rap-o-old-trafford-c48a1822424.html"
-    }
-   ],
-   "term": "lịch ngoại hạng anh",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T04:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Văn nghệ quân đội",
-     "title": "tỷ lệ kèo mc vs chelsea",
-     "url": "http://vannghequandoi.com.vn/sukien-20261227/ty-le-keo-mc-vs-chelsea/"
-    }
-   ],
-   "term": "mc vs",
+   "term": "vũng tàu",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T03:20+07:00",
+   "at": "2026-12-27T07:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Detroit Free Press",
-     "title": "Lions WR Amon-Ra St. Brown has positive injury update ahead of Giants game",
-     "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/25/detroit-lions-amon-ra-st-brown/93379040007/"
+     "source": "Znews",
+     "title": "Giá chung cư, nhà đất, đất nền giảm đồng loạt",
+     "url": "https://znews.vn/gia-chung-cu-nha-dat-dat-nen-giam-dong-loat-post1706089.html"
     }
    ],
-   "term": "ra",
+   "term": "chung cư",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T07:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "Lũ lụt ở Brazil, hơn 60 thành phố ở bang Mato Grosso do Sul bị ảnh hưởng",
+     "url": "https://www.vietnam.vn/lu-lut-o-brazil-hon-60-thanh-pho-o-bang-mato-grosso-do-sul-bi-anh-huong"
+    }
+   ],
+   "term": "brazil",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T07:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+     "title": "Bánh khọt - đặc sản ẩm thực Vũng Tàu",
+     "url": "https://www.sggp.org.vn/banh-khot-dac-san-am-thuc-vung-tau-post888724.html"
+    }
+   ],
+   "term": "đặc sản",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-27T02:50+07:00",
+   "at": "2026-12-27T07:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "www.phongkhongkhongquan.vn",
-     "title": "kèo bóng đá hạng nhất việt nam - Ứng dụng trên Google Play",
-     "url": "http://phongkhongkhongquan.vn/sukien-20261227/keo-bong-da-hang-nhat-viet-nam/"
+     "source": "VOV.VN",
+     "title": "Giá cà phê hôm nay 27/12: Giá cà phê trong nước cao nhất 75.000 đồng/kg",
+     "url": "https://vov.vn/thi-truong/gia-ca-phe-hom-nay-2712-gia-ca-phe-trong-nuoc-cao-nhat-75000-dongkg-post1801312.vov"
     }
    ],
-   "term": "bang xep hang bong da anh",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "cà phê",
+   "traffic": 200,
+   "traffic_label": "200+"
   }
  ],
  "education": {
@@ -276,6 +276,25 @@
    "traffic": 200,
    "traffic_label": "200+"
   },
+  "mc": {
+   "at": "2026-12-27T03:50+07:00",
+   "education": true,
+   "first_seen": "2026-12-27T09:54+07:00",
+   "last_seen": "2026-12-27T09:54+07:00",
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "MC Thảo Vân shared a funny story about her son visiting People's Artist Công Lý.",
+     "url": "https://www.vietnam.vn/en/mc-thao-van-ke-chuyen-hai-huoc-khi-con-trai-sang-tham-nghe-si-nhan-dan-cong-ly"
+    }
+   ],
+   "places": [
+    "Hà Nội"
+   ],
+   "term": "mc",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
   "máy bay trực thăng": {
    "at": "2026-12-25T13:10+07:00",
    "education": true,
@@ -395,6 +414,76 @@
  },
  "hcm": [
   {
+   "at": "2026-12-27T08:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
+     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
+    }
+   ],
+   "term": "vũng tàu",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T08:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Nhiều áp lực tài chính quanh hệ sinh thái Novaland",
+     "url": "https://tuoitre.vn/nhieu-ap-luc-tai-chinh-quanh-he-sinh-thai-novaland-100261226161620747.htm"
+    }
+   ],
+   "term": "tập đoàn novaland",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T07:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Giá chung cư, nhà đất, đất nền giảm đồng loạt",
+     "url": "https://znews.vn/gia-chung-cu-nha-dat-dat-nen-giam-dong-loat-post1706089.html"
+    }
+   ],
+   "term": "chung cư",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Tiếc thương TS.BS Trần Phùng Dũng Tiến, Bệnh viện Chợ Rẫy: 'Những cuộc đời được bác cứu chữa sẽ còn mãi'",
+     "url": "https://tuoitre.vn/tiec-thuong-tsbs-tran-phung-dung-tien-benh-vien-cho-ray-nhung-cuoc-doi-duoc-bac-cuu-chua-se-con-mai-100261226112355849.htm"
+    }
+   ],
+   "term": "bệnh viện",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-27T07:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Lâm Đồng",
+     "title": "Cập nhật giá vàng sáng 27/12/2026: SJC, nhẫn 9999 DOJI BTMC PNJ Phú Quý Chủ Nhật",
+     "url": "https://baolamdong.vn/cap-nhat-gia-vang-sang-27-12-2026-sjc-nhan-9999-doji-btmc-pnj-phu-quy-chu-nhat-481377.html"
+    }
+   ],
+   "term": "vàng",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
    "at": "2026-12-27T06:30+07:00",
    "education": false,
    "news": [
@@ -405,22 +494,22 @@
     }
    ],
    "term": "vietlott mega 6/45",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T06:00+07:00",
+   "at": "2026-12-27T06:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
-     "url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html"
+     "source": "Báo Dân trí",
+     "title": "Nghệ An khởi công nhà máy chế biến rau quả xuất khẩu 500 tỷ đồng",
+     "url": "https://dantri.com.vn/kinh-doanh/nghe-an-khoi-cong-nha-may-che-bien-rau-qua-xuat-khau-500-ty-dong-20261226173755025.htm"
     }
    ],
-   "term": "thứ hạng của ngoại hạng anh",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "nhà máy",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
    "at": "2026-12-27T05:20+07:00",
@@ -428,41 +517,27 @@
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html"
+     "title": "Video bóng đá Newcastle - Man City: Haaland định đoạt trong hiệp 1 (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-haaland-dinh-doat-trong-hiep-1-ngoai-hang-anh-c48a1822489.html"
     }
    ],
    "term": "thứ hạng của newcastle gặp man city",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-27T05:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Miền Bắc rét đậm đến sát Tết Dương lịch",
-     "url": "https://dantri.com.vn/thoi-tiet/mien-bac-ret-dam-den-sat-tet-duong-lich-20261226180848398.htm"
-    }
-   ],
-   "term": "nhiệt độ tphcm",
-   "traffic": 10000,
-   "traffic_label": "10000+"
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
    "at": "2026-12-27T03:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Hull - Liverpool: Giải cứu chuỗi bất bại (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-hull-liverpool-giai-cuu-chuoi-bat-bai-ngoai-hang-anh-c48a1822485.html"
+     "source": "VnExpress",
+     "title": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
+     "url": "https://vnexpress.net/liverpool-mat-diem-vi-luat-moi-gay-tranh-cai-o-ngoai-hang-anh-5160611.html"
     }
    ],
    "term": "thứ hạng của hull city gặp liverpool",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
    "at": "2026-12-27T02:20+07:00",
@@ -477,62 +552,6 @@
    "term": "b52",
    "traffic": 200,
    "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-26T21:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Thanh Niên",
-     "title": "Địa chấn tại sân Thống Nhất: Xuân Trường tỏa sáng, CLB TP.Đồng Nai thắng đậm CLB Công an TP.HCM 3-0",
-     "url": "https://thanhnien.vn/dia-chan-tai-san-thong-nhat-xuan-truong-toa-sang-clb-tpdong-nai-thang-dam-clb-cong-an-tphcm-3-0-185261226211022578.htm"
-    }
-   ],
-   "term": "thứ hạng của catphcm gặp câu lạc bộ bóng đá bình phước",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-26T21:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Fulham - Brighton: Vùi dập đối thủ (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-fulham-brighton-vui-dap-doi-thu-ngoai-hang-anh-c48a1822482.html"
-    }
-   ],
-   "term": "fulham đấu với brighton",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-26T21:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thể Thao 247",
-     "title": "Nhận định Ipswich vs Brentford: Cơ hội vàng cho Brentford, 22h00 ngày 26/12/2026",
-     "url": "https://thethao247.vn/395-nhan-dinh-ipswich-vs-brentford-co-hoi-vang-cho-brentford-22h00-ngay-26-12-2026-c288-d453178.html"
-    }
-   ],
-   "term": "ipswich town đấu với brentford",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-26T21:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Everton - Sunderland: Siêu phẩm sút xa, trận thứ 600 buồn thảm của Moyes (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-sunderland-sieu-pham-sut-xa-tran-thu-600-buon-tham-cua-moyes-ngoai-hang-anh-c48a1822486.html"
-    }
-   ],
-   "term": "everton đấu với sunderland",
-   "traffic": 1000,
-   "traffic_label": "1000+"
   }
  ]
 }
