@@ -1,147 +1,160 @@
 {
  "current": [
   {
-   "at": "2026-12-27T09:20+07:00",
+   "at": "2026-12-27T16:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Báo VietNamNet",
-     "title": "Nghỉ hưu 5 tháng, người đàn ông Phú Thọ bất ngờ khi bị thu hồi hợp đồng lao động",
-     "url": "https://vietnamnet.vn/phu-tho-nghi-huu-5-thang-nguoi-dan-ong-bat-ngo-bi-thu-hoi-hdld-2583929.html"
+     "title": "Kết quả xổ số miền Nam hôm nay ngày 27/12/2026",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-27-12-2026-xsmn-chu-nhat-2588949.html"
     }
    ],
-   "term": "nghỉ hưu",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "xổ số miền nam ngày 27 tháng 12",
+   "traffic": 50000,
+   "traffic_label": "50000+"
   },
   {
-   "at": "2026-12-27T08:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thanh Niên",
-     "title": "Siêu đô thị lấn biển Cần Giờ ở TP.HCM nhìn từ trực thăng",
-     "url": "https://thanhnien.vn/sieu-do-thi-lan-bien-can-gio-o-tphcm-nhin-tu-truc-thang-18526122521333618.htm"
-    }
-   ],
-   "term": "siêu dự án",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T08:10+07:00",
+   "at": "2026-12-27T16:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Điều động nhiều sĩ quan cấp tá làm Trưởng Công an xã, Phó Công an phường",
-     "url": "https://laodong.vn/phap-luat/dieu-dong-nhieu-si-quan-cap-ta-lam-truong-cong-an-xa-pho-cong-an-phuong-1823240.ldo"
+     "title": "Giá vàng hôm nay 27.12: Trượt giá sau 2 tuần, người mua lỗ tới 5,5 triệu đồng/lượng",
+     "url": "https://laodong.vn/tien-te-dau-tu/gia-vang-hom-nay-2712-truot-gia-sau-2-tuan-nguoi-mua-lo-toi-55-trieu-dongluong-1823481.ldo"
     }
    ],
-   "term": "công an xã",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T08:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Punch Newspapers",
-     "title": "I could match Ronaldo, but not Messi – Eden Hazard",
-     "url": "https://punchng.com/i-could-match-ronaldo-but-not-messi-eden-hazard/"
-    }
-   ],
-   "term": "eden hazard",
+   "term": "giá vàng sjc",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T08:00+07:00",
+   "at": "2026-12-27T16:30+07:00",
    "education": false,
-   "news": [
-    {
-     "source": "Business Insider",
-     "title": "Watch the Tesla Cybercab deliver itself to its first owner",
-     "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
-    }
-   ],
-   "term": "tesla",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "news": [],
+   "term": "thứ hạng của melbourne city gặp auckland fc",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-27T07:50+07:00",
-   "education": false,
+   "at": "2026-12-27T16:30+07:00",
+   "education": true,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
-     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
+     "title": "Thanh tra: 9 vi phạm tại Đại học Phenikaa, Duy Tân, Nguyễn Tất Thành",
+     "url": "https://vnexpress.net/thanh-tra-9-vi-pham-tai-dai-hoc-phenikaa-duy-tan-nguyen-tat-thanh-5160733.html"
     }
    ],
-   "term": "vũng tàu",
+   "term": "trường đại học",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-27T07:40+07:00",
+   "at": "2026-12-27T16:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Giá chung cư, nhà đất, đất nền giảm đồng loạt",
-     "url": "https://znews.vn/gia-chung-cu-nha-dat-dat-nen-giam-dong-loat-post1706089.html"
+     "source": "www.suaralandak.co.id",
+     "title": "Melbourne City Adds Mackenzie Hawkesby for Sydney FC Clash",
+     "url": "https://www.suaralandak.co.id/en/melbourne-city-hawkesby-sydney-clash"
     }
    ],
-   "term": "chung cư",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T07:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Vietnam.vn",
-     "title": "Lũ lụt ở Brazil, hơn 60 thành phố ở bang Mato Grosso do Sul bị ảnh hưởng",
-     "url": "https://www.vietnam.vn/lu-lut-o-brazil-hon-60-thanh-pho-o-bang-mato-grosso-do-sul-bi-anh-huong"
-    }
-   ],
-   "term": "brazil",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T07:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-     "title": "Bánh khọt - đặc sản ẩm thực Vũng Tàu",
-     "url": "https://www.sggp.org.vn/banh-khot-dac-san-am-thuc-vung-tau-post888724.html"
-    }
-   ],
-   "term": "đặc sản",
+   "term": "a league",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-27T07:20+07:00",
+   "at": "2026-12-27T15:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "VOV.VN",
-     "title": "Giá cà phê hôm nay 27/12: Giá cà phê trong nước cao nhất 75.000 đồng/kg",
-     "url": "https://vov.vn/thi-truong/gia-ca-phe-hom-nay-2712-gia-ca-phe-trong-nuoc-cao-nhat-75000-dongkg-post1801312.vov"
+     "source": "Financial Times",
+     "title": "China’s robot takeover",
+     "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1"
     }
    ],
-   "term": "cà phê",
+   "term": "robot",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T15:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tiền Phong",
+     "title": "Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết",
+     "url": "https://tienphong.vn/thu-tuong-chi-tra-gop-2-thang-luong-huu-tro-cap-dip-tet-post1906587.tpo"
+    }
+   ],
+   "term": "trợ cấp",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-27T15:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Adelaide United vs Central Coast Mariners: Cơ hội cắt mạch không thắng, 16h00 ngày 27/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-adelaide-united-vs-central-coast-mariners-co-hoi-cat-mach-khong-thang-16h00-ngay-27-12-2026-c288-d453191.html"
+    }
+   ],
+   "term": "adelaide utd đấu với central coast",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T15:00+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Thanh Niên",
+     "title": "14 năm chăm người yêu bị suy thận, mỗi ngày đi hơn 10 km sang thăm",
+     "url": "https://thanhnien.vn/14-nam-cham-nguoi-yeu-suy-than-moi-ngay-di-hon-10-km-sang-tham-18526122410542568.htm"
+    }
+   ],
+   "term": "thận",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T14:30+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Lương nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp",
+     "url": "https://laodong.vn/thoi-su/luong-nha-giao-duoc-xep-cao-nhat-trong-he-thong-thang-bac-luong-hanh-chinh-su-nghiep-1823488.ldo"
+    }
+   ],
+   "term": "nhà giáo",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
+  "24h": {
+   "at": "2026-12-27T07:20+07:00",
+   "education": true,
+   "first_seen": "2026-12-27T17:14+07:00",
+   "last_seen": "2026-12-27T17:14+07:00",
+   "news": [
+    {
+     "source": "Báo Dân Việt",
+     "title": "Tin showbiz 24h: Bằng Kiều tham gia vở kịch Số đỏ, Kỳ Duyên khoe ảnh tình tứ bên Thiên Ân",
+     "url": "https://danviet.vn/tin-showbiz-24h-bang-kieu-tham-gia-vo-kich-so-do-ky-duyen-khoe-anh-tinh-tu-ben-thien-an-d1485803.html"
+    }
+   ],
+   "places": [
+    "Nghệ An"
+   ],
+   "term": "24h",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
   "bộ giáo dục và đào tạo": {
    "at": "2026-12-23T18:50+07:00",
    "education": true,
@@ -353,6 +366,25 @@
    "traffic": 200,
    "traffic_label": "200+"
   },
+  "nhà giáo": {
+   "at": "2026-12-27T14:30+07:00",
+   "education": true,
+   "first_seen": "2026-12-27T17:14+07:00",
+   "last_seen": "2026-12-27T17:14+07:00",
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Lương nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp",
+     "url": "https://laodong.vn/thoi-su/luong-nha-giao-duoc-xep-cao-nhat-trong-he-thong-thang-bac-luong-hanh-chinh-su-nghiep-1823488.ldo"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "nhà giáo",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
   "phó giáo sư": {
    "at": "2026-12-24T08:00+07:00",
    "education": true,
@@ -369,6 +401,25 @@
     "Cả nước"
    ],
    "term": "phó giáo sư",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  "thận": {
+   "at": "2026-12-27T15:00+07:00",
+   "education": true,
+   "first_seen": "2026-12-27T17:14+07:00",
+   "last_seen": "2026-12-27T17:14+07:00",
+   "news": [
+    {
+     "source": "Thanh Niên",
+     "title": "14 năm chăm người yêu bị suy thận, mỗi ngày đi hơn 10 km sang thăm",
+     "url": "https://thanhnien.vn/14-nam-cham-nguoi-yeu-suy-than-moi-ngay-di-hon-10-km-sang-tham-18526122410542568.htm"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "thận",
    "traffic": 200,
    "traffic_label": "200+"
   },
@@ -392,15 +443,15 @@
    "traffic_label": "200+"
   },
   "trường đại học": {
-   "at": "2026-12-24T22:10+07:00",
+   "at": "2026-12-27T16:30+07:00",
    "education": true,
    "first_seen": "2026-12-25T00:56+07:00",
-   "last_seen": "2026-12-25T05:51+07:00",
+   "last_seen": "2026-12-27T17:14+07:00",
    "news": [
     {
      "source": "VnExpress",
-     "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-     "url": "https://vnexpress.net/giao-su-pho-giao-su-khong-con-la-danh-vi-suot-doi-5159481.html"
+     "title": "Thanh tra: 9 vi phạm tại Đại học Phenikaa, Duy Tân, Nguyễn Tất Thành",
+     "url": "https://vnexpress.net/thanh-tra-9-vi-pham-tai-dai-hoc-phenikaa-duy-tan-nguyen-tat-thanh-5160733.html"
     }
    ],
    "places": [
@@ -409,147 +460,166 @@
    ],
    "term": "trường đại học",
    "traffic": 1000,
-   "traffic_label": "100+"
+   "traffic_label": "200+"
+  },
+  "tuổi trẻ": {
+   "at": "2026-12-27T12:00+07:00",
+   "education": true,
+   "first_seen": "2026-12-27T17:14+07:00",
+   "last_seen": "2026-12-27T17:14+07:00",
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Viện kiểm sát: Bà Tuyết Hồng không có thẩm quyền ban hành quyết định bãi nhiệm chồng",
+     "url": "https://tuoitre.vn/vien-kiem-sat-ba-tuyet-hong-khong-co-tham-quyen-ban-hanh-quyet-dinh-bai-nhiem-chong-100261227105743599.htm"
+    }
+   ],
+   "places": [
+    "TP.HCM"
+   ],
+   "term": "tuổi trẻ",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  },
  "hcm": [
   {
-   "at": "2026-12-27T08:30+07:00",
+   "at": "2026-12-27T16:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
-     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Nam hôm nay ngày 27/12/2026",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-27-12-2026-xsmn-chu-nhat-2588949.html"
     }
    ],
-   "term": "vũng tàu",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T08:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Nhiều áp lực tài chính quanh hệ sinh thái Novaland",
-     "url": "https://tuoitre.vn/nhieu-ap-luc-tai-chinh-quanh-he-sinh-thai-novaland-100261226161620747.htm"
-    }
-   ],
-   "term": "tập đoàn novaland",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T07:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Znews",
-     "title": "Giá chung cư, nhà đất, đất nền giảm đồng loạt",
-     "url": "https://znews.vn/gia-chung-cu-nha-dat-dat-nen-giam-dong-loat-post1706089.html"
-    }
-   ],
-   "term": "chung cư",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T07:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Tiếc thương TS.BS Trần Phùng Dũng Tiến, Bệnh viện Chợ Rẫy: 'Những cuộc đời được bác cứu chữa sẽ còn mãi'",
-     "url": "https://tuoitre.vn/tiec-thuong-tsbs-tran-phung-dung-tien-benh-vien-cho-ray-nhung-cuoc-doi-duoc-bac-cuu-chua-se-con-mai-100261226112355849.htm"
-    }
-   ],
-   "term": "bệnh viện",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-27T07:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Lâm Đồng",
-     "title": "Cập nhật giá vàng sáng 27/12/2026: SJC, nhẫn 9999 DOJI BTMC PNJ Phú Quý Chủ Nhật",
-     "url": "https://baolamdong.vn/cap-nhat-gia-vang-sang-27-12-2026-sjc-nhan-9999-doji-btmc-pnj-phu-quy-chu-nhat-481377.html"
-    }
-   ],
-   "term": "vàng",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-27T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott hôm nay 26.12: Power 6/55 và Max 3D Pro",
-     "url": "https://laodong.vn/kinh-doanh/ket-qua-xo-so-vietlott-hom-nay-2612-power-655-va-max-3d-pro-1823340.ldo"
-    }
-   ],
-   "term": "vietlott mega 6/45",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-27T06:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Nghệ An khởi công nhà máy chế biến rau quả xuất khẩu 500 tỷ đồng",
-     "url": "https://dantri.com.vn/kinh-doanh/nghe-an-khoi-cong-nha-may-che-bien-rau-qua-xuat-khau-500-ty-dong-20261226173755025.htm"
-    }
-   ],
-   "term": "nhà máy",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-27T05:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Newcastle - Man City: Haaland định đoạt trong hiệp 1 (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-haaland-dinh-doat-trong-hiep-1-ngoai-hang-anh-c48a1822489.html"
-    }
-   ],
-   "term": "thứ hạng của newcastle gặp man city",
+   "term": "xsmn hôm xổ số miền nam",
    "traffic": 5000,
    "traffic_label": "5000+"
   },
   {
-   "at": "2026-12-27T03:00+07:00",
+   "at": "2026-12-27T16:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "thethaovanhoa.vn",
+     "title": "XSMN 27/12- Kết quả xổ số miền Nam hôm nay 27/12/2026 - Trực tiếp xổ số hôm nay ngày 27 tháng 12",
+     "url": "https://thethaovanhoa.vn/xsmn-27-12-ket-qua-xo-so-mien-nam-hom-nay-27-12-2026-truc-tiep-xo-so-hom-nay-ngay-27-thang-12-20261226142748858.htm"
+    }
+   ],
+   "term": "so xo hom nay",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T15:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tiền Phong",
+     "title": "Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết",
+     "url": "https://tienphong.vn/thu-tuong-chi-tra-gop-2-thang-luong-huu-tro-cap-dip-tet-post1906587.tpo"
+    }
+   ],
+   "term": "trợ cấp",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T14:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Tử vi 12 con giáp hôm nay 27/12: Ngọ vượng phát, Thìn tài lộc dồi dào",
+     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-27-12-ngo-vuong-phat-thin-tai-loc-doi-dao-c64a1822423.html"
+    }
+   ],
+   "term": "giáp",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T13:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Lập công ty 1.000 tỷ làm robot, tỷ phú Phạm Nhật Vượng đã có khách hàng đầu tiên với 2 hợp đồng trị giá 2 triệu USD",
+     "url": "https://cafef.vn/lap-cong-ty-1000-ty-lam-robot-ty-phu-pham-nhat-vuong-da-co-khach-hang-dau-tien-voi-2-hop-dong-tri-gia-2-trieu-usd-188261227130318982.chn"
+    }
+   ],
+   "term": "phạm nhật vượng",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-27T13:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Việt Thắng ôm chặt Công Phượng",
+     "url": "https://znews.vn/viet-thang-om-chat-cong-phuong-post1706195.html"
+    }
+   ],
+   "term": "nguyễn công phượng",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-27T13:10+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
-     "url": "https://vnexpress.net/liverpool-mat-diem-vi-luat-moi-gay-tranh-cai-o-ngoai-hang-anh-5160611.html"
+     "title": "Công an TP HCM bắt 455 nghi phạm ma túy, 12 người nước ngoài mang lệnh truy nã",
+     "url": "https://vnexpress.net/cong-an-tp-hcm-bat-455-nghi-pham-ma-tuy-12-nguoi-nuoc-ngoai-mang-lenh-truy-na-5160498.html"
     }
    ],
-   "term": "thứ hạng của hull city gặp liverpool",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "báo điện tử soha",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
-   "at": "2026-12-27T02:20+07:00",
+   "at": "2026-12-27T12:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Vietnam.vn",
-     "title": "Anh hùng LLVT nhân dân Nguyễn Quang Hùng: Người “vít cổ” B-52 bằng bản lĩnh, trí tuệ Việt Nam",
-     "url": "https://www.vietnam.vn/anh-hung-llvt-nhan-dan-nguyen-quang-hung-nguoi-vit-co-b-52-bang-ban-linh-tri-tue-viet-nam"
+     "source": "Báo Sức khỏe & Đời sống",
+     "title": "Nghỉ hưu trước tuổi có bị giảm lương hưu?",
+     "url": "https://suckhoedoisong.vn/nghi-huu-truoc-tuoi-co-bi-giam-luong-huu-169261227150656888.htm"
     }
    ],
-   "term": "b52",
+   "term": "nghỉ hưu",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-27T12:00+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Viện kiểm sát: Bà Tuyết Hồng không có thẩm quyền ban hành quyết định bãi nhiệm chồng",
+     "url": "https://tuoitre.vn/vien-kiem-sat-ba-tuyet-hong-khong-co-tham-quyen-ban-hanh-quyet-dinh-bai-nhiem-chong-100261227105743599.htm"
+    }
+   ],
+   "term": "tuổi trẻ",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-27T11:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "SkyDoor News",
+     "title": "Đoàn kết, thống nhất, nỗ lực hoàn thành xuất sắc nhiệm vụ được giao",
+     "url": "https://tin.skydoor.net/news/da-nang/doan-ket-thong-nhat-no-luc-hoan-thanh-xuat-sac-nhiem-vu-duoc-8501756"
+    }
+   ],
+   "term": "công an xã",
    "traffic": 200,
    "traffic_label": "200+"
   }
