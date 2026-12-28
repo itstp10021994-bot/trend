@@ -36,13 +36,13 @@
    "trường nội trú tây nguyên"
   ],
   "tuyển sinh lớp 10": [
+   "tuyển sinh lớp 10 năm 2027",
    "tuyển sinh lớp 10 năm 2027 thi mấy môn",
    "tuyển sinh lớp 10 trường thpt chuyên trần đại nghĩa",
    "tuyển sinh lớp 10 năm 2026 tphcm",
    "tuyển sinh lớp 10 khánh hòa 2026 2027",
    "tuyển sinh lớp 10 năm 2027 tphcm",
    "tuyển sinh lớp 10 tphcm",
-   "tuyển sinh lớp 10 2027",
    "tuyển sinh lớp 10 2026",
    "tuyển sinh lớp 10 thi mấy môn"
   ],
@@ -88,10 +88,10 @@
    "lương giáo viên mầm non",
    "lương giáo viên hiện tại",
    "lương giáo viên tiểu học",
+   "lương giáo viên 2027",
    "lương giáo viên cấp 3 bao nhiêu tiền một tháng",
    "lương giáo viên cấp 2 bao nhiêu tiền một tháng",
    "lương giáo viên cấp 1 bao nhiêu tiền một tháng",
-   "lương giáo viên 2027",
    "lương giáo viên bao nhiêu"
   ]
  },
@@ -100,12 +100,12 @@
    "học bổng chính phủ",
    "học bổng stem",
    "học bổng 179",
-   "học bổng hiệp định hungary 2027",
    "học bổng trần đại nghĩa vĩnh long",
-   "học bổng trần đại nghĩa",
+   "học bổng hiệp định hungary 2027",
    "học bổng ueh",
    "học bổng nghị định 179",
-   "học bổng stem chính phủ"
+   "học bổng stem chính phủ",
+   "học bổng trần đại nghĩa"
   ],
   "học phí": [
    "học phí hcmus",
@@ -121,6 +121,7 @@
  },
  "nghe-nghiep": {
   "hướng nghiệp": [
+   "hướng nghiệp á âu",
    "hướng nghiệp sông an",
    "hướng nghiệp là gì",
    "hướng nghiệp phim",
@@ -128,8 +129,7 @@
    "hướng nghiệp á âu đà nẵng",
    "hướng nghiệp á âu cần thơ",
    "hướng nghiệp 12 kết nối tri thức",
-   "hướng nghiệp phần 2",
-   "hướng nghiệp á âu tuyển dụng"
+   "hướng nghiệp phần 2"
   ],
   "học nghề": [
    "học nghề là gì",
@@ -221,8 +221,8 @@
    "tuyển sinh đại học dược hà nội 2022",
    "tuyển sinh đại học dược hà nội 2022 filetype pdf",
    "tuyển sinh 2027",
-   "tuyển sinh đầu cấp",
    "tuyển sinh đại học năm 2027",
+   "tuyển sinh 10",
    "tuyển sinh đại học dược hà nội 2026",
    "tuyển sinh quân đội 2027",
    "tuyển sinh lớp 10"
