@@ -1,138 +1,138 @@
 {
  "current": [
   {
-   "at": "2026-12-28T08:10+07:00",
+   "at": "2026-12-28T15:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thanh Niên",
-     "title": "Tổng Bí thư, Chủ tịch nước: Lực lượng An ninh điều tra tuyệt đối không đi sau tội phạm",
-     "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-luc-luong-an-ninh-dieu-tra-tuyet-doi-khong-di-sau-toi-pham-185261227134418284.htm"
+     "source": "Báo Thanh Niên",
+     "title": "Góc khuất karaoke 'đào' nam: Trai đẹp xếp hàng chờ khách xuyên đêm",
+     "url": "https://thanhnien.vn/goc-khuat-karaoke-dao-nam-trai-dep-xep-hang-cho-khach-xuyen-dem-185261226192309915.htm"
     }
    ],
-   "term": "anh hùng lực lượng vũ trang nhân dân",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "báo thanh niên",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-28T08:10+07:00",
+   "at": "2026-12-28T15:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "TN",
-     "title": "Santilli anticipó que El Niño tendrá fuerte impacto hasta febrero y explicó cómo trabajan los equipos de emergencia en el Litoral",
-     "url": "https://tn.com.ar/politica/2026/12/27/santilli-anticipo-que-el-nino-tendra-fuerte-impacto-hasta-febrero-y-explico-como-trabajan-los-equipos-de-emergencia-en-el-litoral/"
+     "source": "Laodong.vn",
+     "title": "Mỹ trục xuất kỷ lục hơn 483.000 người, huy động thêm quân đội hỗ trợ",
+     "url": "https://laodong.vn/the-gioi/my-truc-xuat-ky-luc-hon-483000-nguoi-huy-dong-them-quan-doi-ho-tro-1823388.ldo"
     }
    ],
-   "term": "el niño",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T08:00+07:00",
-   "education": false,
-   "news": [],
-   "term": "công lý",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-28T07:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Người phụ nữ chết bất thường trong căn nhà ở Khánh Hòa",
-     "url": "https://vnexpress.net/nguoi-phu-nu-chet-bat-thuong-trong-can-nha-o-khanh-hoa-5160786.html"
-    }
-   ],
-   "term": "khánh hòa",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T07:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tin tức và Dân tộc - TTXVN",
-     "title": "Sự kiện nổi bật tuần từ 21 - 26/12",
-     "url": "https://baotintuc.vn/su-kien-noi-bat-tuan-tu-21-2612-post1414316.html"
-    }
-   ],
-   "term": "bình dân học vụ số",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T07:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân Việt",
-     "title": "Con số may mắn hôm nay 28/12: Thìn đầu tư sinh lời, Tuất tài lộc dễ đến, Tý kiếm tiền mồ hôi nước mắt",
-     "url": "https://danviet.vn/con-so-may-man-hom-nay-28-12-thin-dau-tu-sinh-loi-tuat-tai-loc-de-den-ty-kiem-tien-mo-hoi-nuoc-mat-d1485460.html"
-    }
-   ],
-   "term": "may mắn",
+   "term": "trục xuất",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-28T07:10+07:00",
+   "at": "2026-12-28T15:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Giá vàng giảm mạnh, người dân tranh thủ mua vào",
+     "url": "https://laodong.vn/tien-te-dau-tu/gia-vang-giam-manh-nguoi-dan-tranh-thu-mua-vao-1824001.ldo"
+    }
+   ],
+   "term": "giá vàng",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-28T15:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Thanh Niên",
+     "title": "Thủ tướng Lê Minh Hưng dự Phiên toàn thể Hội nghị cấp cao Mê Kông- Lan Thương",
+     "url": "https://thanhnien.vn/thu-tuong-le-minh-hung-du-phien-toan-the-hoi-nghi-cap-cao-me-kong-lan-thuong-185261228123407922.htm"
+    }
+   ],
+   "term": "vn",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-28T15:00+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Cần lộ trình trả lương theo vị trí việc làm",
-     "url": "https://vnexpress.net/can-lo-trinh-tra-luong-theo-vi-tri-viec-lam-5159892.html"
+     "title": "Dương Thái Ngọc công khai chồng thiếu gia",
+     "url": "https://vnexpress.net/duong-thai-ngoc-cong-khai-chong-thieu-gia-5160973.html"
     }
    ],
-   "term": "tiền lương",
+   "term": "dương thái ngọc",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-28T07:00+07:00",
+   "at": "2026-12-28T14:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "연합뉴스",
-     "title": "반크 \"제주·강원·동포청 영문사이트, 자동번역기에만 의존\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228008900371"
+     "source": "CNN",
+     "title": "Live updates: US attacks Cuba with ‘precision strikes’",
+     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
     }
    ],
-   "term": "재외동포신문",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "cnn",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-28T06:50+07:00",
+   "at": "2026-12-28T14:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Phim 18+ có diễn viên Lan Phương, Quách Ngọc Ngoan bị đè bẹp",
-     "url": "https://vietnamnet.vn/phim-18-co-lan-phuong-quach-ngoc-ngoan-bi-de-bep-2589099.html"
+     "source": "VnExpress",
+     "title": "Thứ trưởng Ngoại giao Cuba lên tiếng sau đòn tập kích của Mỹ",
+     "url": "https://vnexpress.net/thu-truong-ngoai-giao-cuba-len-tieng-sau-don-tap-kich-cua-my-5161122.html"
     }
    ],
-   "term": "quách ngọc ngoan",
+   "term": "mỹ tấn công cuba",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-28T14:10+07:00",
+   "education": false,
+   "news": [],
+   "term": "sydney đấu với câu lạc bộ bóng đá macarthur",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-28T06:50+07:00",
+   "at": "2026-12-28T13:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Gặp Thủ tướng Lê Minh Hưng, Tiến sĩ Nguyễn Thị Phương Thảo hiến kế thu hút hàng chục tỷ USD mỗi năm cho Việt Nam, Sun Group, VIngroup, Đèo Cả kiến nghị",
+     "url": "https://cafef.vn/gap-thu-tuong-le-minh-hung-tien-si-nguyen-thi-phuong-thao-hien-ke-thu-hut-hang-chuc-ty-usd-moi-nam-cho-viet-nam-sun-group-vingroup-deo-ca-kien-nghi-188261227201059903.chn"
+    }
+   ],
+   "term": "sun group",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-28T13:00+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Ảnh sao 28/12: Trấn Thành - Hari Won khoe ảnh kỷ niệm cưới",
-     "url": "https://ngoisao.vnexpress.net/hari-won-tran-thanh-ca-si-anh-sao-trang-phap-duong-trieu-vu-5160774.html"
+     "title": "Thanh tra Chính phủ kiến nghị khởi tố sai phạm tại 9 đơn vị quan trắc môi trường",
+     "url": "https://vnexpress.net/thanh-tra-chinh-phu-kien-nghi-khoi-to-sai-pham-tai-9-don-vi-quan-trac-moi-truong-5161024.html"
     }
    ],
-   "term": "hari won",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "thanh tra",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ],
  "education": {
@@ -484,138 +484,144 @@
  },
  "hcm": [
   {
-   "at": "2026-12-28T08:20+07:00",
+   "at": "2026-12-28T15:20+07:00",
    "education": false,
-   "news": [],
-   "term": "công lý",
+   "news": [
+    {
+     "source": "CNN",
+     "title": "Live updates: US attacks Cuba with ‘precision strikes’",
+     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+    }
+   ],
+   "term": "cnn",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-28T08:00+07:00",
+   "at": "2026-12-28T14:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Nghệ An",
-     "title": "Crystal Palace vs Arsenal Live: Second half begins, 0-0 draw.",
-     "url": "https://baonghean.vn/en/truc-tiep-crystal-palace-vs-arsenal-hiep-2-bat-dau-hoa-0-0-10358810.html"
+     "source": "VnExpress",
+     "title": "Thứ trưởng Ngoại giao Cuba lên tiếng sau đòn tập kích của Mỹ",
+     "url": "https://vnexpress.net/thu-truong-ngoai-giao-cuba-len-tieng-sau-don-tap-kich-cua-my-5161122.html"
     }
    ],
-   "term": "crystal palace f.c. vs arsenal f.c. standings",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "mỹ tấn công cuba",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
-   "at": "2026-12-28T07:40+07:00",
+   "at": "2026-12-28T14:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Phim 18+ có diễn viên Lan Phương, Quách Ngọc Ngoan bị đè bẹp",
-     "url": "https://vietnamnet.vn/phim-18-co-lan-phuong-quach-ngoc-ngoan-bi-de-bep-2589099.html"
+     "source": "VnExpress",
+     "title": "Thanh tra Chính phủ kiến nghị khởi tố sai phạm tại 9 đơn vị quan trắc môi trường",
+     "url": "https://vnexpress.net/thanh-tra-chinh-phu-kien-nghi-khoi-to-sai-pham-tai-9-don-vi-quan-trac-moi-truong-5161024.html"
     }
    ],
-   "term": "quách ngọc ngoan",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T07:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Miền Bắc sắp chuyển từ rét khô sang mưa rét",
-     "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-chuyen-tu-ret-kho-sang-mua-ret-20261227220137402.htm"
-    }
-   ],
-   "term": "thoi tiet",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Lãi suất Agribank, Vietcombank, BIDV và VietinBank cao nhất ngày 27.12",
-     "url": "https://laodong.vn/tien-te-dau-tu/lai-suat-agribank-vietcombank-bidv-va-vietinbank-cao-nhat-ngay-2712-1823423.ldo"
-    }
-   ],
-   "term": "ngân hàng",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T06:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Nghệ An",
-     "title": "Thời tiết Nghệ An hôm nay 28/12/2026: Sáng rét 11°C, chiều nắng 19°C",
-     "url": "https://baonghean.vn/thoi-tiet-nghe-an-hom-nay-28-12-2026-sang-ret-11-c-chieu-nang-19-c-10358769.html"
-    }
-   ],
-   "term": "thời tiết hồ chí minh",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-28T06:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Nghệ An",
-     "title": "Despite beating Nottingham Forest, Manchester United are still at the bottom of the table.",
-     "url": "https://baonghean.vn/en/ha-nottingham-forest-manchester-united-van-chua-thoat-day-bang-10358807.html"
-    }
-   ],
-   "term": "manchester united f.c. vs nottingham forest standings",
+   "term": "thanh tra chính phủ",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-28T05:30+07:00",
+   "at": "2026-12-28T14:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Saostar",
-     "title": "Thương cho hoàn cảnh của vợ con Quách Ngọc Tuyên",
-     "url": "https://www.saostar.vn/giai-tri/thuong-cho-hoan-canh-vo-con-quach-ngoc-tuyen-202612271956447161.html"
+     "source": "VnExpress",
+     "title": "Loạt chớp lửa khiến bầu trời Kiev sáng rực khi Nga tập kích",
+     "url": "https://vnexpress.net/loat-chop-lua-khien-bau-troi-kiev-sang-ruc-khi-nga-tap-kich-5160429.html"
     }
    ],
-   "term": "quách ngọc tuyên",
+   "term": "ukraina",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-28T13:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Tử vi 12 con giáp tháng 1/2027: 3 con giáp kém may mắn nhất tháng Một, cần cẩn trọng trước thềm năm mới",
+     "url": "https://ngoisao.vnexpress.net/3-con-giap-kem-may-man-nhat-thang-mot-can-can-trong-truoc-them-nam-moi-5160505.html"
+    }
+   ],
+   "term": "mười hai con giáp",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-28T12:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Tư lệnh Quân khu 7 - Trung tướng Lê Xuân Thế: 33 năm khắc khoải tìm hài cốt mẹ và mệnh lệnh tìm hài cốt cha anh",
+     "url": "https://tuoitre.vn/tu-lenh-quan-khu-7-trung-tuong-le-xuan-the-33-nam-khac-khoai-tim-hai-cot-me-va-menh-lenh-tim-hai-cot-cha-anh-10026122513205561.htm"
+    }
+   ],
+   "term": "trung tướng",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-28T05:20+07:00",
+   "at": "2026-12-28T12:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Sáng đầu tuần, người dân TPHCM khoác áo ấm đi làm giữa trời se lạnh 21 độ C",
-     "url": "https://dantri.com.vn/thoi-su/sang-dau-tuan-nguoi-dan-tphcm-khoac-ao-am-di-lam-giua-troi-se-lanh-21-do-c-20261228064027959.htm"
+     "source": "Znews",
+     "title": "Cô gái 22 tuổi suy giảm chức năng thận, BS cảnh báo một thói quen",
+     "url": "https://znews.vn/co-gai-22-tuoi-suy-giam-chuc-nang-than-bs-canh-bao-mot-thoi-quen-post1706211.html"
     }
    ],
-   "term": "nhiệt độ tphcm",
+   "term": "thận",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-28T11:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Diario AS",
+     "title": "Infinito Llull: a sus 39 años y hace esto en su Clásico número 126",
+     "url": "https://as.com/videos/acb/infinito-llull-a-sus-39-anos-y-hace-esto-en-su-clasico-numero-126-f202612-v/"
+    }
+   ],
+   "term": "el clasico",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-28T04:10+07:00",
+   "at": "2026-12-28T11:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Crystal Palace - Arsenal: 1 điểm quý giá (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-crystal-palace-arsenal-1-diem-quy-gia-ngoai-hang-anh-c48a1822708.html"
+     "source": "VnExpress",
+     "title": "Chuyên án ma túy VN10: 11 người sẽ thoát án tử hình",
+     "url": "https://vnexpress.net/chuyen-an-ma-tuy-vn10-11-nguoi-se-thoat-an-tu-hinh-5160892.html"
     }
    ],
-   "term": "thứ hạng của crystal palace gặp arsenal",
-   "traffic": 10000,
-   "traffic_label": "10000+"
+   "term": "chi dân",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-28T09:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Lần đầu tiên Việt Nam có nữ ca sĩ ký hợp đồng xuất bản toàn cầu với hãng âm nhạc lớn thứ tư thế giới: Được mời sáng tác tại Úc cùng những tên tuổi đoạt giải Grammy",
+     "url": "https://cafef.vn/lan-dau-tien-viet-nam-co-nu-ca-si-ky-hop-dong-xuat-ban-toan-cau-voi-hang-am-nhac-lon-thu-tu-the-gioi-duoc-moi-sang-tac-tai-uc-cung-nhung-ten-tuoi-doat-giai-grammy-188261227075832866.chn"
+    }
+   ],
+   "term": "nhạc sĩ",
+   "traffic": 200,
+   "traffic_label": "200+"
   }
  ]
 }
