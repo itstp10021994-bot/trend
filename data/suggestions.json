@@ -79,6 +79,7 @@
  "giao-vien": {
   "dạy thêm": [
    "dạy thêm lớp 5",
+   "dạy thêm toán 9 tập 2 chương trình mới",
    "dạy thêm mã ngành nghề kinh doanh",
    "dạy thêm toán lớp 6",
    "dạy thêm tiếng anh lớp 6",
@@ -86,8 +87,7 @@
    "dạy thêm học thêm là gì",
    "dạy thêm gần đây",
    "dạy thêm vật lý 11 kết nối tri thức",
-   "dạy thêm khoa học tự nhiên 7",
-   "dạy thêm đúng quy định"
+   "dạy thêm khoa học tự nhiên 7"
   ],
   "lương giáo viên": [
    "lương giáo viên nước ngoài dạy tiếng anh",
@@ -104,8 +104,6 @@
  },
  "hoc-phi": {
   "học bổng": [
-   "học bổng trần đại nghĩa vĩnh long 2027",
-   "học bổng trần đại nghĩa 2025 2026",
    "học bổng gachon",
    "học bổng hiệp định hungary 2027",
    "học bổng trần đại nghĩa",
@@ -113,9 +111,12 @@
    "học bổng chính phủ hungary",
    "học bổng trần đại nghĩa vĩnh long",
    "học bổng chính phủ hungary 2026",
-   "học bổng moe 2027"
+   "học bổng moe 2027",
+   "học bổng ueh k52",
+   "học bổng kkht ctu"
   ],
   "học phí": [
+   "học phí liên thông đại học hồng bàng",
    "học phí đại học ngoại thương 2026",
    "học phí y thái bình 2026",
    "học phí rmit hà nội",
@@ -124,8 +125,7 @@
    "học phí sư phạm",
    "học phí trường đại học fpt",
    "học phí vimaru",
-   "học phí mầm non vinschool 2026",
-   "học phí y phạm ngọc thạch 2026"
+   "học phí mầm non vinschool 2026"
   ]
  },
  "nghe-nghiep": {
@@ -168,16 +168,16 @@
    "học tiếng anh lớp 2 bài 4"
   ],
   "ielts": [
+   "ielts ignite",
    "ielts writing",
    "ielts speaking",
    "ielts listening practice test",
    "ielts cambridge",
    "ielts reading test",
+   "ielts mentor hà đông",
    "ielts dictionary",
    "ielts là gì",
-   "ieltsonlinetests",
-   "ielts reading",
-   "ielts test"
+   "ieltsonlinetests"
   ]
  },
  "thi-cu": {
@@ -233,14 +233,14 @@
  "tuyen-sinh": {
   "tuyển sinh": [
    "tuyển sinh trung cấp quân sự 2027",
-   "tuyển sinh trung cấp quân sự",
    "tuyển sinh quân đội năm 2027",
-   "tuyển sinh 10 tphcm",
-   "tuyển sinh 10 tphcm 2027",
    "tuyển sinh quân đội 2027",
+   "tuyển sinh an giang",
    "tuyển sinh 2027",
-   "tuyển sinh đại học",
-   "tuyển sinh thạc sĩ công nghệ thông tin"
+   "tuyển sinh thạc sĩ công nghệ thông tin",
+   "tuyển sinh 247 đại học 2026",
+   "tuyển sinh học viện khoa học quân sự năm 2026",
+   "tuyển sinh đại học mở hà nội"
   ],
   "điểm chuẩn": [
    "điểm chuẩn ueh",
