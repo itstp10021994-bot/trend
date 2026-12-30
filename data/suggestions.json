@@ -31,18 +31,17 @@
    "trường nội trú nguyễn khuyến thành phố hồ chí minh",
    "trường nội trú tphcm",
    "trường nội trú cấp 2 ở hà nội",
+   "trường nội trú hà nội",
    "trường nội trú tỉnh lào cai",
-   "trường nội trú nhà dòng",
-   "trường nội trú tây nguyên"
+   "trường nội trú nhà dòng"
   ],
   "tuyển sinh lớp 10": [
    "tuyển sinh lớp 10 năm 2027",
-   "tuyển sinh lớp 10 năm 2027 thi mấy môn",
    "tuyển sinh lớp 10 trường thpt chuyên trần đại nghĩa",
    "tuyển sinh lớp 10 năm 2026 tphcm",
+   "tuyển sinh lớp 10 trường marie curie hà nội",
    "tuyển sinh lớp 10 khánh hòa 2026 2027",
    "tuyển sinh lớp 10 tphcm 2027",
-   "tuyển sinh lớp 10 trường marie curie hà nội",
    "tuyển sinh lớp 10 thi mấy môn",
    "tuyển sinh lớp 10 tphcm",
    "tuyển sinh lớp 10 2026"
@@ -56,7 +55,7 @@
    "tuyển sinh lớp 6 trường thực hành sài gòn 2026 2027",
    "tuyển sinh lớp 6 nguyễn siêu",
    "tuyển sinh lớp 6 nguyễn văn huyên hoài đức",
-   "tuyển sinh lớp 6 trường chất lượng cao hoàng mai 2026 2027"
+   "tuyển sinh lớp 6 lương thế vinh"
   ]
  },
  "du-hoc": {
@@ -76,13 +75,13 @@
   "dạy thêm": [
    "dạy thêm học thêm",
    "dạy thêm tiểu học",
-   "dạy thêm toán 6 kết nối tri thức",
    "dạy thêm toán 6",
+   "dạy thêm toán 6 kết nối tri thức",
    "dạy thêm toán 7 kết nối tri thức",
    "dạy thêm tiếng anh",
    "dạy thêm toán 9 kết nối tri thức",
    "dạy thêm có bị cấm không",
-   "dạy thêm toán 8 kết nối tri thức"
+   "dạy thêm toán 8"
   ],
   "lương giáo viên": [
    "lương giáo viên 2026",
@@ -100,24 +99,24 @@
   "học bổng": [
    "học bổng stem",
    "học bổng chính phủ",
+   "học bổng trần đại nghĩa",
    "học bổng 179",
    "học bổng nghị định 179",
    "học bổng stem chính phủ",
    "học bổng ueh",
-   "học bổng stem hust",
-   "học bổng trần đại nghĩa",
-   "học bổng ctu"
+   "học bổng trần đại nghĩa vĩnh long 2026",
+   "học bổng stem hust"
   ],
   "học phí": [
    "học phí hcmus",
    "học phí vinschool",
-   "học phí sgu",
    "học phí rmit",
    "học phí ueh",
    "học phí đại học bách khoa hà nội",
    "học phí neu",
    "học phí vmu",
-   "học phí hust"
+   "học phí hust",
+   "học phí trường thiếu sinh quân miền bắc"
   ]
  },
  "nghe-nghiep": {
@@ -151,8 +150,8 @@
    "học tiếng anh online",
    "học tiếng anh giao tiếp cho người đi làm",
    "học tiếng anh lớp 1",
-   "học tiếng anh cho người mất gốc",
    "học tiếng anh lớp 3",
+   "học tiếng anh cho người mất gốc",
    "học tiếng anh cho người mới bắt đầu",
    "học tiếng anh lớp 2"
   ],
@@ -160,12 +159,12 @@
    "ielts mate",
    "ielts dictionary",
    "ielts online test",
-   "ielts reading",
    "ielts online tests",
+   "ielts reading",
    "ielts fighter",
    "ielts là gì",
    "ielts listening",
-   "ielts idp"
+   "ielts speaking"
   ]
  },
  "thi-cu": {
@@ -185,11 +184,11 @@
    "đánh giá năng lực đại học quốc gia hà nội",
    "đánh giá năng lực đại học sư phạm hà nội",
    "đánh giá năng lực chuyên biệt",
-   "đánh giá năng lực tphcm",
    "đánh giá năng lực chuyên biệt đại học sư phạm tphcm 2027",
+   "đánh giá năng lực tphcm",
    "đánh giá năng lực hsa",
-   "đánh giá năng lực 2027",
-   "đánh giá năng lực là gì"
+   "đánh giá năng lực là gì",
+   "đánh giá năng lực hồ chí minh"
   ]
  },
  "tphcm": {
@@ -219,14 +218,14 @@
  "tuyen-sinh": {
   "tuyển sinh": [
    "tuyển sinh 247",
-   "tuyển sinh ueh 2027",
    "tuyển sinh đại học dược hà nội 2022",
+   "tuyển sinh ueh 2027",
+   "tuyển sinh đại học y hà nội 2027",
    "tuyển sinh đại học dược hà nội 2022 filetype pdf",
    "tuyển sinh 2027",
-   "tuyển sinh đại học y hà nội 2027",
-   "tuyển sinh đầu cấp",
-   "tuyển sinh ueh",
-   "tuyển sinh đại học dược hà nội 2026"
+   "tuyển sinh đại học năm 2027",
+   "tuyển sinh quân đội 2027",
+   "tuyển sinh đầu cấp"
   ],
   "điểm chuẩn": [
    "điểm chuẩn ueh",

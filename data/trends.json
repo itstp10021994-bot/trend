@@ -1,138 +1,138 @@
 {
  "current": [
   {
-   "at": "2026-12-30T15:00+07:00",
+   "at": "2026-12-30T22:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "CellphoneS",
-     "title": "Galaxy S27 Ultra bất ngờ lộ nâng cấp camera zoom 5x với cảm biến Sony mới",
-     "url": "https://cellphones.com.vn/sforum/galaxy-s27-ultra-lo-nang-cap-camera-tele-5x"
+     "source": "Folha de S.Paulo",
+     "title": "Veja como se proteger em passeios de barco e o que fazer em caso de queda no mar",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/veja-como-se-proteger-em-passeios-de-barco-e-o-que-fazer-em-caso-de-queda-no-mar.shtml"
     }
    ],
-   "term": "galaxy s27 ultra",
+   "term": "diogenes vinicius",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-30T14:50+07:00",
+   "at": "2026-12-30T22:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thể Thao 247",
-     "title": "Nhận định Brisbane Roar vs Perth Glory: Điểm tựa hàng phòng ngự, 15h40 ngày 30/12/2026",
-     "url": "https://thethao247.vn/395-nhan-dinh-brisbane-roar-vs-perth-glory-diem-tua-hang-phong-ngu-15h40-ngay-30-12-2026-c288-d453770.html"
+     "source": "Thanh Niên",
+     "title": "TP.HCM tổ chức đón năm mới 2027 ở Vũng Tàu có gì đặc biệt?",
+     "url": "https://thanhnien.vn/tphcm-to-chuc-don-nam-moi-2027-o-vung-tau-co-gi-dac-biet-185261230140617691.htm"
     }
    ],
-   "term": "brisbane đấu với perth",
+   "term": "countdown 2027",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T14:20+07:00",
+   "at": "2026-12-30T21:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Giá xăng dầu bán lẻ hôm nay 30.12",
-     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-hom-nay-3012-1824981.ldo"
+     "title": "Xổ số Đồng Nai hôm nay 30.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/xo-so-dong-nai-hom-nay-3012-1825258.ldo"
     }
    ],
-   "term": "dầu thô brent",
+   "term": "xổ số sóc trăng",
+   "traffic": 100000,
+   "traffic_label": "100000+"
+  },
+  {
+   "at": "2026-12-30T21:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Vietnam.vn",
+     "title": "North Korea strengthens its ICBM missile force.",
+     "url": "https://www.vietnam.vn/en/trieu-tien-tang-cuong-luc-luong-ten-lua-icbm"
+    }
+   ],
+   "term": "trump cuba",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-30T20:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "ESPN",
+     "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
+     "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
+    }
+   ],
+   "term": "diógenes",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-30T14:10+07:00",
+   "at": "2026-12-30T20:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Xe ôm \"núp bóng\" xe tải, chở khách len lỏi giữa làn ô tô trên cao ở Vành đai 3",
-     "url": "https://laodong.vn/ban-doc/xe-om-nup-bong-xe-tai-cho-khach-len-loi-giua-lan-o-to-tren-cao-o-vanh-dai-3-1824649.ldo"
+     "source": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+     "title": "Lịch phát sóng VTV3 mới nhất hôm nay 24/12/2026",
+     "url": "https://doanhnghiepkinhtexanh.vn/lich-phat-song-vtv3-moi-nhat-hom-nay-24122026-a58060.html"
     }
    ],
-   "term": "xe ôm",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T14:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Đồng Tháp tăng trưởng GRDP vượt chỉ tiêu Chính phủ giao",
-     "url": "https://laodong.vn/kinh-doanh/dong-thap-tang-truong-grdp-vuot-chi-tieu-chinh-phu-giao-1824914.ldo"
-    }
-   ],
-   "term": "tháp",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T13:30+07:00",
-   "education": false,
-   "news": [],
-   "term": "cục quản lý xuất nhập cảnh, bộ công an",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-30T12:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Lời nhắn lúc 22h40 của công an xã thu hút 1 triệu lượt xem",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/loi-nhan-luc-22h40-cua-cong-an-xa-thu-hut-1-trieu-luot-xem-c46a1823372.html"
-    }
-   ],
-   "term": "công an xã",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-30T12:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Con gái 18 tuổi của Trương Ngọc Ánh hiếm hoi xuất hiện",
-     "url": "https://ngoisao.vnexpress.net/con-gai-18-tuoi-cua-truong-ngoc-anh-hiem-hoi-xuat-hien-5161657.html"
-    }
-   ],
-   "term": "trương ngọc ánh",
+   "term": "vtv3",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-30T11:20+07:00",
+   "at": "2026-12-30T20:00+07:00",
    "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Đội VTV Bình Điền Long An thay huấn luyện viên trưởng Ngọc Hoa",
-     "url": "https://laodong.vn/bong-chuyen/doi-vtv-binh-dien-long-an-thay-huan-luyen-vien-truong-ngoc-hoa-1825081.ldo"
-    }
-   ],
-   "term": "nguyễn thị ngọc hoa",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "news": [],
+   "term": "câu lạc bộ bóng đá west bromwich albion",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-30T11:00+07:00",
+   "at": "2026-12-30T19:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tuổi Trẻ",
-     "title": "CSGT TP.HCM xử lý nhiều xe khách, xe đưa rước công nhân vi phạm dịp cận Tết Dương lịch 2027",
-     "url": "https://tuoitre.vn/csgt-tphcm-xu-ly-nhieu-xe-khach-xe-dua-ruoc-cong-nhan-vi-pham-dip-can-tet-duong-lich-2027-100261229175947449.htm"
+     "source": "m.gamek.vn",
+     "title": "Clip mới của Lê Bống tận 2,7 triệu lượt xem",
+     "url": "https://gamek.vn/27-trieu-luot-xem-le-bong-hoc-skill-moi-178261229122857955.chn"
     }
    ],
-   "term": "cảnh sát giao thông",
-   "traffic": 5000,
-   "traffic_label": "5000+"
+   "term": "lê bống",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-30T19:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thanh Niên",
+     "title": "Tử vi ngày 30 tháng 12: Tuổi Tuất gặp thời, tuổi Thân đừng đổi ý",
+     "url": "https://thanhnien.vn/tu-vi-ngay-30-thang-12-tuoi-tuat-gap-thoi-tuoi-than-dung-doi-y-185261229163849046.htm"
+    }
+   ],
+   "term": "giáp",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-30T19:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Miền Bắc sắp chuyển từ rét khô sang rét ướt",
+     "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-chuyen-tu-ret-kho-sang-ret-uot-20261230211500986.htm"
+    }
+   ],
+   "term": "gió mùa đông bắc",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   }
  ],
  "education": {
@@ -427,6 +427,25 @@
    "traffic": 5000,
    "traffic_label": "200+"
   },
+  "nữ diễn viên": {
+   "at": "2026-12-30T09:50+07:00",
+   "education": true,
+   "first_seen": "2026-12-30T23:37+07:00",
+   "last_seen": "2026-12-30T23:37+07:00",
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Nữ diễn viên sinh năm 2005 đến từ Thanh Hoá đang bị ghét trên phim VTV",
+     "url": "https://vietnamnet.vn/nu-dien-vien-sinh-nam-2005-den-tu-thanh-hoa-tiep-tuc-bi-ghet-tren-phim-vtv-2589326.html"
+    }
+   ],
+   "places": [
+    "TP.HCM"
+   ],
+   "term": "nữ diễn viên",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
   "phó giáo sư": {
    "at": "2026-12-24T08:00+07:00",
    "education": true,
@@ -526,13 +545,27 @@
  },
  "hcm": [
   {
+   "at": "2026-12-30T19:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Cập nhật 8 điểm bắn pháo hoa tại TPHCM dịp Tết Dương lịch 2027",
+     "url": "https://laodong.vn/du-lich/tin-tuc/cap-nhat-8-diem-ban-phao-hoa-tai-tphcm-dip-tet-duong-lich-2027-1825269.html"
+    }
+   ],
+   "term": "countdown 2027",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
    "at": "2026-12-30T12:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Con gái 18 tuổi của Trương Ngọc Ánh hiếm hoi xuất hiện",
-     "url": "https://ngoisao.vnexpress.net/con-gai-18-tuoi-cua-truong-ngoc-anh-hiem-hoi-xuat-hien-5161657.html"
+     "source": "Tin tức 24h",
+     "title": "Con gái Trương Ngọc Ánh gây chú ý",
+     "url": "https://www.24h.com.vn/dep/con-gai-truong-ngoc-anh-gay-chu-y-c78a1823527.html"
     }
    ],
    "term": "trương ngọc ánh",
@@ -572,9 +605,9 @@
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Lời nhắn lúc 22h40 của công an xã thu hút 1 triệu lượt xem",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/loi-nhan-luc-22h40-cua-cong-an-xa-thu-hut-1-trieu-luot-xem-c46a1823372.html"
+     "source": "Thanh Niên",
+     "title": "Công an Đà Nẵng mở chiến dịch 2 tháng truy quét tội phạm dịp Tết Đinh Mùi",
+     "url": "https://thanhnien.vn/cong-an-da-nang-mo-chien-dich-2-thang-truy-quet-toi-pham-dip-tet-dinh-mui-185261230191116361.htm"
     }
    ],
    "term": "công an xã",
@@ -586,9 +619,9 @@
    "education": false,
    "news": [
     {
-     "source": "Báo Thanh Niên",
-     "title": "Những chính sách nổi bật có hiệu lực từ tháng 1.2027",
-     "url": "https://thanhnien.vn/nhung-chinh-sach-noi-bat-co-hieu-luc-tu-thang-12027-185261230094006073.htm"
+     "source": "Báo Tuổi Trẻ",
+     "title": "Những điểm mới, người dân cần biết khi đi công chứng từ 1-1-2027",
+     "url": "https://tuoitre.vn/video/nhung-diem-moi-nguoi-dan-can-biet-khi-di-cong-chung-tu-1-1-2027-205754.htm"
     }
    ],
    "term": "tiền lương",
@@ -596,13 +629,27 @@
    "traffic_label": "200+"
   },
   {
+   "at": "2026-12-30T10:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "TP.HCM nâng cấp 4 trạm trung chuyển rác kín: Bớt mùi hôi, khu dân cư sạch hơn",
+     "url": "https://tuoitre.vn/tphcm-nang-cap-4-tram-trung-chuyen-rac-kin-bot-mui-hoi-khu-dan-cu-sach-hon-100261230095146021.htm"
+    }
+   ],
+   "term": "chất thải",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
    "at": "2026-12-30T10:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "CafeF",
-     "title": "Công an xác minh vụ việc liên quan cửa hàng 'Bảo Ngọc Aerobic' ở Bắc Ninh",
-     "url": "https://cafef.vn/cong-an-xac-minh-vu-viec-lien-quan-cua-hang-bao-ngoc-aerobic-o-bac-ninh-188261230143359303.chn"
+     "source": "Tin tức 24h",
+     "title": "Bảo Ngọc Aerobic là ai, vì sao sở hữu kênh TikTok 1,7 triệu follow?",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/bao-ngoc-aerobic-la-ai-vi-sao-so-huu-kenh-tiktok-17-trieu-follow-c46a1823536.html"
     }
    ],
    "term": "bảo ngọc aerobic",
@@ -611,12 +658,12 @@
   },
   {
    "at": "2026-12-30T09:50+07:00",
-   "education": false,
+   "education": true,
    "news": [
     {
-     "source": "Báo Tiền Phong",
-     "title": "Nữ diễn viên Ngọc Thư qua đời ở tuổi 33",
-     "url": "https://tienphong.vn/nu-dien-vien-ngoc-thu-qua-doi-o-tuoi-33-post1907420.tpo"
+     "source": "Báo VietNamNet",
+     "title": "Nữ diễn viên sinh năm 2005 đến từ Thanh Hoá đang bị ghét trên phim VTV",
+     "url": "https://vietnamnet.vn/nu-dien-vien-sinh-nam-2005-den-tu-thanh-hoa-tiep-tuc-bi-ghet-tren-phim-vtv-2589326.html"
     }
    ],
    "term": "nữ diễn viên",
@@ -628,40 +675,12 @@
    "education": false,
    "news": [
     {
-     "source": "CafeF",
-     "title": "Nhiều ngày trước, sân bay Tân Sơn Nhất ghi nhận 1 máy bay đặc biệt hạ cánh, chở 12 cá thể quý hiếm: Là món quà Thái Lan tặng Việt Nam",
-     "url": "https://cafef.vn/nhieu-ngay-truoc-san-bay-tan-son-nhat-ghi-nhan-1-may-bay-dac-biet-ha-canh-cho-12-ca-the-quy-hiem-la-mon-qua-thai-lan-tang-viet-nam-18826123010141824.chn"
+     "source": "Báo Dân trí",
+     "title": "Vé máy bay Tết 70 triệu đồng, gia đình thuê ôtô tiết kiệm nửa tiền",
+     "url": "https://dantri.com.vn/kinh-doanh/ve-may-bay-tet-70-trieu-dong-gia-dinh-thue-oto-tiet-kiem-nua-tien-20261230153304128.htm"
     }
    ],
    "term": "tân sơn nhất",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T09:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Giá vàng miếng SJC thấp nhất từ đầu năm, người mua đỉnh tạm lỗ gần 64 triệu đồng/lượng",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-thap-nhat-tu-dau-nam-nguoi-mua-dinh-tam-lo-gan-64-trieu-dongluong-20261230131202282.htm"
-    }
-   ],
-   "term": "giá vàng hôm nay bao nhiêu",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-30T08:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Ngôi sao thất sủng của Man Utd bỗng dưng đắt khách",
-     "url": "https://dantri.com.vn/the-thao/ngoi-sao-that-sung-cua-man-utd-bong-dung-dat-khach-20261229130711057.htm"
-    }
-   ],
-   "term": "amad diallo",
    "traffic": 200,
    "traffic_label": "200+"
   }
