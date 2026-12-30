@@ -1,144 +1,138 @@
 {
  "current": [
   {
-   "at": "2026-12-30T07:30+07:00",
+   "at": "2026-12-30T15:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thông tấn xã Việt Nam (TTXVN)",
-     "title": "Bình dân học vụ số - nâng cao năng lực con người trong thời đại mới",
-     "url": "https://happyvietnam.vnanet.vn/vi/binh-dan-hoc-vu-so-nang-cao-nang-luc-con-nguoi-trong-thoi-dai-moi"
+     "source": "CellphoneS",
+     "title": "Galaxy S27 Ultra bất ngờ lộ nâng cấp camera zoom 5x với cảm biến Sony mới",
+     "url": "https://cellphones.com.vn/sforum/galaxy-s27-ultra-lo-nang-cap-camera-tele-5x"
     }
    ],
-   "term": "bình dân học vụ số",
+   "term": "galaxy s27 ultra",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-30T14:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Brisbane Roar vs Perth Glory: Điểm tựa hàng phòng ngự, 15h40 ngày 30/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-brisbane-roar-vs-perth-glory-diem-tua-hang-phong-ngu-15h40-ngay-30-12-2026-c288-d453770.html"
+    }
+   ],
+   "term": "brisbane đấu với perth",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T07:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tiền Phong",
-     "title": "Hai sân bay được mong chờ nhất Việt Nam dự kiến về đích năm 2027 có gì đặc biệt?",
-     "url": "https://tienphong.vn/hai-san-bay-duoc-mong-cho-nhat-viet-nam-du-kien-ve-dich-nam-2027-co-gi-dac-biet-post1907488.tpo"
-    }
-   ],
-   "term": "ninh bình",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T07:20+07:00",
+   "at": "2026-12-30T14:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Xổ số Vietlott của Power 6/55 hôm nay: 26 người trúng giải Nhất",
-     "url": "https://laodong.vn/ban-doc/xo-so-vietlott-cua-power-655-hom-nay-26-nguoi-trung-giai-nhat-1823781.ldo"
+     "title": "Giá xăng dầu bán lẻ hôm nay 30.12",
+     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-hom-nay-3012-1824981.ldo"
     }
    ],
-   "term": "xs power",
+   "term": "dầu thô brent",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-30T07:10+07:00",
+   "at": "2026-12-30T14:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Miền Bắc mưa rét những ngày đầu năm",
-     "url": "https://dantri.com.vn/thoi-tiet/mien-bac-mua-ret-nhung-ngay-dau-nam-20261229203950590.htm"
+     "source": "Laodong.vn",
+     "title": "Xe ôm \"núp bóng\" xe tải, chở khách len lỏi giữa làn ô tô trên cao ở Vành đai 3",
+     "url": "https://laodong.vn/ban-doc/xe-om-nup-bong-xe-tai-cho-khach-len-loi-giua-lan-o-to-tren-cao-o-vanh-dai-3-1824649.ldo"
     }
    ],
-   "term": "lịch nghỉ tết dương lịch 2027",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "xe ôm",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T07:00+07:00",
+   "at": "2026-12-30T14:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "MU ra giá bán Amad Diallo khó tin",
-     "url": "https://znews.vn/mu-ra-gia-ban-amad-diallo-kho-tin-post1706885.html"
+     "source": "Laodong.vn",
+     "title": "Đồng Tháp tăng trưởng GRDP vượt chỉ tiêu Chính phủ giao",
+     "url": "https://laodong.vn/kinh-doanh/dong-thap-tang-truong-grdp-vuot-chi-tieu-chinh-phu-giao-1824914.ldo"
     }
    ],
-   "term": "amad diallo",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "tháp",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T06:50+07:00",
+   "at": "2026-12-30T13:30+07:00",
+   "education": false,
+   "news": [],
+   "term": "cục quản lý xuất nhập cảnh, bộ công an",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-30T12:00+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Video bóng đá Al Nassr - Al Wasl: Kịch tính 3 bàn và thẻ đỏ (Cúp C1 châu Á)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-wasl-kich-tinh-3-ban-va-the-do-cup-c1-chau-a-c48a1822699.html"
+     "title": "Lời nhắn lúc 22h40 của công an xã thu hút 1 triệu lượt xem",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/loi-nhan-luc-22h40-cua-cong-an-xa-thu-hut-1-trieu-luot-xem-c46a1823372.html"
     }
    ],
-   "term": "câu lạc bộ bóng đá al-nassr",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "công an xã",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-30T06:40+07:00",
+   "at": "2026-12-30T12:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thanh Niên",
-     "title": "Cần Thơ cấm xe vào 3 tuyến đường trong 2 ngày đầu năm 2027",
-     "url": "https://thanhnien.vn/can-tho-cam-xe-vao-3-tuyen-duong-trong-2-ngay-dau-nam-2027-185261229081406708.htm"
+     "source": "VnExpress",
+     "title": "Con gái 18 tuổi của Trương Ngọc Ánh hiếm hoi xuất hiện",
+     "url": "https://ngoisao.vnexpress.net/con-gai-18-tuoi-cua-truong-ngoc-anh-hiem-hoi-xuat-hien-5161657.html"
     }
    ],
-   "term": "cần thơ",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "trương ngọc ánh",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-30T06:40+07:00",
+   "at": "2026-12-30T11:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Sky Sports",
-     "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+     "source": "Laodong.vn",
+     "title": "Đội VTV Bình Điền Long An thay huấn luyện viên trưởng Ngọc Hoa",
+     "url": "https://laodong.vn/bong-chuyen/doi-vtv-binh-dien-long-an-thay-huan-luyen-vien-truong-ngoc-hoa-1825081.ldo"
     }
    ],
-   "term": "everton vs man city standings",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "nguyễn thị ngọc hoa",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-30T06:30+07:00",
+   "at": "2026-12-30T11:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân Việt",
-     "title": "Nghệ sĩ Nhân dân là Đại tá, Tiến sĩ, từng giữ cương vị Giám đốc Nhà hát",
-     "url": "https://danviet.vn/nghe-si-nhan-dan-la-dai-ta-tien-si-tung-giu-cuong-vi-giam-doc-nha-hat-d1486434.html"
+     "source": "Tuổi Trẻ",
+     "title": "CSGT TP.HCM xử lý nhiều xe khách, xe đưa rước công nhân vi phạm dịp cận Tết Dương lịch 2027",
+     "url": "https://tuoitre.vn/csgt-tphcm-xu-ly-nhieu-xe-khach-xe-dua-ruoc-cong-nhan-vi-pham-dip-can-tet-duong-lich-2027-100261229175947449.htm"
     }
    ],
-   "term": "nghệ sĩ nhân dân",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T06:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Vừa đại thắng ở El Clasico, Real Madrid bất ngờ gục ngã trước Dubai",
-     "url": "https://bongdaplus.vn/bong-ro/vua-dai-thang-o-el-clasico-real-madrid-bat-ngo-guc-nga-truoc-dubai-5360822612.html"
-    }
-   ],
-   "term": "bongda",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "cảnh sát giao thông",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   }
  ],
  "education": {
@@ -532,142 +526,142 @@
  },
  "hcm": [
   {
-   "at": "2026-12-30T07:40+07:00",
+   "at": "2026-12-30T12:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Con gái 18 tuổi của Trương Ngọc Ánh hiếm hoi xuất hiện",
+     "url": "https://ngoisao.vnexpress.net/con-gai-18-tuoi-cua-truong-ngoc-anh-hiem-hoi-xuat-hien-5161657.html"
+    }
+   ],
+   "term": "trương ngọc ánh",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-30T12:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vũng Tàu ngày 29.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-vung-tau-ngay-2912-1824687.ldo"
+     "title": "Đội VTV Bình Điền Long An thay huấn luyện viên trưởng Ngọc Hoa",
+     "url": "https://laodong.vn/bong-chuyen/doi-vtv-binh-dien-long-an-thay-huan-luyen-vien-truong-ngoc-hoa-1825081.ldo"
     }
    ],
-   "term": "30 tháng 12",
-   "traffic": 20000,
-   "traffic_label": "20000+"
+   "term": "nguyễn thị ngọc hoa",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T07:30+07:00",
+   "at": "2026-12-30T12:30+07:00",
    "education": false,
    "news": [
     {
      "source": "Báo Tuổi Trẻ",
-     "title": "CSGT TP.HCM xử lý nhiều xe khách, xe đưa rước công nhân vi phạm dịp cận Tết Dương lịch 2027",
-     "url": "https://tuoitre.vn/csgt-tphcm-xu-ly-nhieu-xe-khach-xe-dua-ruoc-cong-nhan-vi-pham-dip-can-tet-duong-lich-2027-100261229175947449.htm"
+     "title": "Người đang khỏe mạnh có thể suy thận cấp bởi những thói quen này",
+     "url": "https://tuoitre.vn/nguoi-dang-khoe-manh-co-the-suy-than-cap-boi-nhung-thoi-quen-nay-10026122912451733.htm"
     }
    ],
-   "term": "cảnh sát giao thông",
+   "term": "suy thận",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T06:10+07:00",
+   "at": "2026-12-30T12:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Video bóng đá Al Nassr - Al Wasl: Kịch tính 3 bàn và thẻ đỏ (Cúp C1 châu Á)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-wasl-kich-tinh-3-ban-va-the-do-cup-c1-chau-a-c48a1822699.html"
+     "title": "Lời nhắn lúc 22h40 của công an xã thu hút 1 triệu lượt xem",
+     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/loi-nhan-luc-22h40-cua-cong-an-xa-thu-hut-1-trieu-luot-xem-c46a1823372.html"
     }
    ],
-   "term": "câu lạc bộ bóng đá al-nassr",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-30T05:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Everton - Man City: Haaland đụng \"bức tường thép\" (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
-    }
-   ],
-   "term": "thứ hạng của everton gặp man city",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-30T05:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Hull City - Leeds United: Hiệp 1 kinh hoàng (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-hull-city-leeds-united-hiep-1-kinh-hoang-ngoai-hang-anh-c48a1823308.html"
-    }
-   ],
-   "term": "thứ hạng của hull city gặp leeds",
+   "term": "công an xã",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-30T05:00+07:00",
+   "at": "2026-12-30T10:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Nghệ An",
-     "title": "Hull City vs Leeds Live: At halftime, Leeds lead 3-0.",
-     "url": "https://baonghean.vn/en/truc-tiep-hull-city-vs-leeds-het-hiep-1-leeds-dan-3-0-10358922.html"
+     "source": "Báo Thanh Niên",
+     "title": "Những chính sách nổi bật có hiệu lực từ tháng 1.2027",
+     "url": "https://thanhnien.vn/nhung-chinh-sach-noi-bat-co-hieu-luc-tu-thang-12027-185261230094006073.htm"
     }
    ],
-   "term": "epl",
+   "term": "tiền lương",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T04:40+07:00",
+   "at": "2026-12-30T10:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "NOS",
-     "title": "Cubaanse president: 'Niemand hier geeft zich over' • Spoedzitting VN-Veiligheidsraad",
-     "url": "https://nos.nl/liveblog/2645583-cubaanse-president-niemand-hier-geeft-zich-over-spoedzitting-vn-veiligheidsraad"
+     "source": "CafeF",
+     "title": "Công an xác minh vụ việc liên quan cửa hàng 'Bảo Ngọc Aerobic' ở Bắc Ninh",
+     "url": "https://cafef.vn/cong-an-xac-minh-vu-viec-lien-quan-cua-hang-bao-ngoc-aerobic-o-bac-ninh-188261230143359303.chn"
     }
    ],
-   "term": "tot vs",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-30T04:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Nghệ An",
-     "title": "Brighton shared points with Tottenham, remaining third in the title race.",
-     "url": "https://baonghean.vn/en/brighton-chia-diem-voi-tottenham-dung-thu-ba-trong-cuoc-dua-ngoi-dau-10358921.html"
-    }
-   ],
-   "term": "premier league",
+   "term": "bảo ngọc aerobic",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T03:10+07:00",
+   "at": "2026-12-30T09:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "www.phongkhongkhongquan.vn",
-     "title": "xem trực tiếp bóng đá sea games hôm nay - Ứng dụng trên Google Play",
-     "url": "http://phongkhongkhongquan.vn/sukien-20261230/xem-truc-tiep-bong-da-sea-games-hom-nay/"
+     "source": "Báo Tiền Phong",
+     "title": "Nữ diễn viên Ngọc Thư qua đời ở tuổi 33",
+     "url": "https://tienphong.vn/nu-dien-vien-ngoc-thu-qua-doi-o-tuoi-33-post1907420.tpo"
     }
    ],
-   "term": "trực tiếp bóng đá hôm nay",
+   "term": "nữ diễn viên",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-30T09:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Nhiều ngày trước, sân bay Tân Sơn Nhất ghi nhận 1 máy bay đặc biệt hạ cánh, chở 12 cá thể quý hiếm: Là món quà Thái Lan tặng Việt Nam",
+     "url": "https://cafef.vn/nhieu-ngay-truoc-san-bay-tan-son-nhat-ghi-nhan-1-may-bay-dac-biet-ha-canh-cho-12-ca-the-quy-hiem-la-mon-qua-thai-lan-tang-viet-nam-18826123010141824.chn"
+    }
+   ],
+   "term": "tân sơn nhất",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-30T09:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Giá vàng miếng SJC thấp nhất từ đầu năm, người mua đỉnh tạm lỗ gần 64 triệu đồng/lượng",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-thap-nhat-tu-dau-nam-nguoi-mua-dinh-tam-lo-gan-64-trieu-dongluong-20261230131202282.htm"
+    }
+   ],
+   "term": "giá vàng hôm nay bao nhiêu",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-30T02:30+07:00",
+   "at": "2026-12-30T08:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Vietnam.vn",
-     "title": "UEFA lựa chọn khung giờ ban ngày cho trận chung kết Champions League 2026/27",
-     "url": "https://www.vietnam.vn/uefa-lua-chon-khung-gio-ban-ngay-cho-tran-chung-ket-champions-league-2026-27"
+     "source": "Báo Dân trí",
+     "title": "Ngôi sao thất sủng của Man Utd bỗng dưng đắt khách",
+     "url": "https://dantri.com.vn/the-thao/ngoi-sao-that-sung-cua-man-utd-bong-dung-dat-khach-20261229130711057.htm"
     }
    ],
-   "term": "uefa champions league 2026 27",
+   "term": "amad diallo",
    "traffic": 200,
    "traffic_label": "200+"
   }
