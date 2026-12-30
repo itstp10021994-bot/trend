@@ -1,138 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-30T22:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Folha de S.Paulo",
-     "title": "Veja como se proteger em passeios de barco e o que fazer em caso de queda no mar",
-     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/veja-como-se-proteger-em-passeios-de-barco-e-o-que-fazer-em-caso-de-queda-no-mar.shtml"
-    }
-   ],
-   "term": "diogenes vinicius",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-30T22:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thanh Niên",
-     "title": "TP.HCM tổ chức đón năm mới 2027 ở Vũng Tàu có gì đặc biệt?",
-     "url": "https://thanhnien.vn/tphcm-to-chuc-don-nam-moi-2027-o-vung-tau-co-gi-dac-biet-185261230140617691.htm"
-    }
-   ],
-   "term": "countdown 2027",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T21:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Xổ số Đồng Nai hôm nay 30.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/xo-so-dong-nai-hom-nay-3012-1825258.ldo"
-    }
-   ],
-   "term": "xổ số sóc trăng",
-   "traffic": 100000,
-   "traffic_label": "100000+"
-  },
-  {
-   "at": "2026-12-30T21:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Vietnam.vn",
-     "title": "North Korea strengthens its ICBM missile force.",
-     "url": "https://www.vietnam.vn/en/trieu-tien-tang-cuong-luc-luong-ten-lua-icbm"
-    }
-   ],
-   "term": "trump cuba",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T20:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "ESPN",
-     "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
-     "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
-    }
-   ],
-   "term": "diógenes",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-30T20:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-     "title": "Lịch phát sóng VTV3 mới nhất hôm nay 24/12/2026",
-     "url": "https://doanhnghiepkinhtexanh.vn/lich-phat-song-vtv3-moi-nhat-hom-nay-24122026-a58060.html"
-    }
-   ],
-   "term": "vtv3",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-30T20:00+07:00",
-   "education": false,
-   "news": [],
-   "term": "câu lạc bộ bóng đá west bromwich albion",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-30T19:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "m.gamek.vn",
-     "title": "Clip mới của Lê Bống tận 2,7 triệu lượt xem",
-     "url": "https://gamek.vn/27-trieu-luot-xem-le-bong-hoc-skill-moi-178261229122857955.chn"
-    }
-   ],
-   "term": "lê bống",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-30T19:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thanh Niên",
-     "title": "Tử vi ngày 30 tháng 12: Tuổi Tuất gặp thời, tuổi Thân đừng đổi ý",
-     "url": "https://thanhnien.vn/tu-vi-ngay-30-thang-12-tuoi-tuat-gap-thoi-tuoi-than-dung-doi-y-185261229163849046.htm"
-    }
-   ],
-   "term": "giáp",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-30T19:30+07:00",
+   "at": "2026-12-31T04:50+07:00",
    "education": false,
    "news": [
     {
      "source": "Báo Dân trí",
-     "title": "Miền Bắc sắp chuyển từ rét khô sang rét ướt",
-     "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-chuyen-tu-ret-kho-sang-ret-uot-20261230211500986.htm"
+     "title": "Bé gái đeo ba lô to hơn người trong sân Bệnh viện K đang điều trị ung thư",
+     "url": "https://dantri.com.vn/suc-khoe/be-gai-deo-ba-lo-to-hon-nguoi-trong-san-benh-vien-k-dang-dieu-tri-ung-thu-20261228145427327.htm"
     }
    ],
-   "term": "gió mùa đông bắc",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "bệnh viện",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T04:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Coventry vs Brentford: Bịt khoảng trống sau lưng, 02h30 ngày 31/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-coventry-vs-brentford-bit-khoang-trong-sau-lung-02h30-ngay-31-12-2026-c347-d453916.html"
+    }
+   ],
+   "term": "thứ hạng của coventry gặp brentford",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-31T04:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "懂球帝",
+     "title": "Trực tiếp Sunderland vs Liverpool – Lịch phát sóng, Kênh xem, Đội hình & Tỷ số (Ngoại hạng Anh · 06/01, 03h15)",
+     "url": "https://m.dongqiudi.com/vi/live/liverpool-vs-sunderland/50000516-50000536"
+    }
+   ],
+   "term": "chelsea vs",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T04:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Giải mã phong độ khủng của Rashford, Pochettino tìm ra công thức hồi sinh MU?",
+     "url": "https://www.24h.com.vn/bong-da/giai-ma-phong-do-khung-cua-rashford-pochettino-tim-ra-cong-thuc-hoi-sinh-mu-c48a1823611.html"
+    }
+   ],
+   "term": "bxh ngoai hang anh",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T04:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Bavarian Football Works",
+     "title": "Marcus Rashford ‘unlikely to think twice’ about Bayern Munich move",
+     "url": "https://www.bavarianfootballworks.com/bayern-munich-transfer-rumors-news/299752/marcus-rashford-unlikely-to-think-twice-about-bayern-munich-move"
+    }
+   ],
+   "term": "marcus rashford",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T04:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "www.marketscreener.com",
+     "title": "ExpreS2ion Biotech : announces further cost savings of approximately SEK 7 million in 2027 and changes to the Board and management",
+     "url": "https://www.marketscreener.com/quote/stock/EXPRES2ION-BIOTECH-HOLDIN-61747258/news/ExpreS2ion-Biotech-announces-further-cost-savings-of-approximately-SEK-7-million-in-2027-and-chang-55026391/?utm_medium=RSS&utm_source=googlenews&utm_content=20261230"
+    }
+   ],
+   "term": "7m",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T03:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Arsenal bỏ xa Man City 6 điểm",
+     "url": "https://znews.vn/arsenal-bo-xa-man-city-6-diem-post1706962.html"
+    }
+   ],
+   "term": "fulham – arsenal",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T03:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "bongda.com.vn",
+     "title": "Lý do Mourinho quyết giữ Alvaro Carreras ở lại Real Madrid",
+     "url": "https://bongda.com.vn/ly-do-mourinho-quyet-giu-alvaro-carreras-o-lai-real-madrid-d860799.html"
+    }
+   ],
+   "term": "câu lạc bộ bóng đá liverpool",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T03:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Video bóng đá Everton - Man City: Haaland đụng \"bức tường thép\" (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
+    }
+   ],
+   "term": "bảng xếp hạng ngoại hạng anh",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-31T03:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Bảng xếp hạng Ngoại hạng Anh 2026/27 - Vòng 18 mới nhất",
+     "url": "https://vietnamnet.vn/bang-xep-hang-ngoai-hang-anh-2026-27-vong-18-moi-nhat-2589605.html"
+    }
+   ],
+   "term": "bxh anh",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ],
  "education": {
@@ -545,144 +551,144 @@
  },
  "hcm": [
   {
-   "at": "2026-12-30T19:20+07:00",
+   "at": "2026-12-31T04:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Cập nhật 8 điểm bắn pháo hoa tại TPHCM dịp Tết Dương lịch 2027",
-     "url": "https://laodong.vn/du-lich/tin-tuc/cap-nhat-8-diem-ban-phao-hoa-tai-tphcm-dip-tet-duong-lich-2027-1825269.html"
+     "source": "Báo VietNamNet",
+     "title": "Bảng xếp hạng Ngoại hạng Anh 2026/27 - Vòng 18 mới nhất",
+     "url": "https://vietnamnet.vn/bang-xep-hang-ngoai-hang-anh-2026-27-vong-18-moi-nhat-2589605.html"
     }
    ],
-   "term": "countdown 2027",
+   "term": "bxh ngoại hạng anh",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T12:40+07:00",
+   "at": "2026-12-31T04:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Con gái Trương Ngọc Ánh gây chú ý",
-     "url": "https://www.24h.com.vn/dep/con-gai-truong-ngoc-anh-gay-chu-y-c78a1823527.html"
+     "title": "Video bóng đá Everton - Man City: Haaland đụng \"bức tường thép\" (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
     }
    ],
-   "term": "trương ngọc ánh",
+   "term": "bảng xếp hạng ngoại hạng anh",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-30T12:40+07:00",
+   "at": "2026-12-31T04:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Đội VTV Bình Điền Long An thay huấn luyện viên trưởng Ngọc Hoa",
-     "url": "https://laodong.vn/bong-chuyen/doi-vtv-binh-dien-long-an-thay-huan-luyen-vien-truong-ngoc-hoa-1825081.ldo"
+     "source": "Thể Thao 247",
+     "title": "Nhận định Crystal Palace vs Bournemouth: Phá lớp pressing đầu tiên, 02h30 ngày 31/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-crystal-palace-vs-bournemouth-pha-lop-pressing-dau-tien-02h30-ngay-31-12-2026-c347-d453917.html"
     }
    ],
-   "term": "nguyễn thị ngọc hoa",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "crystal palace đấu với bournemouth",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-30T12:30+07:00",
+   "at": "2026-12-31T03:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Người đang khỏe mạnh có thể suy thận cấp bởi những thói quen này",
-     "url": "https://tuoitre.vn/nguoi-dang-khoe-manh-co-the-suy-than-cap-boi-nhung-thoi-quen-nay-10026122912451733.htm"
+     "source": "Tin tức 24h",
+     "title": "Video Ipswich Town - Chelsea: Đại thắng tưng bừng (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-ipswich-town-chelsea-dai-thang-tung-bung-ngoai-hang-anh-c48a1823613.html"
     }
    ],
-   "term": "suy thận",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "ipswich town đấu với chelsea",
+   "traffic": 500,
+   "traffic_label": "500+"
   },
   {
-   "at": "2026-12-30T12:20+07:00",
+   "at": "2026-12-31T03:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thanh Niên",
-     "title": "Công an Đà Nẵng mở chiến dịch 2 tháng truy quét tội phạm dịp Tết Đinh Mùi",
-     "url": "https://thanhnien.vn/cong-an-da-nang-mo-chien-dich-2-thang-truy-quet-toi-pham-dip-tet-dinh-mui-185261230191116361.htm"
+     "source": "bongda.com.vn",
+     "title": "Aston Villa 2-5 Liverpool: Ngược dòng ngoạn mục",
+     "url": "https://bongda.com.vn/aston-villa-2-5-liverpool-nguoc-dong-ngoan-muc-d860780.html"
     }
    ],
-   "term": "công an xã",
+   "term": "aston villa đấu với liverpool",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-30T10:50+07:00",
+   "at": "2026-12-31T02:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Những điểm mới, người dân cần biết khi đi công chứng từ 1-1-2027",
-     "url": "https://tuoitre.vn/video/nhung-diem-moi-nguoi-dan-can-biet-khi-di-cong-chung-tu-1-1-2027-205754.htm"
+     "source": "Báo Nghệ An",
+     "title": "Manchester United beat Sunderland but remain in 17th place.",
+     "url": "https://baonghean.vn/en/manchester-united-ha-sunderland-nhung-van-dung-thu-17-10358997.html"
     }
    ],
-   "term": "tiền lương",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "man utd vs sunderland",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-30T10:40+07:00",
+   "at": "2026-12-31T02:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tuổi Trẻ",
-     "title": "TP.HCM nâng cấp 4 trạm trung chuyển rác kín: Bớt mùi hôi, khu dân cư sạch hơn",
-     "url": "https://tuoitre.vn/tphcm-nang-cap-4-tram-trung-chuyen-rac-kin-bot-mui-hoi-khu-dan-cu-sach-hon-100261230095146021.htm"
+     "source": "Báo Nghệ An",
+     "title": "Ipswich vs Chelsea Live: Chelsea extend their lead to 0-3",
+     "url": "https://baonghean.vn/en/truc-tiep-ipswich-vs-chelsea-chelsea-noi-rong-cach-biet-0-3-10359002.html"
     }
    ],
-   "term": "chất thải",
+   "term": "epl",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-30T10:20+07:00",
+   "at": "2026-12-31T02:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Newcastle vs Nottm Forest: Sức ép từ hai biên, 02h30 ngày 31/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-newcastle-vs-nottm-forest-suc-ep-tu-hai-bien-02h30-ngay-31-12-2026-c347-d453953.html"
+    }
+   ],
+   "term": "newcastle đấu với nottm forest",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T01:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Bảo Ngọc Aerobic là ai, vì sao sở hữu kênh TikTok 1,7 triệu follow?",
-     "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/bao-ngoc-aerobic-la-ai-vi-sao-so-huu-kenh-tiktok-17-trieu-follow-c46a1823536.html"
+     "title": "Trực tiếp bóng đá MU - Sunderland: Fernandes nhân đôi cách biệt (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-sunderland-lan-dau-thang-2-tran-lien-tiep-ngoai-hang-anh-c48a1823570.html"
     }
    ],
-   "term": "bảo ngọc aerobic",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "man utd đấu với sunderland",
+   "traffic": 10000,
+   "traffic_label": "10000+"
   },
   {
-   "at": "2026-12-30T09:50+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Nữ diễn viên sinh năm 2005 đến từ Thanh Hoá đang bị ghét trên phim VTV",
-     "url": "https://vietnamnet.vn/nu-dien-vien-sinh-nam-2005-den-tu-thanh-hoa-tiep-tuc-bi-ghet-tren-phim-vtv-2589326.html"
-    }
-   ],
-   "term": "nữ diễn viên",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-30T09:30+07:00",
+   "at": "2026-12-31T00:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Vé máy bay Tết 70 triệu đồng, gia đình thuê ôtô tiết kiệm nửa tiền",
-     "url": "https://dantri.com.vn/kinh-doanh/ve-may-bay-tet-70-trieu-dong-gia-dinh-thue-oto-tiet-kiem-nua-tien-20261230153304128.htm"
+     "source": "Mirage News",
+     "title": "Mamdani, NYPD Chief Brief New Yorkers on New Year's Eve Safety",
+     "url": "https://www.miragenews.com/mamdani-nypd-chief-brief-new-yorkers-on-new-1801069/"
     }
    ],
-   "term": "tân sơn nhất",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "new year's eve",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ]
 }

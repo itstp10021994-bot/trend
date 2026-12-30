@@ -37,14 +37,14 @@
   ],
   "tuyển sinh lớp 10": [
    "tuyển sinh lớp 10 năm 2027",
+   "tuyển sinh lớp 10 năm 2027 thi mấy môn",
    "tuyển sinh lớp 10 trường thpt chuyên trần đại nghĩa",
    "tuyển sinh lớp 10 năm 2026 tphcm",
    "tuyển sinh lớp 10 trường marie curie hà nội",
    "tuyển sinh lớp 10 khánh hòa 2026 2027",
    "tuyển sinh lớp 10 tphcm 2027",
    "tuyển sinh lớp 10 thi mấy môn",
-   "tuyển sinh lớp 10 tphcm",
-   "tuyển sinh lớp 10 2026"
+   "tuyển sinh lớp 10 tphcm"
   ],
   "tuyển sinh lớp 6": [
    "tuyển sinh lớp 6 trần đại nghĩa 2026 2027",
@@ -102,16 +102,16 @@
    "học bổng trần đại nghĩa",
    "học bổng 179",
    "học bổng nghị định 179",
+   "học bổng trần đại nghĩa vĩnh long 2026",
    "học bổng stem chính phủ",
    "học bổng ueh",
-   "học bổng trần đại nghĩa vĩnh long 2026",
    "học bổng stem hust"
   ],
   "học phí": [
    "học phí hcmus",
    "học phí vinschool",
-   "học phí rmit",
    "học phí ueh",
+   "học phí rmit",
    "học phí đại học bách khoa hà nội",
    "học phí neu",
    "học phí vmu",
@@ -220,15 +220,14 @@
    "tuyển sinh 247",
    "tuyển sinh đại học dược hà nội 2022",
    "tuyển sinh ueh 2027",
-   "tuyển sinh đại học y hà nội 2027",
-   "tuyển sinh đại học dược hà nội 2022 filetype pdf",
    "tuyển sinh 2027",
+   "tuyển sinh đại học y hà nội năm 2027",
+   "tuyển sinh đại học dược hà nội 2022 filetype pdf",
    "tuyển sinh đại học năm 2027",
-   "tuyển sinh quân đội 2027",
-   "tuyển sinh đầu cấp"
+   "tuyển sinh đầu cấp",
+   "tuyển sinh đại học dược hà nội 2026"
   ],
   "điểm chuẩn": [
-   "điểm chuẩn ueh",
    "điểm chuẩn lớp 10 năm 2026",
    "điểm chuẩn neu",
    "điểm chuẩn lớp 10 năm 2026 hà nội",
@@ -236,6 +235,7 @@
    "điểm chuẩn hust",
    "điểm chuẩn neu 2026",
    "điểm chuẩn bách khoa",
+   "điểm chuẩn ueh",
    "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm"
   ]
  }
