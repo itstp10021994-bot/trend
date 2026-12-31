@@ -50,18 +50,18 @@
    "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-gplx-2026/id6740868842?uo=2"
   },
   {
-   "developer": "Trang Nguyen Thi Thuy",
-   "id": "6850975990",
-   "name": "My VinhUni: Đoàn Trường ĐHV",
-   "rank": 8,
-   "url": "https://apps.apple.com/vn/app/my-vinhuni-%C4%91o%C3%A0n-tr%C6%B0%E1%BB%9Dng-%C4%91hv/id6850975990?uo=2"
-  },
-  {
    "developer": "Moymer",
    "id": "1460579936",
    "name": "Falou - Fast language learning",
-   "rank": 9,
+   "rank": 8,
    "url": "https://apps.apple.com/vn/app/falou-fast-language-learning/id1460579936?uo=2"
+  },
+  {
+   "developer": "Trang Nguyen Thi Thuy",
+   "id": "6850975990",
+   "name": "My VinhUni: Đoàn Trường ĐHV",
+   "rank": 9,
+   "url": "https://apps.apple.com/vn/app/my-vinhuni-%C4%91o%C3%A0n-tr%C6%B0%E1%BB%9Dng-%C4%91hv/id6850975990?uo=2"
   },
   {
    "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
@@ -92,32 +92,32 @@
    "url": "https://apps.apple.com/vn/app/600-c%C3%A2u-l%C3%BD-thuy%E1%BA%BFt-gplx-2026/id1439523058?uo=2"
   },
   {
-   "developer": "Linh Nguyen",
-   "id": "1468400944",
-   "name": "Hanzii: Learn Chinese & HSK",
-   "rank": 14,
-   "url": "https://apps.apple.com/vn/app/hanzii-learn-chinese-hsk/id1468400944?uo=2"
-  },
-  {
    "developer": "Xuan Sang Cao",
    "id": "1658689120",
    "name": "Mô Phỏng Giao Thông 2026",
-   "rank": 15,
+   "rank": 14,
    "url": "https://apps.apple.com/vn/app/m%C3%B4-ph%E1%BB%8Fng-giao-th%C3%B4ng-2026/id1658689120?uo=2"
   },
   {
-   "developer": "Musea Journey",
-   "id": "6758188139",
-   "name": "Taptune: Play and Learn Music",
-   "rank": 16,
-   "url": "https://apps.apple.com/vn/app/taptune-play-and-learn-music/id6758188139?uo=2"
+   "developer": "Linh Nguyen",
+   "id": "1468400944",
+   "name": "Hanzii: Learn Chinese & HSK",
+   "rank": 15,
+   "url": "https://apps.apple.com/vn/app/hanzii-learn-chinese-hsk/id1468400944?uo=2"
   },
   {
    "developer": "IdeaLabs",
    "id": "6743074605",
    "name": "YayTalk: Learn & Speak English",
-   "rank": 17,
+   "rank": 16,
    "url": "https://apps.apple.com/vn/app/yaytalk-learn-speak-english/id6743074605?uo=2"
+  },
+  {
+   "developer": "Musea Journey",
+   "id": "6758188139",
+   "name": "Taptune: Play and Learn Music",
+   "rank": 17,
+   "url": "https://apps.apple.com/vn/app/taptune-play-and-learn-music/id6758188139?uo=2"
   },
   {
    "developer": "HELLOTALK FOREIGN LANGUAGE EXCHANGE LEARNING TALK CHAT APP",
@@ -190,18 +190,18 @@
    "url": "https://apps.apple.com/vn/app/quizlet-ai-powered-flashcards/id546473125?uo=2"
   },
   {
-   "developer": "Vinh Nguyen",
-   "id": "6743336335",
-   "name": "Ôn Thi 250 Câu GPLX A1",
-   "rank": 28,
-   "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-250-c%C3%A2u-gplx-a1/id6743336335?uo=2"
-  },
-  {
    "developer": "Trường Học Việt",
    "id": "1041276434",
    "name": "VIETSCHOOL all in one",
-   "rank": 29,
+   "rank": 28,
    "url": "https://apps.apple.com/vn/app/vietschool-all-in-one/id1041276434?uo=2"
+  },
+  {
+   "developer": "Vinh Nguyen",
+   "id": "6743336335",
+   "name": "Ôn Thi 250 Câu GPLX A1",
+   "rank": 29,
+   "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-250-c%C3%A2u-gplx-a1/id6743336335?uo=2"
   },
   {
    "developer": "4ENGLISH TECHNOLOGY CO.,LTD",
@@ -225,39 +225,39 @@
    "url": "https://apps.apple.com/vn/app/olm/id6497209326?uo=2"
   },
   {
-   "developer": "ALADANH ONLINE EDUCATIONAL TECHNOLOGY",
-   "id": "6446349611",
-   "name": "Moon.vn - App học online!",
-   "rank": 33,
-   "url": "https://apps.apple.com/vn/app/moon-vn-app-h%E1%BB%8Dc-online/id6446349611?uo=2"
-  },
-  {
    "developer": "QUANG ICH SOFTWARE JOINT STOCK COMPANY",
    "id": "6503183494",
    "name": "eNetViet Học sinh",
-   "rank": 34,
+   "rank": 33,
    "url": "https://apps.apple.com/vn/app/enetviet-h%E1%BB%8Dc-sinh/id6503183494?uo=2"
+  },
+  {
+   "developer": "ALADANH ONLINE EDUCATIONAL TECHNOLOGY",
+   "id": "6446349611",
+   "name": "Moon.vn - App học online!",
+   "rank": 34,
+   "url": "https://apps.apple.com/vn/app/moon-vn-app-h%E1%BB%8Dc-online/id6446349611?uo=2"
+  },
+  {
+   "developer": "VNP GROUP",
+   "id": "6746228360",
+   "name": "VocaMax: Learn English",
+   "rank": 35,
+   "url": "https://apps.apple.com/vn/app/vocamax-learn-english/id6746228360?uo=2"
   },
   {
    "developer": "Thang Le",
    "id": "6753064856",
    "name": "TFlat: Learn Translate English",
-   "rank": 35,
+   "rank": 36,
    "url": "https://apps.apple.com/vn/app/tflat-learn-translate-english/id6753064856?uo=2"
   },
   {
    "developer": "VIETTEL BUSINESS SOLUTIONS CORPORATION – BRANCH OF VIETTEL GROUP",
    "id": "1526783336",
    "name": "K12Online",
-   "rank": 36,
-   "url": "https://apps.apple.com/vn/app/k12online/id1526783336?uo=2"
-  },
-  {
-   "developer": "VNP GROUP",
-   "id": "6746228360",
-   "name": "VocaMax: Learn English",
    "rank": 37,
-   "url": "https://apps.apple.com/vn/app/vocamax-learn-english/id6746228360?uo=2"
+   "url": "https://apps.apple.com/vn/app/k12online/id1526783336?uo=2"
   },
   {
    "developer": "Beijing Hortor Interactive Technology Co., Ltd.",
@@ -281,18 +281,18 @@
    "url": "https://apps.apple.com/vn/app/openquiz-ai-vocabulary-quiz/id6767530658?uo=2"
   },
   {
-   "developer": "CEM SOFTWARE LTD",
-   "id": "6770892796",
-   "name": "CubeLab: Scan, Solve & Learn",
-   "rank": 41,
-   "url": "https://apps.apple.com/vn/app/cubelab-scan-solve-learn/id6770892796?uo=2"
-  },
-  {
    "developer": "TRUONG GIANG VU",
    "id": "1539256137",
    "name": "Ôn thi Bằng lái xe máy A1, A",
-   "rank": 42,
+   "rank": 41,
    "url": "https://apps.apple.com/vn/app/%C3%B4n-thi-b%E1%BA%B1ng-l%C3%A1i-xe-m%C3%A1y-a1-a/id1539256137?uo=2"
+  },
+  {
+   "developer": "CEM SOFTWARE LTD",
+   "id": "6770892796",
+   "name": "CubeLab: Scan, Solve & Learn",
+   "rank": 42,
+   "url": "https://apps.apple.com/vn/app/cubelab-scan-solve-learn/id6770892796?uo=2"
   },
   {
    "developer": "Astra AI d.o.o.",
@@ -770,7 +770,7 @@
   },
   "2026-12-31": {
    "1002043426": 49,
-   "1041276434": 29,
+   "1041276434": 28,
    "1083804886": 23,
    "1191770148": 19,
    "1226361488": 50,
@@ -778,45 +778,45 @@
    "1439523058": 13,
    "1448464007": 5,
    "1449106995": 24,
-   "1460579936": 9,
-   "1468400944": 14,
+   "1460579936": 8,
+   "1468400944": 15,
    "1506873010": 44,
-   "1526783336": 36,
-   "1539256137": 42,
+   "1526783336": 37,
+   "1539256137": 41,
    "1542571008": 6,
    "1567885193": 20,
    "1596868497": 38,
-   "1658689120": 15,
+   "1658689120": 14,
    "546473125": 27,
    "557130558": 18,
    "570060128": 3,
-   "6446349611": 33,
+   "6446349611": 34,
    "6449217947": 47,
    "6450110383": 48,
    "6478287397": 11,
    "6497209326": 32,
-   "6503183494": 34,
+   "6503183494": 33,
    "6740264450": 26,
    "6740868842": 7,
-   "6743074605": 17,
-   "6743336335": 28,
+   "6743074605": 16,
+   "6743336335": 29,
    "6744363860": 22,
-   "6746228360": 37,
+   "6746228360": 35,
    "6751030141": 43,
-   "6753064856": 35,
+   "6753064856": 36,
    "6757380843": 10,
-   "6758188139": 16,
+   "6758188139": 17,
    "6763202537": 2,
    "6767530658": 40,
    "6770794635": 39,
-   "6770892796": 41,
+   "6770892796": 42,
    "6775767149": 12,
    "6786938841": 30,
    "6816476445": 46,
    "6817995111": 21,
    "6842394852": 1,
    "6850518756": 25,
-   "6850975990": 8,
+   "6850975990": 9,
    "715394226": 4,
    "924620788": 45
   }
