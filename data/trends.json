@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-31T09:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Giá vàng hôm nay 31/12: Vàng thế giới giảm không phanh",
-     "url": "https://www.24h.com.vn/kinh-doanh/gia-vang-hom-nay-31-12-vang-the-gioi-giam-khong-phanh-c161a1823638.html"
-    }
-   ],
-   "term": "giá vàng bảo tín minh châu",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T09:30+07:00",
-   "education": false,
+   "at": "2026-12-31T17:20+07:00",
+   "education": true,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Nhạc sĩ Phạm Tuyên 'Chiếc đèn ông sao' qua đời",
-     "url": "https://vnexpress.net/nhac-si-pham-tuyen-chiec-den-ong-sao-qua-doi-5162111.html"
+     "title": "Dấu ấn 'Hành trình tiên phong - Ươm mầm xanh' của Tiền Phong Nam",
+     "url": "https://vnexpress.net/dau-an-hanh-trinh-tien-phong-uom-mam-xanh-cua-tien-phong-nam-5161835.html"
     }
    ],
-   "term": "phạm tuyên",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-31T08:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Việt Báo",
-     "title": "Tết của người đang mang nợ: Khi niềm vui phải nhường chỗ cho những khoản phải trả",
-     "url": "https://vietbao.vn/tet-cua-nguoi-dang-mang-no-khi-niem-vui-phai-nhuong-cho-cho-nhung-khoan-phai-tra-620476.html"
-    }
-   ],
-   "term": "tết",
+   "term": "tiền phong",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-31T08:40+07:00",
+   "at": "2026-12-31T17:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "CafeF",
-     "title": "Tỉnh Bách Nhiên trở thành tâm điểm bàn tán",
-     "url": "https://cafef.vn/tinh-bach-nhien-tro-thanh-tam-diem-ban-tan-188261230144818905.chn"
+     "source": "Thể Thao 247",
+     "title": "Nhận định Central Coast Mariners vs Melbourne City: Cuộc chiến bóng hai, 15h00 ngày 31/12/2026",
+     "url": "https://thethao247.vn/395-nhan-dinh-central-coast-mariners-vs-melbourne-city-cuoc-chien-bong-hai-15h00-ngay-31-12-2026-c366-d453919.html"
     }
    ],
-   "term": "tỉnh bách nhiên",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "thứ hạng của central coast mariners gặp melbourne city",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-31T08:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Những quy định mới trong 2026 thay đổi cách lái xe trên cao tốc",
-     "url": "https://vnexpress.net/nhung-quy-dinh-moi-trong-2026-thay-doi-cach-lai-xe-tren-cao-toc-5161807.html"
-    }
-   ],
-   "term": "lái xe",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-31T08:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Nhà xã hội Vinhomes ở Hưng Yên đủ điều kiện bán, có căn chưa đến 600 triệu",
-     "url": "https://dantri.com.vn/bat-dong-san/nha-xa-hoi-vinhomes-o-hung-yen-du-dieu-kien-ban-co-can-chua-den-600-trieu-20261230185603834.htm"
-    }
-   ],
-   "term": "nhà ở xã hội",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T08:20+07:00",
+   "at": "2026-12-31T16:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "NATO chia rẽ sâu sắc quanh đề xuất đánh chặn tên lửa Nga trên bầu trời Ukraina",
-     "url": "https://laodong.vn/the-gioi/nato-chia-re-sau-sac-quanh-de-xuat-danh-chan-ten-lua-nga-tren-bau-troi-ukraina-1825482.ldo"
+     "title": "Kết quả xổ số miền Nam ngày 30.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-ngay-3012-1825253.ldo"
     }
    ],
-   "term": "nato",
+   "term": "so xo hom nay",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2026-12-31T16:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Văn nghệ quân đội",
+     "title": "kết quả xổ số miền nam ngày 14 tháng 6 dương lịch - Ứng dụng trên Google Play",
+     "url": "http://vannghequandoi.com.vn/diemdanh-20261230/ket-qua-xo-so-mien-nam-ngay-14-thang-6-duong-lich/"
+    }
+   ],
+   "term": "xổ số miền nam minh ngọc",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-31T07:50+07:00",
+   "at": "2026-12-31T16:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Giải mã phong độ khủng của Rashford, Pochettino tìm ra công thức hồi sinh MU?",
-     "url": "https://www.24h.com.vn/bong-da/giai-ma-phong-do-khung-cua-rashford-pochettino-tim-ra-cong-thuc-hoi-sinh-mu-c48a1823611.html"
+     "source": "Tuổi Trẻ Cười",
+     "title": "Giao thừa 2026 của hội 'deadline ngập mặt'",
+     "url": "https://cuoi.tuoitre.vn/giao-thua-2026-cua-hoi-deadline-ngap-mat-100261228170136624.htm"
     }
    ],
-   "term": "luke shaw",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "giao thừa 2026",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-31T07:40+07:00",
+   "at": "2026-12-31T15:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Bắt tạm giam Phó Giám đốc trung tâm đăng kiểm ở Thái Nguyên",
-     "url": "https://vietnamnet.vn/bat-tam-giam-pho-giam-doc-trung-tam-dang-kiem-o-thai-nguyen-2589971.html"
+     "source": "Melbourne City",
+     "title": "TEAM NEWS: Squads confirmed for New Year’s Eve doubleheader",
+     "url": "https://melbournecityfc.com.au/news/20261230-team-news/"
     }
    ],
-   "term": "giám đốc",
+   "term": "melbourne city fc",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-31T07:40+07:00",
+   "at": "2026-12-31T15:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
-     "url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html"
+     "source": "Laodong.vn",
+     "title": "Triệt phá đường dây đánh bạc hơn 1.000 tỉ đồng mỗi tháng",
+     "url": "https://laodong.vn/phap-luat/triet-pha-duong-day-danh-bac-hon-1000-ti-dong-moi-thang-1825717.ldo"
     }
    ],
-   "term": "câu lạc bộ bóng đá al-hilal",
+   "term": "đánh bạc",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-31T15:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnEconomy",
+     "title": "Thiếp chúc mừng năm mới Đinh Mùi 2027 của Tổng Bí thư, Chủ tịch nước Tô Lâm",
+     "url": "https://vneconomy.vn/thiep-chuc-mung-nam-moi-dinh-mui-2027-cua-tong-bi-thu-chu-tich-nuoc-to-lam.htm"
+    }
+   ],
+   "term": "chúc mừng năm mới 2027",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T15:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "chinhsachcuocsong.vnanet.vn",
+     "title": "Thúc đẩy đầu tư các công trình trọng điểm",
+     "url": "https://chinhsachcuocsong.vnanet.vn/thuc-day-dau-tu-cac-cong-trinh-trong-diem/106173.html"
+    }
+   ],
+   "term": "tây ninh",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T14:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Người Quan Sát",
+     "title": "Trao danh hiệu Anh hùng Lao động cho vị Đại tá từng giúp Viettel làm chủ nhiều vũ khí chiến lược công nghệ cao",
+     "url": "https://nguoiquansat.vn/trao-danh-hieu-anh-hung-lao-dong-cho-vi-dai-ta-tung-giup-viettel-lam-chu-nhieu-vu-khi-chien-luoc-cong-nghe-cao-336160.html"
+    }
+   ],
+   "term": "anh hùng lao động",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -510,6 +510,25 @@
    "traffic": 200,
    "traffic_label": "200+"
   },
+  "tiền phong": {
+   "at": "2026-12-31T17:20+07:00",
+   "education": true,
+   "first_seen": "2026-12-31T17:49+07:00",
+   "last_seen": "2026-12-31T17:49+07:00",
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Dấu ấn 'Hành trình tiên phong - Ươm mầm xanh' của Tiền Phong Nam",
+     "url": "https://vnexpress.net/dau-an-hanh-trinh-tien-phong-uom-mam-xanh-cua-tien-phong-nam-5161835.html"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "tiền phong",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
   "trường học": {
    "at": "2026-12-25T18:00+07:00",
    "education": true,
@@ -571,138 +590,138 @@
  },
  "hcm": [
   {
-   "at": "2026-12-31T08:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Từ 1-1-2027, hộ kinh doanh được chọn cách tính thuế, căn cứ vào đâu?",
-     "url": "https://tuoitre.vn/tu-1-1-2027-ho-kinh-doanh-duoc-chon-cach-tinh-thue-can-cu-vao-dau-100261231080333466.htm"
-    }
-   ],
-   "term": "kê khai thuế",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T08:00+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Những hành vi khiến quyết định bổ nhiệm giáo sư, phó giáo sư bị hủy bỏ từ năm 2027",
-     "url": "https://laodong.vn/giao-duc/nhung-hanh-vi-khien-quyet-dinh-bo-nhiem-giao-su-pho-giao-su-bi-huy-bo-tu-nam-2027-1825191.ldo"
-    }
-   ],
-   "term": "giáo sư",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T07:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "NSND Công Lý xấu hổ khi chụp ảnh với vợ cũ",
-     "url": "https://cafef.vn/nsnd-cong-ly-xau-ho-khi-chup-anh-voi-vo-cu-18826123010280188.chn"
-    }
-   ],
-   "term": "công lý",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T07:20+07:00",
+   "at": "2026-12-31T16:50+07:00",
    "education": false,
    "news": [],
-   "term": "cầu lạc bộ bóng đá west bromwich albion",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Giá xăng dầu bán lẻ sáng nay 31.12",
-     "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-sang-nay-3112-1825468.ldo"
-    }
-   ],
-   "term": "xăng",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-31T06:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "General Secretary, President chairs conference to summarize Party building organization work",
-     "url": "https://news.laodong.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-chu-tri-hoi-nghi-tong-ket-cong-tac-to-chuc-xay-dung-dang-1823996.ldo"
-    }
-   ],
-   "term": "ủy ban kiểm tra trung ương đảng cộng sản việt nam",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T06:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Công an thông báo tới những người hay chuyển khoản cho shipper khi mua hàng online",
-     "url": "https://cafef.vn/cong-an-thong-bao-toi-nhung-nguoi-hay-chuyen-khoan-cho-shipper-khi-mua-hang-online-188261230152335865.chn"
-    }
-   ],
-   "term": "chuyển khoản",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2026-12-31T05:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "TP.HCM đồng loạt ra mắt bốn cơ sở mới của các bệnh viện lớn, người dân đỡ phải đi xa khám chữa bệnh",
-     "url": "https://tuoitre.vn/tphcm-dong-loat-ra-mat-bon-co-so-2-cua-cac-benh-vien-lon-nguoi-dan-do-di-xa-kham-chua-benh-100261230072023152.htm"
-    }
-   ],
-   "term": "bệnh viện",
+   "term": "xổ số miền trung thứ năm hàng tuần",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-31T05:50+07:00",
+   "at": "2026-12-31T16:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Thể Thao 247",
-     "title": "Nhận định Coventry vs Brentford: Bịt khoảng trống sau lưng, 02h30 ngày 31/12/2026",
-     "url": "https://thethao247.vn/395-nhan-dinh-coventry-vs-brentford-bit-khoang-trong-sau-lung-02h30-ngay-31-12-2026-c347-d453916.html"
+     "source": "Tạp chí Văn nghệ quân đội",
+     "title": "kết quả xổ số miền nam ngày 14 tháng 6 dương lịch - Ứng dụng trên Google Play",
+     "url": "http://vannghequandoi.com.vn/diemdanh-20261230/ket-qua-xo-so-mien-nam-ngay-14-thang-6-duong-lich/"
     }
    ],
-   "term": "thứ hạng của coventry gặp brentford",
+   "term": "xổ số minh ngọc - miền nam",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-31T05:40+07:00",
+   "at": "2026-12-31T16:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Aston Villa - Liverpool: Ôm hận thẻ đỏ, điên rồ 7 bàn (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-aston-villa-liverpool-om-han-the-do-dien-ro-7-ban-ngoai-hang-anh-c48a1823614.html"
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Bắc hôm nay ngày 31/12/2026: XSMB thứ Năm 31/12",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-31-12-2026-2590104.html"
     }
    ],
-   "term": "thứ hạng của aston villa gặp liverpool",
-   "traffic": 5000,
-   "traffic_label": "5000+"
+   "term": "xs",
+   "traffic": 10000,
+   "traffic_label": "10000+"
+  },
+  {
+   "at": "2026-12-31T13:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CafeF",
+     "title": "Khoan 4 giếng thăm dò, phát hiện mỏ dầu 4 tỷ thùng ở giữa khu đất rộng 8.773 km2",
+     "url": "https://cafef.vn/khoan-4-gieng-tham-do-phat-hien-mo-dau-4-ty-thung-o-giua-khu-dat-rong-8773-km2-188261231002801334.chn"
+    }
+   ],
+   "term": "mỏ dầu",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T12:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Chủ Facebook Tần Nguyễn bị tạm giữ",
+     "url": "https://vnexpress.net/chu-facebook-tan-nguyen-bi-tam-giu-5162267.html"
+    }
+   ],
+   "term": "tần nguyễn",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2026-12-31T12:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Triệt phá đường dây mua bán 80.000 hóa đơn khống trị giá 100.000 tỷ đồng",
+     "url": "https://dantri.com.vn/phap-luat/triet-pha-duong-day-mua-ban-80000-hoa-don-khong-tri-gia-100000-ty-dong-20261231103405985.htm"
+    }
+   ],
+   "term": "hóa đơn",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-31T11:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Chiến sự Ukraine 31/12: Gọng kìm siết chặt \"yết hầu\" Velykyi Burluk",
+     "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-3112-gong-kim-siet-chat-yet-hau-velykyi-burluk-20261231113519556.htm"
+    }
+   ],
+   "term": "ukraina",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T11:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Điện tử An ninh Thủ đô",
+     "title": "Từ 1-1-2027: Cấm xe máy công nghệ chạy xăng và xe tải từ 3,5 tấn diesel vào Vùng phát thải thấp",
+     "url": "https://anninhthudo.vn/tu-1-1-2027-cam-xe-may-cong-nghe-chay-xang-va-xe-tai-tu-35-tan-diesel-vao-vung-phat-thai-thap-post682163.antd"
+    }
+   ],
+   "term": "vùng phát thải thấp",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2026-12-31T11:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Từ 1/1/2027, Cục CSGT giám sát trực tuyến kỳ thi sát hạch lái xe",
+     "url": "https://dantri.com.vn/thoi-su/tu-112027-cuc-csgt-giam-sat-truc-tuyen-ky-thi-sat-hach-lai-xe-20261231143656531.htm"
+    }
+   ],
+   "term": "lái xe",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-31T10:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Phạm Tuyên - người viết nhạc cho tuổi thơ và đất nước",
+     "url": "https://vnexpress.net/pham-tuyen-nguoi-viet-nhac-cho-tuoi-tho-va-dat-nuoc-5162166.html"
+    }
+   ],
+   "term": "nhạc sĩ phạm tuyên",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ]
 }
