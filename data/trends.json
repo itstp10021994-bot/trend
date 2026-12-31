@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2026-12-31T17:20+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Dấu ấn 'Hành trình tiên phong - Ươm mầm xanh' của Tiền Phong Nam",
-     "url": "https://vnexpress.net/dau-an-hanh-trinh-tien-phong-uom-mam-xanh-cua-tien-phong-nam-5161835.html"
-    }
-   ],
-   "term": "tiền phong",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T17:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thể Thao 247",
-     "title": "Nhận định Central Coast Mariners vs Melbourne City: Cuộc chiến bóng hai, 15h00 ngày 31/12/2026",
-     "url": "https://thethao247.vn/395-nhan-dinh-central-coast-mariners-vs-melbourne-city-cuoc-chien-bong-hai-15h00-ngay-31-12-2026-c366-d453919.html"
-    }
-   ],
-   "term": "thứ hạng của central coast mariners gặp melbourne city",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2026-12-31T16:40+07:00",
+   "at": "2027-01-01T00:50+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số miền Nam ngày 30.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-ngay-3012-1825253.ldo"
+     "title": "Giá xăng dầu tăng mạnh, có loại tăng 2.152 đồng/lít",
+     "url": "https://laodong.vn/thi-truong/gia-xang-dau-tang-manh-co-loai-tang-2152-donglit-1825745.ldo"
     }
    ],
-   "term": "so xo hom nay",
-   "traffic": 20000,
-   "traffic_label": "20000+"
+   "term": "giá xăng hôm nay",
+   "traffic": 10000,
+   "traffic_label": "10000+"
   },
   {
-   "at": "2026-12-31T16:30+07:00",
+   "at": "2027-01-01T00:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Văn nghệ quân đội",
-     "title": "kết quả xổ số miền nam ngày 14 tháng 6 dương lịch - Ứng dụng trên Google Play",
-     "url": "http://vannghequandoi.com.vn/diemdanh-20261230/ket-qua-xo-so-mien-nam-ngay-14-thang-6-duong-lich/"
+     "source": "Tournament of Roses",
+     "title": "Weather Updates",
+     "url": "https://tournamentofroses.com/weather-updates/"
     }
    ],
-   "term": "xổ số miền nam minh ngọc",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "new year's day",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   },
   {
-   "at": "2026-12-31T16:30+07:00",
+   "at": "2027-01-01T00:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tuổi Trẻ Cười",
-     "title": "Giao thừa 2026 của hội 'deadline ngập mặt'",
-     "url": "https://cuoi.tuoitre.vn/giao-thua-2026-cua-hoi-deadline-ngap-mat-100261228170136624.htm"
+     "source": "GAMINGbible",
+     "title": "Fallout 4 secret ending discovered over 10 years since launch",
+     "url": "https://www.gamingbible.com/news/fallout-4-secret-ending-discovered-882506-20261229"
     }
    ],
-   "term": "giao thừa 2026",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T15:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Melbourne City",
-     "title": "TEAM NEWS: Squads confirmed for New Year’s Eve doubleheader",
-     "url": "https://melbournecityfc.com.au/news/20261230-team-news/"
-    }
-   ],
-   "term": "melbourne city fc",
+   "term": "fo4",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2026-12-31T15:20+07:00",
+   "at": "2027-01-01T00:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "80 Level",
+     "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
+     "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years"
+    }
+   ],
+   "term": "epic game",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T00:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Pháo hoa rực rỡ chào năm mới 2027",
+     "url": "https://dantri.com.vn/thoi-su/phao-hoa-ruc-ro-chao-nam-moi-2027-20261231150646211.htm"
+    }
+   ],
+   "term": "ngày đầu năm mới",
+   "traffic": 50000,
+   "traffic_label": "50000+"
+  },
+  {
+   "at": "2026-12-31T23:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+     "title": "Lịch phát sóng VTV1 mới nhất hôm nay 31/12/2026",
+     "url": "https://doanhnghiepkinhtexanh.vn/lich-phat-song-vtv1-moi-nhat-hom-nay-31122026-a58489.html"
+    }
+   ],
+   "term": "vtv1",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-31T23:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "CBS Sports",
+     "title": "New Year's resolutions for every college football team ranked in the final CFP Top 25 heading into 2027",
+     "url": "https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/"
+    }
+   ],
+   "term": "new year",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T23:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Decider",
+     "title": "Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids",
+     "url": "https://decider.com/2026/12/31/netflix-new-years-eve-countdown-kids-2027-free-nye-countdown-kids-youtube/"
+    }
+   ],
+   "term": "count down",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T23:50+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Triệt phá đường dây đánh bạc hơn 1.000 tỉ đồng mỗi tháng",
-     "url": "https://laodong.vn/phap-luat/triet-pha-duong-day-danh-bac-hon-1000-ti-dong-moi-thang-1825717.ldo"
+     "title": "Giá vàng thế giới hôm nay 31.12: Cú bứt phá cuối năm",
+     "url": "https://laodong.vn/ban-tin/gia-vang-the-gioi-hom-nay-3112-cu-but-pha-cuoi-nam-1825869.ldo"
     }
    ],
-   "term": "đánh bạc",
+   "term": "hôm nay",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2026-12-31T15:10+07:00",
+   "at": "2026-12-31T23:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnEconomy",
-     "title": "Thiếp chúc mừng năm mới Đinh Mùi 2027 của Tổng Bí thư, Chủ tịch nước Tô Lâm",
-     "url": "https://vneconomy.vn/thiep-chuc-mung-nam-moi-dinh-mui-2027-cua-tong-bi-thu-chu-tich-nuoc-to-lam.htm"
+     "source": "Báo VietNamNet",
+     "title": "Five unmissable places to explore in Hanoi over New Year 2027",
+     "url": "https://vietnamnet.vn/en/five-unmissable-places-to-explore-in-hanoi-over-new-year-2027-2589993.html"
     }
    ],
-   "term": "chúc mừng năm mới 2027",
+   "term": "new year countdown",
    "traffic": 200,
    "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T15:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "chinhsachcuocsong.vnanet.vn",
-     "title": "Thúc đẩy đầu tư các công trình trọng điểm",
-     "url": "https://chinhsachcuocsong.vnanet.vn/thuc-day-dau-tu-cac-cong-trinh-trong-diem/106173.html"
-    }
-   ],
-   "term": "tây ninh",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T14:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Người Quan Sát",
-     "title": "Trao danh hiệu Anh hùng Lao động cho vị Đại tá từng giúp Viettel làm chủ nhiều vũ khí chiến lược công nghệ cao",
-     "url": "https://nguoiquansat.vn/trao-danh-hieu-anh-hung-lao-dong-cho-vi-dai-ta-tung-giup-viettel-lam-chu-nhieu-vu-khi-chien-luoc-cong-nghe-cao-336160.html"
-    }
-   ],
-   "term": "anh hùng lao động",
-   "traffic": 500,
-   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -590,138 +590,144 @@
  },
  "hcm": [
   {
-   "at": "2026-12-31T16:50+07:00",
-   "education": false,
-   "news": [],
-   "term": "xổ số miền trung thứ năm hàng tuần",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-31T16:50+07:00",
+   "at": "2027-01-01T00:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Văn nghệ quân đội",
-     "title": "kết quả xổ số miền nam ngày 14 tháng 6 dương lịch - Ứng dụng trên Google Play",
-     "url": "http://vannghequandoi.com.vn/diemdanh-20261230/ket-qua-xo-so-mien-nam-ngay-14-thang-6-duong-lich/"
+     "source": "Tournament of Roses",
+     "title": "Weather Updates",
+     "url": "https://tournamentofroses.com/weather-updates/"
     }
    ],
-   "term": "xổ số minh ngọc - miền nam",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T16:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Bắc hôm nay ngày 31/12/2026: XSMB thứ Năm 31/12",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-31-12-2026-2590104.html"
-    }
-   ],
-   "term": "xs",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2026-12-31T13:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Khoan 4 giếng thăm dò, phát hiện mỏ dầu 4 tỷ thùng ở giữa khu đất rộng 8.773 km2",
-     "url": "https://cafef.vn/khoan-4-gieng-tham-do-phat-hien-mo-dau-4-ty-thung-o-giua-khu-dat-rong-8773-km2-188261231002801334.chn"
-    }
-   ],
-   "term": "mỏ dầu",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T12:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Chủ Facebook Tần Nguyễn bị tạm giữ",
-     "url": "https://vnexpress.net/chu-facebook-tan-nguyen-bi-tam-giu-5162267.html"
-    }
-   ],
-   "term": "tần nguyễn",
+   "term": "new year's day",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-31T12:00+07:00",
+   "at": "2027-01-01T00:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Triệt phá đường dây mua bán 80.000 hóa đơn khống trị giá 100.000 tỷ đồng",
-     "url": "https://dantri.com.vn/phap-luat/triet-pha-duong-day-mua-ban-80000-hoa-don-khong-tri-gia-100000-ty-dong-20261231103405985.htm"
+     "source": "Decider",
+     "title": "Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids",
+     "url": "https://decider.com/2026/12/31/netflix-new-years-eve-countdown-kids-2027-free-nye-countdown-kids-youtube/"
     }
    ],
-   "term": "hóa đơn",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-31T11:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Chiến sự Ukraine 31/12: Gọng kìm siết chặt \"yết hầu\" Velykyi Burluk",
-     "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-3112-gong-kim-siet-chat-yet-hau-velykyi-burluk-20261231113519556.htm"
-    }
-   ],
-   "term": "ukraina",
+   "term": "count down",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2026-12-31T11:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Điện tử An ninh Thủ đô",
-     "title": "Từ 1-1-2027: Cấm xe máy công nghệ chạy xăng và xe tải từ 3,5 tấn diesel vào Vùng phát thải thấp",
-     "url": "https://anninhthudo.vn/tu-1-1-2027-cam-xe-may-cong-nghe-chay-xang-va-xe-tai-tu-35-tan-diesel-vao-vung-phat-thai-thap-post682163.antd"
-    }
-   ],
-   "term": "vùng phát thải thấp",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2026-12-31T11:00+07:00",
+   "at": "2027-01-01T00:10+07:00",
    "education": false,
    "news": [
     {
      "source": "Báo Dân trí",
-     "title": "Từ 1/1/2027, Cục CSGT giám sát trực tuyến kỳ thi sát hạch lái xe",
-     "url": "https://dantri.com.vn/thoi-su/tu-112027-cuc-csgt-giam-sat-truc-tuyen-ky-thi-sat-hach-lai-xe-20261231143656531.htm"
+     "title": "Pháo hoa rực rỡ chào năm mới 2027",
+     "url": "https://dantri.com.vn/thoi-su/phao-hoa-ruc-ro-chao-nam-moi-2027-20261231150646211.htm"
     }
    ],
-   "term": "lái xe",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "ngày đầu năm mới",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
-   "at": "2026-12-31T10:30+07:00",
+   "at": "2027-01-01T00:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Australia mở đại tiệc pháo hoa ở Sydney đón năm mới 2027",
+     "url": "https://dantri.com.vn/the-gioi/australia-mo-dai-tiec-phao-hoa-o-sydney-don-nam-moi-2027-20261231113616465.htm"
+    }
+   ],
+   "term": "giờ việt nam",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T23:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "80 Level",
+     "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
+     "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years"
+    }
+   ],
+   "term": "epic game",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T23:10+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Phạm Tuyên - người viết nhạc cho tuổi thơ và đất nước",
-     "url": "https://vnexpress.net/pham-tuyen-nguoi-viet-nhac-cho-tuoi-tho-va-dat-nuoc-5162166.html"
+     "title": "Nho 12 trái hút khách nhờ trào lưu cầu may năm mới",
+     "url": "https://vnexpress.net/nho-12-trai-hut-khach-nho-trao-luu-cau-may-nam-moi-5161858.html"
     }
    ],
-   "term": "nhạc sĩ phạm tuyên",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "ăn nho giao thừa",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-31T22:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Chương trình truyền hình tôn vinh người làm khoa học công nghệ",
+     "url": "https://vnexpress.net/chuong-trinh-truyen-hinh-ton-vinh-nguoi-lam-khoa-hoc-cong-nghe-5162258.html"
+    }
+   ],
+   "term": "vtvgo",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2026-12-31T22:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Al Kholood vs Al Hazem, 22h10 ngày 31/12: Phấn đấu vào Top 6",
+     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-kholood-vs-al-hazem-22h10-ngay-31-12-5360312612.html"
+    }
+   ],
+   "term": "al-kholood club đấu với al-hazm",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2026-12-31T21:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnEconomy",
+     "title": "Thiệp chúc mừng năm mới Đinh Mùi 2027 của Tổng Bí thư, Chủ tịch nước Tô Lâm",
+     "url": "https://vneconomy.vn/tag/thiep-chuc-mung-nam-moi-dinh-mui-2027-cua-tong-bi-thu-chu-tich-nuoc-to-lam"
+    }
+   ],
+   "term": "chúc mừng năm mới",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2026-12-31T19:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "4 sản phẩm Zalo được vinh danh giải 'Make in Viet Nam 2026'",
+     "url": "https://vnexpress.net/4-san-pham-zalo-duoc-vinh-danh-giai-make-in-viet-nam-2026-5161833.html"
+    }
+   ],
+   "term": "fpt play",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ]
 }
