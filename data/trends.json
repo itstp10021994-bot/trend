@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2027-01-01T14:00+07:00",
+   "at": "2027-01-01T22:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "CNN",
-     "title": "Trump declines to rule out sending troops into Cuba",
-     "url": "https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Al Nassr vs Al Hilal, 23h30 ngày 1/1: Chia điểm ngày đầu năm",
+     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-nassr-vs-al-hilal-23h30-ngay-1-1-chia-diem-ngay-dau-nam-5361392612.html"
     }
    ],
-   "term": "trump cuba",
+   "term": "al-nassr đấu với al hilal",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2027-01-01T22:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The Guardian",
+     "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live"
+    }
+   ],
+   "term": "west ham",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T13:30+07:00",
+   "at": "2027-01-01T22:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "E! News",
-     "title": "MrBeast Reveals How Much Money He Made From First-Ever YouTube Video to Hit 1 Billion Views",
-     "url": "https://www.eonline.com/news/1439139/mrbeast-reveals-money-made-on-youtube-from-first-video-with-1-billion-views"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Southampton vs Cardiff, 22h00 ngày 1/1: Chặn đà sa sút",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-southampton-vs-cardiff-22h00-ngay-1-1-chan-da-sa-sut-5361252612.html"
     }
    ],
-   "term": "mrbeast",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T13:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Điện tử An ninh Thủ đô",
-     "title": "Từ 1-1-2027: Cấm xe máy công nghệ chạy xăng và xe tải từ 3,5 tấn diesel vào Vùng phát thải thấp",
-     "url": "https://anninhthudo.vn/tu-1-1-2027-cam-xe-may-cong-nghe-chay-xang-va-xe-tai-tu-35-tan-diesel-vao-vung-phat-thai-thap-post682163.antd"
-    }
-   ],
-   "term": "khí thải",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T13:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Loại cây thơm nức mũi, hay dùng khi hấp cá được đưa vào danh sách 100 cây dược liệu trọng điểm",
-     "url": "https://www.24h.com.vn/an-choi/loai-cay-thom-nuc-mui-hay-dung-khi-hap-ca-duoc-dua-vao-danh-sach-100-cay-duoc-lieu-trong-diem-c76a1823809.html"
-    }
-   ],
-   "term": "cây",
+   "term": "southampton đấu với cardiff",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T12:40+07:00",
+   "at": "2027-01-01T22:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Lệnh cấm khí đốt Nga chính thức có hiệu lực tại châu Âu",
-     "url": "https://laodong.vn/the-gioi/lenh-cam-khi-dot-nga-chinh-thuc-co-hieu-luc-tai-chau-au-1826065.ldo"
+     "title": "Premier League Leeds United vs Everton match preview",
+     "url": "https://news.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-leeds-united-vs-everton-tai-premier-league-1825772.ldo"
     }
    ],
-   "term": "khí đốt ở nga",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "leeds vs everton",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T12:40+07:00",
+   "at": "2027-01-01T21:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Mourinho đối mặt bài toán khó sau chấn thương nghiêm trọng của Endrick",
-     "url": "https://www.24h.com.vn/bong-da/mourinho-doi-mat-bai-toan-kho-sau-chan-thuong-nghiem-trong-cua-endrick-c48a1824001.html"
+     "source": "CafeF",
+     "title": "Quá khứ của 1 Anh tài Vbiz: Hơn 20 tuổi vẫn xin tiền bố mẹ, giờ tham gia show nào là hot lấn át cast chính",
+     "url": "https://cafef.vn/qua-khu-cua-1-anh-tai-vbiz-hon-20-tuoi-van-xin-tien-bo-me-gio-tham-gia-show-nao-la-hot-lan-at-cast-chinh-188270101195103225.chn"
     }
    ],
-   "term": "endrick",
+   "term": "kênh 14",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-01T21:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Millwall vs Wolves, 19h30 ngày 1/1: 'Bầy sói' đại náo The Den",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-millwall-vs-wolves-19h30-ngay-1-1-bay-soi-dai-nao-the-den-5361132612.html"
+    }
+   ],
+   "term": "thứ hạng của millwall gặp wolves",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2027-01-01T21:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Bristol vs West Ham, 22h00 ngày 1/1: Búa tạ ra đòn",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-bristol-vs-west-ham-22h00-ngay-1-1-bua-ta-ra-don-5361312612.html"
+    }
+   ],
+   "term": "bristol city đấu với west ham",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2027-01-01T21:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "The Telegraph",
+     "title": "Russian woman linked to cyber attack on supermarket freezers",
+     "url": "https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/"
+    }
+   ],
+   "term": "hacker",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-01T12:30+07:00",
+   "at": "2027-01-01T21:00+07:00",
    "education": true,
+   "news": [
+    {
+     "source": "VTV.vn",
+     "title": "Tháo gỡ điểm nghẽn, nâng cao năng lực doanh nghiệp và hộ kinh doanh",
+     "url": "https://vtv.vn/thao-go-diem-nghen-nang-cao-nang-luc-doanh-nghiep-va-ho-kinh-doanh-100261231074723998.htm"
+    }
+   ],
+   "term": "phạm gia túc",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T20:50+07:00",
+   "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-     "url": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html"
+     "title": "Lễ thượng cờ đầu năm 2027 tại quảng trường Ba Đình",
+     "url": "https://vnexpress.net/le-thuong-co-dau-nam-2027-tai-quang-truong-ba-dinh-5162550.html"
     }
    ],
-   "term": "ăn",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T12:20+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Từ tháng 1.2027, hàng loạt chính sách mới về giáo dục có hiệu lực",
-     "url": "https://laodong.vn/giao-duc/tu-thang-12027-hang-loat-chinh-sach-moi-ve-giao-duc-co-hieu-luc-1818254.ldo"
-    }
-   ],
-   "term": "chính sách giáo dục",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-01T12:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "NPR",
-     "title": "2026 was the year that AI became impossible to ignore",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
-    }
-   ],
-   "term": "2026",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-01T12:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Văn nghệ quân đội",
-     "title": "xem bóng đá vtv6 trực tiếp hôm nay - Ứng dụng trên Google Play",
-     "url": "http://vannghequandoi.com.vn/sukien-20270101/xem-bong-da-vtv6-truc-tiep-hom-nay/"
-    }
-   ],
-   "term": "đá trực tiếp hôm nay",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "ngày đầu năm mới vn",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -241,23 +241,24 @@
    "traffic_label": "200+"
   },
   "giáo viên": {
-   "at": "2026-12-26T13:50+07:00",
+   "at": "2027-01-01T19:20+07:00",
    "education": true,
    "first_seen": "2026-12-26T16:07+07:00",
-   "last_seen": "2026-12-26T16:07+07:00",
+   "last_seen": "2027-01-01T23:07+07:00",
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Vì sao gần 1.700 giáo viên ở TPHCM có nguy cơ mất cơ hội thăng hạng",
-     "url": "https://www.24h.com.vn/giao-duc/vi-sao-gan-1700-giao-vien-o-tphcm-co-nguy-co-mat-co-hoi-thang-hang-c216a1822318.html"
+     "source": "Laodong.vn",
+     "title": "Bộ GDĐT dự kiến bãi bỏ loạt thông tư về bổ nhiệm, xếp lương giáo viên",
+     "url": "https://laodong.vn/giao-duc/bo-gddt-du-kien-bai-bo-loat-thong-tu-ve-bo-nhiem-xep-luong-giao-vien-1826252.ldo"
     }
    ],
    "places": [
-    "Hà Nội"
+    "Hà Nội",
+    "TP.HCM"
    ],
    "term": "giáo viên",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   "học sinh": {
    "at": "2026-12-23T17:20+07:00",
@@ -511,6 +512,25 @@
    "traffic": 200,
    "traffic_label": "200+"
   },
+  "phạm gia túc": {
+   "at": "2027-01-01T21:00+07:00",
+   "education": true,
+   "first_seen": "2027-01-01T23:07+07:00",
+   "last_seen": "2027-01-01T23:07+07:00",
+   "news": [
+    {
+     "source": "VTV.vn",
+     "title": "Tháo gỡ điểm nghẽn, nâng cao năng lực doanh nghiệp và hộ kinh doanh",
+     "url": "https://vtv.vn/thao-go-diem-nghen-nang-cao-nang-luc-doanh-nghiep-va-ho-kinh-doanh-100261231074723998.htm"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "phạm gia túc",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
   "thận": {
    "at": "2026-12-27T15:00+07:00",
    "education": true,
@@ -629,144 +649,144 @@
  },
  "hcm": [
   {
-   "at": "2027-01-01T14:20+07:00",
-   "education": true,
+   "at": "2027-01-01T21:50+07:00",
+   "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Từ tháng 1.2027, hàng loạt chính sách mới về giáo dục có hiệu lực",
-     "url": "https://laodong.vn/giao-duc/tu-thang-12027-hang-loat-chinh-sach-moi-ve-giao-duc-co-hieu-luc-1818254.ldo"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Bristol vs West Ham, 22h00 ngày 1/1: Búa tạ ra đòn",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-bristol-vs-west-ham-22h00-ngay-1-1-bua-ta-ra-don-5361312612.html"
     }
    ],
-   "term": "chính sách giáo dục",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "bristol city đấu với west ham",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2027-01-01T13:00+07:00",
+   "at": "2027-01-01T21:30+07:00",
    "education": false,
    "news": [
     {
      "source": "VnExpress",
-     "title": "Mô hình đầu tư toàn diện - chiến lược tăng trưởng của HD Securities",
-     "url": "https://vnexpress.net/mo-hinh-dau-tu-toan-dien-chien-luoc-tang-truong-cua-hd-securities-5162390.html"
+     "title": "Dàn ca sĩ khuấy động lễ hội countdown",
+     "url": "https://vnexpress.net/dan-ca-si-khuay-dong-le-hoi-countdown-5162496.html"
     }
    ],
-   "term": "cổ tức",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T12:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "ESPN",
-     "title": "Bengals pull off OT stunner against Ravens to clinch AFC North",
-     "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
-    }
-   ],
-   "term": "game",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T12:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "NPR",
-     "title": "2026 was the year that AI became impossible to ignore",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
-    }
-   ],
-   "term": "2026",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T11:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Loạt ngân hàng tăng phí SMS Banking từ hôm nay",
-     "url": "https://dantri.com.vn/kinh-doanh/loat-ngan-hang-tang-phi-sms-banking-tu-hom-nay-20261231215233126.htm"
-    }
-   ],
-   "term": "ngân hàng",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-01T10:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Những thay đổi lớn với người đi ô tô, xe máy từ năm 2027",
-     "url": "https://tuoitre.vn/nhung-thay-doi-lon-voi-nguoi-di-o-to-xe-may-tu-nam-2027-100261228160133621.htm"
-    }
-   ],
-   "term": "xe",
+   "term": "pháo hoa",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2027-01-01T09:50+07:00",
+   "at": "2027-01-01T21:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Doanh nhân nhận danh hiệu giáo sư, cần phân biệt bản chất danh hiệu",
-     "url": "https://lifestyle.zingnews.vn/doanh-nhan-nhan-danh-hieu-giao-su-can-phan-biet-ban-chat-danh-hieu-post1707376.html"
+     "source": "CafeF",
+     "title": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
+     "url": "https://cafef.vn/ngan-hang-nha-nuoc-co-chi-dao-nong-toi-cac-ngan-hang-dip-cuoi-nam-va-tet-nguyen-dan-188270101141520832.chn"
     }
    ],
-   "term": "giáo sư",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T08:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Hàng loạt phim khởi động, điện ảnh Việt 2027 dự báo bùng nổ sắc màu",
-     "url": "https://www.24h.com.vn/giai-tri/hang-loat-phim-khoi-dong-dien-anh-viet-2027-du-bao-bung-no-sac-mau-c731a1823949.html"
-    }
-   ],
-   "term": "phim chiếu rạp",
+   "term": "ngân hàng nhà nước việt nam",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T07:40+07:00",
+   "at": "2027-01-01T20:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Ba con giáp có vận may tình ái mạnh nhất năm 2027",
-     "url": "https://vnexpress.net/ba-con-giap-co-van-may-tinh-ai-manh-nhat-nam-2027-5161939.html"
+     "source": "Báo Dân trí",
+     "title": "Nhiệt độ ở miền Bắc giảm sâu vì không khí lạnh tăng cường",
+     "url": "https://dantri.com.vn/thoi-tiet/nhiet-do-o-mien-bac-giam-sau-vi-khong-khi-lanh-tang-cuong-20270101215001958.htm"
     }
    ],
-   "term": "giáp",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "thời tiết ngày mai",
+   "traffic": 5000,
+   "traffic_label": "5000+"
   },
   {
-   "at": "2027-01-01T07:10+07:00",
+   "at": "2027-01-01T20:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Neom SC vs Al Ahli, 21h00 ngày 1/1: Bản lĩnh ông lớn",
+     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-neom-sc-vs-al-ahli-21h00-ngay-1-1-ban-linh-ong-lon-5361362612.html"
+    }
+   ],
+   "term": "neom sc đấu với al-ahli saudi",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-01T20:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott ngày 31.12: Power 6/55 và Max 3D Pro",
-     "url": "https://laodong.vn/ban-doc/ket-qua-xo-so-vietlott-ngay-3112-power-655-va-max-3d-pro-1825906.ldo"
+     "title": "3-day weather forecast from January 1st to January 3rd, 2027 in all three regions",
+     "url": "https://news.laodong.vn/ban-tin/du-bao-thoi-tiet-3-ngay-toi-tu-11-den-312027-o-ca-ba-mien-1825901.ldo"
     }
    ],
-   "term": "jackpot 2",
+   "term": "weather tomorrow",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-01T20:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Thanh Niên",
+     "title": "Xổ số miền Nam ngày 1 tháng 1: Loạt vé trúng 40 tỉ đồng đầu năm 2027",
+     "url": "https://thanhnien.vn/xo-so-mien-nam-ngay-1-thang-1-loat-ve-trung-40-ti-dong-dau-nam-2027-185270101090028343.htm"
+    }
+   ],
+   "term": "xổ số miền nam ngày 01 tháng 01 năm 2027",
+   "traffic": 10000,
+   "traffic_label": "10000+"
+  },
+  {
+   "at": "2027-01-01T20:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Millwall vs Wolves, 19h30 ngày 1/1: 'Bầy sói' đại náo The Den",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-millwall-vs-wolves-19h30-ngay-1-1-bay-soi-dai-nao-the-den-5361132612.html"
+    }
+   ],
+   "term": "millwall đấu với wolves",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T19:20+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Bộ GDĐT dự kiến bãi bỏ loạt thông tư về bổ nhiệm, xếp lương giáo viên",
+     "url": "https://laodong.vn/giao-duc/bo-gddt-du-kien-bai-bo-loat-thong-tu-ve-bo-nhiem-xep-luong-giao-vien-1826252.ldo"
+    }
+   ],
+   "term": "giáo viên",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T18:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Văn nghệ quân đội",
+     "title": "xsmb sxmb kết quả xổ số miền bắc xstd",
+     "url": "http://vannghequandoi.com.vn/diemdanh-20261230/xsmb-sxmb-ket-qua-xo-so-mien-bac-xstd/"
+    }
+   ],
+   "term": "sxmb",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ]
 }
