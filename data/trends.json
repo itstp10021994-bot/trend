@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2027-01-01T07:10+07:00",
+   "at": "2027-01-01T14:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "CafeF",
-     "title": "3 việc làm ngay trong tối 31/12 để sáng 1/1/2027 hanh thông, may mắn",
-     "url": "https://cafef.vn/3-viec-lam-ngay-trong-toi-31-12-de-sang-1-1-2027-hanh-thong-may-man-188261231154245652.chn"
+     "source": "CNN",
+     "title": "Trump declines to rule out sending troops into Cuba",
+     "url": "https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack"
     }
    ],
-   "term": "ngày đầu năm mới nên làm gì",
+   "term": "trump cuba",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T07:00+07:00",
+   "at": "2027-01-01T13:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Ảnh sao 1/1: Subeo nhà Hồ Ngọc Hà đón năm mới bên bạn gái",
-     "url": "https://ngoisao.vnexpress.net/anh-sao-1-1-subeo-nha-ho-ngoc-ha-don-nam-moi-ben-ban-gai-5162471.html"
+     "source": "E! News",
+     "title": "MrBeast Reveals How Much Money He Made From First-Ever YouTube Video to Hit 1 Billion Views",
+     "url": "https://www.eonline.com/news/1439139/mrbeast-reveals-money-made-on-youtube-from-first-video-with-1-billion-views"
     }
    ],
-   "term": "hồ ngọc hà",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "mrbeast",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2027-01-01T06:50+07:00",
+   "at": "2027-01-01T13:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Điện tử An ninh Thủ đô",
+     "title": "Từ 1-1-2027: Cấm xe máy công nghệ chạy xăng và xe tải từ 3,5 tấn diesel vào Vùng phát thải thấp",
+     "url": "https://anninhthudo.vn/tu-1-1-2027-cam-xe-may-cong-nghe-chay-xang-va-xe-tai-tu-35-tan-diesel-vao-vung-phat-thai-thap-post682163.antd"
+    }
+   ],
+   "term": "khí thải",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T13:20+07:00",
    "education": false,
    "news": [
     {
      "source": "Tin tức 24h",
-     "title": "Giá xăng dầu tăng mạnh từ 0h ngày 1/1, có loại tăng 2.152 đồng/lít",
-     "url": "https://www.24h.com.vn/thi-truong-tieu-dung/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2152-dong-lit-c52a1823914.html"
+     "title": "Loại cây thơm nức mũi, hay dùng khi hấp cá được đưa vào danh sách 100 cây dược liệu trọng điểm",
+     "url": "https://www.24h.com.vn/an-choi/loai-cay-thom-nuc-mui-hay-dung-khi-hap-ca-duoc-dua-vao-danh-sach-100-cay-duoc-lieu-trong-diem-c76a1823809.html"
     }
    ],
-   "term": "xăng",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2027-01-01T06:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "HTV",
-     "title": "HTV Chào Xuân 2027 kết nối âm nhạc truyền thống và đương đại",
-     "url": "https://htv.vn/htv-chao-xuan-2027-ket-noi-am-nhac-truyen-thong-va-duong-dai-222261231095739715.htm"
-    }
-   ],
-   "term": "nhac xuan",
+   "term": "cây",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T06:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "jadwallive.com",
-     "title": "Al-Ettifaq beat Al-Fayha 2-1 and move up to sixth",
-     "url": "https://jadwallive.com/en/news/23667"
-    }
-   ],
-   "term": "giải vđqg ả rập xê út",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-01T05:50+07:00",
+   "at": "2027-01-01T12:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Giá vàng thế giới hôm nay 31.12: Cú bứt phá cuối năm",
-     "url": "https://laodong.vn/ban-tin/gia-vang-the-gioi-hom-nay-3112-cu-but-pha-cuoi-nam-1825869.ldo"
+     "title": "Lệnh cấm khí đốt Nga chính thức có hiệu lực tại châu Âu",
+     "url": "https://laodong.vn/the-gioi/lenh-cam-khi-dot-nga-chinh-thuc-co-hieu-luc-tai-chau-au-1826065.ldo"
     }
    ],
-   "term": "doc bao",
+   "term": "khí đốt ở nga",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-01T05:30+07:00",
+   "at": "2027-01-01T12:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "VietnamBiz",
-     "title": "Dự báo giá heo hơi ngày 1/1/2027: Có thể giữ đà tăng nhẹ",
-     "url": "https://vietnambiz.vn/du-bao-gia-heo-hoi-ngay-112027-co-the-giu-da-tang-nhe-2026123122431964.htm"
+     "source": "Tin tức 24h",
+     "title": "Mourinho đối mặt bài toán khó sau chấn thương nghiêm trọng của Endrick",
+     "url": "https://www.24h.com.vn/bong-da/mourinho-doi-mat-bai-toan-kho-sau-chan-thuong-nghiem-trong-cua-endrick-c48a1824001.html"
     }
    ],
-   "term": "chi lợn",
+   "term": "endrick",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-01T04:30+07:00",
-   "education": false,
+   "at": "2027-01-01T12:30+07:00",
+   "education": true,
    "news": [
     {
-     "source": "Znews",
-     "title": "Messi sắp kiếm 2 tỷ USD",
-     "url": "https://znews.vn/messi-sap-kiem-2-ty-usd-post1707144.html"
+     "source": "VnExpress",
+     "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+     "url": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html"
     }
    ],
-   "term": "lionel messi",
+   "term": "ăn",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T12:20+07:00",
+   "education": true,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Từ tháng 1.2027, hàng loạt chính sách mới về giáo dục có hiệu lực",
+     "url": "https://laodong.vn/giao-duc/tu-thang-12027-hang-loat-chinh-sach-moi-ve-giao-duc-co-hieu-luc-1818254.ldo"
+    }
+   ],
+   "term": "chính sách giáo dục",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2027-01-01T03:40+07:00",
+   "at": "2027-01-01T12:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Blick",
-     "title": "«Es wird einfach nicht mehr das Gleiche sein»",
-     "url": "https://www.blick.ch/schweiz/feuerwerkskaeufer-freuen-sich-nicht-ueber-die-neue-gesetzgebung/ne5qtpf"
+     "source": "NPR",
+     "title": "2026 was the year that AI became impossible to ignore",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
     }
    ],
-   "term": "tt",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "2026",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2027-01-01T03:00+07:00",
+   "at": "2027-01-01T12:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Znews",
-     "title": "Cú sốc với đội Ronaldo",
-     "url": "https://znews.vn/cu-soc-voi-doi-ronaldo-post1707350.html"
+     "source": "Tạp chí Văn nghệ quân đội",
+     "title": "xem bóng đá vtv6 trực tiếp hôm nay - Ứng dụng trên Google Play",
+     "url": "http://vannghequandoi.com.vn/sukien-20270101/xem-bong-da-vtv6-truc-tiep-hom-nay/"
     }
    ],
-   "term": "câu lạc bộ bóng đá al-hilal",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "đá trực tiếp hôm nay",
+   "traffic": 100,
+   "traffic_label": "100+"
   }
  ],
  "education": {
@@ -180,6 +180,26 @@
    "term": "bộ giáo dục và đào tạo",
    "traffic": 2000,
    "traffic_label": "200+"
+  },
+  "chính sách giáo dục": {
+   "at": "2027-01-01T14:20+07:00",
+   "education": true,
+   "first_seen": "2027-01-01T14:39+07:00",
+   "last_seen": "2027-01-01T14:39+07:00",
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Từ tháng 1.2027, hàng loạt chính sách mới về giáo dục có hiệu lực",
+     "url": "https://laodong.vn/giao-duc/tu-thang-12027-hang-loat-chinh-sach-moi-ve-giao-duc-co-hieu-luc-1818254.ldo"
+    }
+   ],
+   "places": [
+    "Cả nước",
+    "TP.HCM"
+   ],
+   "term": "chính sách giáo dục",
+   "traffic": 1000,
+   "traffic_label": "100+"
   },
   "du học": {
    "at": "2026-12-25T13:40+07:00",
@@ -586,22 +606,153 @@
    "term": "tuổi trẻ",
    "traffic": 500,
    "traffic_label": "500+"
+  },
+  "ăn": {
+   "at": "2027-01-01T12:30+07:00",
+   "education": true,
+   "first_seen": "2027-01-01T14:39+07:00",
+   "last_seen": "2027-01-01T14:39+07:00",
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+     "url": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html"
+    }
+   ],
+   "places": [
+    "Cả nước"
+   ],
+   "term": "ăn",
+   "traffic": 200,
+   "traffic_label": "200+"
   }
  },
  "hcm": [
   {
-   "at": "2027-01-01T07:20+07:00",
-   "education": false,
+   "at": "2027-01-01T14:20+07:00",
+   "education": true,
    "news": [
     {
      "source": "Laodong.vn",
-     "title": "Kết quả xổ số Tây Ninh ngày 31.12",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tay-ninh-ngay-3112-1825840.ldo"
+     "title": "Từ tháng 1.2027, hàng loạt chính sách mới về giáo dục có hiệu lực",
+     "url": "https://laodong.vn/giao-duc/tu-thang-12027-hang-loat-chinh-sach-moi-ve-giao-duc-co-hieu-luc-1818254.ldo"
     }
    ],
-   "term": "xstn",
-   "traffic": 50000,
-   "traffic_label": "50000+"
+   "term": "chính sách giáo dục",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T13:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Mô hình đầu tư toàn diện - chiến lược tăng trưởng của HD Securities",
+     "url": "https://vnexpress.net/mo-hinh-dau-tu-toan-dien-chien-luoc-tang-truong-cua-hd-securities-5162390.html"
+    }
+   ],
+   "term": "cổ tức",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T12:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "ESPN",
+     "title": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+     "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
+    }
+   ],
+   "term": "game",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T12:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "NPR",
+     "title": "2026 was the year that AI became impossible to ignore",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
+    }
+   ],
+   "term": "2026",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T11:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Loạt ngân hàng tăng phí SMS Banking từ hôm nay",
+     "url": "https://dantri.com.vn/kinh-doanh/loat-ngan-hang-tang-phi-sms-banking-tu-hom-nay-20261231215233126.htm"
+    }
+   ],
+   "term": "ngân hàng",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2027-01-01T10:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Tuổi Trẻ",
+     "title": "Những thay đổi lớn với người đi ô tô, xe máy từ năm 2027",
+     "url": "https://tuoitre.vn/nhung-thay-doi-lon-voi-nguoi-di-o-to-xe-may-tu-nam-2027-100261228160133621.htm"
+    }
+   ],
+   "term": "xe",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-01T09:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Doanh nhân nhận danh hiệu giáo sư, cần phân biệt bản chất danh hiệu",
+     "url": "https://lifestyle.zingnews.vn/doanh-nhan-nhan-danh-hieu-giao-su-can-phan-biet-ban-chat-danh-hieu-post1707376.html"
+    }
+   ],
+   "term": "giáo sư",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T08:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Hàng loạt phim khởi động, điện ảnh Việt 2027 dự báo bùng nổ sắc màu",
+     "url": "https://www.24h.com.vn/giai-tri/hang-loat-phim-khoi-dong-dien-anh-viet-2027-du-bao-bung-no-sac-mau-c731a1823949.html"
+    }
+   ],
+   "term": "phim chiếu rạp",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T07:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Ba con giáp có vận may tình ái mạnh nhất năm 2027",
+     "url": "https://vnexpress.net/ba-con-giap-co-van-may-tinh-ai-manh-nhat-nam-2027-5161939.html"
+    }
+   ],
+   "term": "giáp",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
    "at": "2027-01-01T07:10+07:00",
@@ -614,120 +765,8 @@
     }
    ],
    "term": "jackpot 2",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T06:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Giá xăng dầu tăng mạnh từ 0h ngày 1/1, có loại tăng 2.152 đồng/lít",
-     "url": "https://www.24h.com.vn/thi-truong-tieu-dung/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2152-dong-lit-c52a1823914.html"
-    }
-   ],
-   "term": "xăng",
    "traffic": 200,
    "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T05:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Znews",
-     "title": "Messi sắp kiếm 2 tỷ USD",
-     "url": "https://znews.vn/messi-sap-kiem-2-ty-usd-post1707144.html"
-    }
-   ],
-   "term": "lionel messi",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T03:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Yahoo Sports",
-     "title": "Lakers Receive Naz Reid Trade News From NBA Insider as Deadline Closes In",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-receive-naz-reid-trade-192241924.html"
-    }
-   ],
-   "term": "nba",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T01:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "10 lời chúc năm mới 2027 hay và ý nghĩa",
-     "url": "https://laodong.vn/gia-dinh-hon-nhan/10-loi-chuc-nam-moi-2027-hay-va-y-nghia-1825900.ldo"
-    }
-   ],
-   "term": "lời chúc năm mới cho người yêu",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T00:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Tử vi 12 con giáp hôm nay 1/1/2027: Tý hanh thông, Thìn sự nghiệp chuyển mình",
-     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-1-1-2027-ty-hanh-thong-thin-su-nghiep-chuyen-minh-c64a1823885.html"
-    }
-   ],
-   "term": "tử vi",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T00:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tournament of Roses",
-     "title": "Weather Updates",
-     "url": "https://tournamentofroses.com/weather-updates/"
-    }
-   ],
-   "term": "new year's day",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-01T00:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "WNDU",
-     "title": "South Bend counts down to noon on New Year’s Eve",
-     "url": "https://www.wndu.com/2026/12/31/south-bend-counts-down-noon-new-years-eve/"
-    }
-   ],
-   "term": "count down",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Không khí lạnh tràn về, miền Bắc đón năm mới trong mưa rét",
-     "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-tran-ve-mien-bac-don-nam-moi-trong-mua-ret-20270101012422872.htm"
-    }
-   ],
-   "term": "ngày đầu năm mới",
-   "traffic": 5000,
-   "traffic_label": "5000+"
   }
  ]
 }

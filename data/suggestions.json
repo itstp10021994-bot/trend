@@ -48,14 +48,14 @@
   ],
   "tuyển sinh lớp 6": [
    "tuyển sinh lớp 6 trần đại nghĩa 2026 2027",
-   "tuyển sinh lớp 6 trường nguyễn khuyến tphcm",
    "tuyển sinh lớp 6 ngôi sao hà nội",
    "tuyển sinh lớp 6 trường chất lượng cao hoàng mai",
    "tuyển sinh lớp 6 trường lê quý đôn quận 3",
    "tuyển sinh lớp 6 trường thực hành sài gòn 2026 2027",
    "tuyển sinh lớp 6 nguyễn siêu",
    "tuyển sinh lớp 6 lương thế vinh",
-   "tuyển sinh lớp 6 nguyễn văn huyên hoài đức"
+   "tuyển sinh lớp 6 nguyễn văn huyên hoài đức",
+   "tuyển sinh lớp 6 trường chất lượng cao hoàng mai 2026 2027"
   ]
  },
  "du-hoc": {
@@ -99,19 +99,19 @@
   "học bổng": [
    "học bổng stem",
    "học bổng chính phủ",
-   "học bổng trần đại nghĩa",
    "học bổng 179",
    "học bổng nghị định 179",
-   "học bổng trần đại nghĩa vĩnh long 2026",
+   "học bổng trần đại nghĩa",
    "học bổng stem chính phủ",
    "học bổng ueh",
-   "học bổng stem hust"
+   "học bổng stem hust",
+   "học bổng trần đại nghĩa vĩnh long 2026"
   ],
   "học phí": [
    "học phí hcmus",
+   "học phí ueh",
    "học phí vinschool",
    "học phí rmit",
-   "học phí ueh",
    "học phí đại học bách khoa hà nội",
    "học phí neu",
    "học phí vmu",
@@ -177,13 +177,14 @@
    "thi tốt nghiệp thpt 2025",
    "thi tốt nghiệp thpt năm 2026 mấy môn",
    "thi tốt nghiệp thpt 2026 vào ngày nào",
-   "thi tốt nghiệp thpt năm 2027 mấy môn"
+   "thi tốt nghiệp thpt năm 2027 mấy môn",
+   "thi tốt nghiệp thpt năm 2027 vào ngày nào"
   ],
   "đánh giá năng lực": [
    "đánh giá năng lực bộ công an",
    "đánh giá năng lực đại học quốc gia hà nội",
-   "đánh giá năng lực đại học sư phạm hà nội",
    "đánh giá năng lực chuyên biệt đại học sư phạm tphcm 2027",
+   "đánh giá năng lực đại học sư phạm hà nội",
    "đánh giá năng lực chuyên biệt",
    "đánh giá năng lực tphcm",
    "đánh giá năng lực hsa",
@@ -217,26 +218,26 @@
  },
  "tuyen-sinh": {
   "tuyển sinh": [
-   "tuyển sinh 247",
-   "tuyển sinh ftu 2027",
-   "tuyển sinh đại học dược hà nội 2022",
-   "tuyển sinh công an 2027",
    "tuyển sinh 2027",
-   "tuyển sinh hcmue 2027",
-   "tuyển sinh đại học dược hà nội 2022 filetype pdf",
+   "tuyển sinh 247",
+   "tuyển sinh đại học ngoại thương 2027",
+   "tuyển sinh đại học dược hà nội 2022",
+   "tuyển sinh ueh 2027",
+   "tuyển sinh công an 2027",
+   "tuyển sinh đại học năm 2027",
    "tuyển sinh hcmue",
-   "tuyển sinh đại học năm 2027"
+   "tuyển sinh hcmue 2027"
   ],
   "điểm chuẩn": [
    "điểm chuẩn neu",
-   "điểm chuẩn lớp 10 năm 2026",
+   "điểm chuẩn ueh",
    "điểm chuẩn lớp 10 năm 2026 hà nội",
-   "điểm chuẩn ftu",
-   "điểm chuẩn hust",
    "điểm chuẩn đại học bách khoa hà nội 2026",
+   "điểm chuẩn hust",
    "điểm chuẩn neu 2026",
+   "điểm chuẩn uel",
    "điểm chuẩn bách khoa",
-   "điểm chuẩn uel"
+   "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm"
   ]
  }
 }
