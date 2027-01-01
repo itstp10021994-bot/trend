@@ -1,119 +1,77 @@
 {
  "current": [
   {
-   "at": "2027-01-01T00:50+07:00",
+   "at": "2027-01-01T07:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Giá xăng dầu tăng mạnh, có loại tăng 2.152 đồng/lít",
-     "url": "https://laodong.vn/thi-truong/gia-xang-dau-tang-manh-co-loai-tang-2152-donglit-1825745.ldo"
+     "source": "CafeF",
+     "title": "3 việc làm ngay trong tối 31/12 để sáng 1/1/2027 hanh thông, may mắn",
+     "url": "https://cafef.vn/3-viec-lam-ngay-trong-toi-31-12-de-sang-1-1-2027-hanh-thong-may-man-188261231154245652.chn"
     }
    ],
-   "term": "giá xăng hôm nay",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2027-01-01T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tournament of Roses",
-     "title": "Weather Updates",
-     "url": "https://tournamentofroses.com/weather-updates/"
-    }
-   ],
-   "term": "new year's day",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2027-01-01T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "GAMINGbible",
-     "title": "Fallout 4 secret ending discovered over 10 years since launch",
-     "url": "https://www.gamingbible.com/news/fallout-4-secret-ending-discovered-882506-20261229"
-    }
-   ],
-   "term": "fo4",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T00:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "80 Level",
-     "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
-     "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years"
-    }
-   ],
-   "term": "epic game",
+   "term": "ngày đầu năm mới nên làm gì",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T00:00+07:00",
+   "at": "2027-01-01T07:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Pháo hoa rực rỡ chào năm mới 2027",
-     "url": "https://dantri.com.vn/thoi-su/phao-hoa-ruc-ro-chao-nam-moi-2027-20261231150646211.htm"
+     "source": "VnExpress",
+     "title": "Ảnh sao 1/1: Subeo nhà Hồ Ngọc Hà đón năm mới bên bạn gái",
+     "url": "https://ngoisao.vnexpress.net/anh-sao-1-1-subeo-nha-ho-ngoc-ha-don-nam-moi-ben-ban-gai-5162471.html"
     }
    ],
-   "term": "ngày đầu năm mới",
-   "traffic": 50000,
-   "traffic_label": "50000+"
+   "term": "hồ ngọc hà",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-31T23:50+07:00",
+   "at": "2027-01-01T06:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-     "title": "Lịch phát sóng VTV1 mới nhất hôm nay 31/12/2026",
-     "url": "https://doanhnghiepkinhtexanh.vn/lich-phat-song-vtv1-moi-nhat-hom-nay-31122026-a58489.html"
+     "source": "Tin tức 24h",
+     "title": "Giá xăng dầu tăng mạnh từ 0h ngày 1/1, có loại tăng 2.152 đồng/lít",
+     "url": "https://www.24h.com.vn/thi-truong-tieu-dung/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2152-dong-lit-c52a1823914.html"
     }
    ],
-   "term": "vtv1",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "xăng",
+   "traffic": 10000,
+   "traffic_label": "10000+"
   },
   {
-   "at": "2026-12-31T23:50+07:00",
+   "at": "2027-01-01T06:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "CBS Sports",
-     "title": "New Year's resolutions for every college football team ranked in the final CFP Top 25 heading into 2027",
-     "url": "https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/"
+     "source": "HTV",
+     "title": "HTV Chào Xuân 2027 kết nối âm nhạc truyền thống và đương đại",
+     "url": "https://htv.vn/htv-chao-xuan-2027-ket-noi-am-nhac-truyen-thong-va-duong-dai-222261231095739715.htm"
     }
    ],
-   "term": "new year",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "nhac xuan",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2026-12-31T23:50+07:00",
+   "at": "2027-01-01T06:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "Decider",
-     "title": "Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids",
-     "url": "https://decider.com/2026/12/31/netflix-new-years-eve-countdown-kids-2027-free-nye-countdown-kids-youtube/"
+     "source": "jadwallive.com",
+     "title": "Al-Ettifaq beat Al-Fayha 2-1 and move up to sixth",
+     "url": "https://jadwallive.com/en/news/23667"
     }
    ],
-   "term": "count down",
-   "traffic": 200,
-   "traffic_label": "200+"
+   "term": "giải vđqg ả rập xê út",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2026-12-31T23:50+07:00",
+   "at": "2027-01-01T05:50+07:00",
    "education": false,
    "news": [
     {
@@ -122,23 +80,65 @@
      "url": "https://laodong.vn/ban-tin/gia-vang-the-gioi-hom-nay-3112-cu-but-pha-cuoi-nam-1825869.ldo"
     }
    ],
-   "term": "hôm nay",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "doc bao",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2026-12-31T23:50+07:00",
+   "at": "2027-01-01T05:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Five unmissable places to explore in Hanoi over New Year 2027",
-     "url": "https://vietnamnet.vn/en/five-unmissable-places-to-explore-in-hanoi-over-new-year-2027-2589993.html"
+     "source": "VietnamBiz",
+     "title": "Dự báo giá heo hơi ngày 1/1/2027: Có thể giữ đà tăng nhẹ",
+     "url": "https://vietnambiz.vn/du-bao-gia-heo-hoi-ngay-112027-co-the-giu-da-tang-nhe-2026123122431964.htm"
     }
    ],
-   "term": "new year countdown",
+   "term": "chi lợn",
    "traffic": 200,
    "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T04:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Messi sắp kiếm 2 tỷ USD",
+     "url": "https://znews.vn/messi-sap-kiem-2-ty-usd-post1707144.html"
+    }
+   ],
+   "term": "lionel messi",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2027-01-01T03:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Blick",
+     "title": "«Es wird einfach nicht mehr das Gleiche sein»",
+     "url": "https://www.blick.ch/schweiz/feuerwerkskaeufer-freuen-sich-nicht-ueber-die-neue-gesetzgebung/ne5qtpf"
+    }
+   ],
+   "term": "tt",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T03:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Cú sốc với đội Ronaldo",
+     "url": "https://znews.vn/cu-soc-voi-doi-ronaldo-post1707350.html"
+    }
+   ],
+   "term": "câu lạc bộ bóng đá al-hilal",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -590,6 +590,104 @@
  },
  "hcm": [
   {
+   "at": "2027-01-01T07:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số Tây Ninh ngày 31.12",
+     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tay-ninh-ngay-3112-1825840.ldo"
+    }
+   ],
+   "term": "xstn",
+   "traffic": 50000,
+   "traffic_label": "50000+"
+  },
+  {
+   "at": "2027-01-01T07:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Kết quả xổ số Vietlott ngày 31.12: Power 6/55 và Max 3D Pro",
+     "url": "https://laodong.vn/ban-doc/ket-qua-xo-so-vietlott-ngay-3112-power-655-va-max-3d-pro-1825906.ldo"
+    }
+   ],
+   "term": "jackpot 2",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T06:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Giá xăng dầu tăng mạnh từ 0h ngày 1/1, có loại tăng 2.152 đồng/lít",
+     "url": "https://www.24h.com.vn/thi-truong-tieu-dung/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2152-dong-lit-c52a1823914.html"
+    }
+   ],
+   "term": "xăng",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T05:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Znews",
+     "title": "Messi sắp kiếm 2 tỷ USD",
+     "url": "https://znews.vn/messi-sap-kiem-2-ty-usd-post1707144.html"
+    }
+   ],
+   "term": "lionel messi",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T03:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Yahoo Sports",
+     "title": "Lakers Receive Naz Reid Trade News From NBA Insider as Deadline Closes In",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-receive-naz-reid-trade-192241924.html"
+    }
+   ],
+   "term": "nba",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T01:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "10 lời chúc năm mới 2027 hay và ý nghĩa",
+     "url": "https://laodong.vn/gia-dinh-hon-nhan/10-loi-chuc-nam-moi-2027-hay-va-y-nghia-1825900.ldo"
+    }
+   ],
+   "term": "lời chúc năm mới cho người yêu",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-01T00:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Tử vi 12 con giáp hôm nay 1/1/2027: Tý hanh thông, Thìn sự nghiệp chuyển mình",
+     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-1-1-2027-ty-hanh-thong-thin-su-nghiep-chuyen-minh-c64a1823885.html"
+    }
+   ],
+   "term": "tử vi",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
    "at": "2027-01-01T00:30+07:00",
    "education": false,
    "news": [
@@ -608,9 +706,9 @@
    "education": false,
    "news": [
     {
-     "source": "Decider",
-     "title": "Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids",
-     "url": "https://decider.com/2026/12/31/netflix-new-years-eve-countdown-kids-2027-free-nye-countdown-kids-youtube/"
+     "source": "WNDU",
+     "title": "South Bend counts down to noon on New Year’s Eve",
+     "url": "https://www.wndu.com/2026/12/31/south-bend-counts-down-noon-new-years-eve/"
     }
    ],
    "term": "count down",
@@ -623,111 +721,13 @@
    "news": [
     {
      "source": "Báo Dân trí",
-     "title": "Pháo hoa rực rỡ chào năm mới 2027",
-     "url": "https://dantri.com.vn/thoi-su/phao-hoa-ruc-ro-chao-nam-moi-2027-20261231150646211.htm"
+     "title": "Không khí lạnh tràn về, miền Bắc đón năm mới trong mưa rét",
+     "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-tran-ve-mien-bac-don-nam-moi-trong-mua-ret-20270101012422872.htm"
     }
    ],
    "term": "ngày đầu năm mới",
    "traffic": 5000,
    "traffic_label": "5000+"
-  },
-  {
-   "at": "2027-01-01T00:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Australia mở đại tiệc pháo hoa ở Sydney đón năm mới 2027",
-     "url": "https://dantri.com.vn/the-gioi/australia-mo-dai-tiec-phao-hoa-o-sydney-don-nam-moi-2027-20261231113616465.htm"
-    }
-   ],
-   "term": "giờ việt nam",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T23:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "80 Level",
-     "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
-     "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years"
-    }
-   ],
-   "term": "epic game",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T23:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Nho 12 trái hút khách nhờ trào lưu cầu may năm mới",
-     "url": "https://vnexpress.net/nho-12-trai-hut-khach-nho-trao-luu-cau-may-nam-moi-5161858.html"
-    }
-   ],
-   "term": "ăn nho giao thừa",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-31T22:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Chương trình truyền hình tôn vinh người làm khoa học công nghệ",
-     "url": "https://vnexpress.net/chuong-trinh-truyen-hinh-ton-vinh-nguoi-lam-khoa-hoc-cong-nghe-5162258.html"
-    }
-   ],
-   "term": "vtvgo",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2026-12-31T22:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Al Kholood vs Al Hazem, 22h10 ngày 31/12: Phấn đấu vào Top 6",
-     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-kholood-vs-al-hazem-22h10-ngay-31-12-5360312612.html"
-    }
-   ],
-   "term": "al-kholood club đấu với al-hazm",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2026-12-31T21:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnEconomy",
-     "title": "Thiệp chúc mừng năm mới Đinh Mùi 2027 của Tổng Bí thư, Chủ tịch nước Tô Lâm",
-     "url": "https://vneconomy.vn/tag/thiep-chuc-mung-nam-moi-dinh-mui-2027-cua-tong-bi-thu-chu-tich-nuoc-to-lam"
-    }
-   ],
-   "term": "chúc mừng năm mới",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2026-12-31T19:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "4 sản phẩm Zalo được vinh danh giải 'Make in Viet Nam 2026'",
-     "url": "https://vnexpress.net/4-san-pham-zalo-duoc-vinh-danh-giai-make-in-viet-nam-2026-5161833.html"
-    }
-   ],
-   "term": "fpt play",
-   "traffic": 500,
-   "traffic_label": "500+"
   }
  ]
 }
