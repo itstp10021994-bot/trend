@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2027-01-01T22:50+07:00",
+   "at": "2027-01-02T04:00+07:00",
    "education": false,
    "news": [
     {
      "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Al Nassr vs Al Hilal, 23h30 ngày 1/1: Chia điểm ngày đầu năm",
-     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-nassr-vs-al-hilal-23h30-ngay-1-1-chia-diem-ngay-dau-nam-5361392612.html"
+     "title": "Nhận định bóng đá Burnley vs Sheffield United, 00h30 ngày 2/1: Mục tiêu top 8",
+     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-burnley-vs-sheffield-united-00h30-ngay-2-1-5361262612.html"
     }
    ],
-   "term": "al-nassr đấu với al hilal",
+   "term": "thứ hạng của burnley gặp câu lạc bộ bóng đá sheffield united",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-02T02:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BBC",
+     "title": "Match Summary",
+     "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t"
+    }
+   ],
+   "term": "burnley",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-02T02:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Leeds vs Everton, 03h00 ngày 2/1: Chờ Dominic Calvert-Lewin tỏa sáng",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-leeds-vs-everton-03h00-ngay-2-1-cho-dominic-calvert-lewin-toa-sang-5361282612.html"
+    }
+   ],
+   "term": "leeds đấu với everton",
    "traffic": 5000,
    "traffic_label": "5000+"
   },
   {
-   "at": "2027-01-01T22:50+07:00",
+   "at": "2027-01-02T02:10+07:00",
    "education": false,
    "news": [
     {
-     "source": "The Guardian",
-     "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-     "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live"
+     "source": "bongda.com.vn",
+     "title": "Hợp đồng mới giúp Daniel Farke định hình Leeds theo cách riêng",
+     "url": "https://bongda.com.vn/hop-dong-moi-giup-daniel-farke-dinh-hinh-leeds-theo-cach-rieng-d861058.html"
     }
    ],
-   "term": "west ham",
+   "term": "hull city – leeds",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T22:30+07:00",
+   "at": "2027-01-02T02:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Southampton vs Cardiff, 22h00 ngày 1/1: Chặn đà sa sút",
-     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-southampton-vs-cardiff-22h00-ngay-1-1-chan-da-sa-sut-5361252612.html"
+     "source": "Last Word On Sports",
+     "title": "Leeds United vs Everton: Confirmed Lineups and Team News",
+     "url": "https://lastwordonsports.com/football/2027/01/01/leeds-united-vs-everton-cl-dec/"
     }
    ],
-   "term": "southampton đấu với cardiff",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "leeds",
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
-   "at": "2027-01-01T22:20+07:00",
+   "at": "2027-01-02T01:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Premier League Leeds United vs Everton match preview",
-     "url": "https://news.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-leeds-united-vs-everton-tai-premier-league-1825772.ldo"
+     "source": "ESPN",
+     "title": "Man Utd 2-0 Nottm Forest (Dec 27, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879195"
     }
    ],
-   "term": "leeds vs everton",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T21:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Quá khứ của 1 Anh tài Vbiz: Hơn 20 tuổi vẫn xin tiền bố mẹ, giờ tham gia show nào là hot lấn át cast chính",
-     "url": "https://cafef.vn/qua-khu-cua-1-anh-tai-vbiz-hon-20-tuoi-van-xin-tien-bo-me-gio-tham-gia-show-nao-la-hot-lan-at-cast-chinh-188270101195103225.chn"
-    }
-   ],
-   "term": "kênh 14",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2027-01-01T21:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Millwall vs Wolves, 19h30 ngày 1/1: 'Bầy sói' đại náo The Den",
-     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-millwall-vs-wolves-19h30-ngay-1-1-bay-soi-dai-nao-the-den-5361132612.html"
-    }
-   ],
-   "term": "thứ hạng của millwall gặp wolves",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2027-01-01T21:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Bristol vs West Ham, 22h00 ngày 1/1: Búa tạ ra đòn",
-     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-bristol-vs-west-ham-22h00-ngay-1-1-bua-ta-ra-don-5361312612.html"
-    }
-   ],
-   "term": "bristol city đấu với west ham",
-   "traffic": 2000,
-   "traffic_label": "2000+"
-  },
-  {
-   "at": "2027-01-01T21:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "The Telegraph",
-     "title": "Russian woman linked to cyber attack on supermarket freezers",
-     "url": "https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/"
-    }
-   ],
-   "term": "hacker",
+   "term": "leed vs",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-01T21:00+07:00",
-   "education": true,
+   "at": "2027-01-02T01:30+07:00",
+   "education": false,
    "news": [
     {
-     "source": "VTV.vn",
-     "title": "Tháo gỡ điểm nghẽn, nâng cao năng lực doanh nghiệp và hộ kinh doanh",
-     "url": "https://vtv.vn/thao-go-diem-nghen-nang-cao-nang-luc-doanh-nghiep-va-ho-kinh-doanh-100261231074723998.htm"
+     "source": "Tin tức 24h",
+     "title": "Kết quả bóng đá Al Nassr - Al Hilal: Tiếc nuối cho Ronaldo (Saudi Pro League)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-hilal-tiec-nuoi-cho-ronaldo-saudi-pro-league-c48a1824149.html"
     }
    ],
-   "term": "phạm gia túc",
+   "term": "thứ hạng của al-nassr gặp al hilal",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2027-01-02T01:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "OperaWire",
+     "title": "Death of Classical 2026-27 Review: The Little Match Girl Passion",
+     "url": "https://operawire.com/death-of-classical-2026-27-review-the-little-match-girl-passion/"
+    }
+   ],
+   "term": "passion",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-01T20:50+07:00",
+   "at": "2027-01-02T00:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Lễ thượng cờ đầu năm 2027 tại quảng trường Ba Đình",
-     "url": "https://vnexpress.net/le-thuong-co-dau-nam-2027-tai-quang-truong-ba-dinh-5162550.html"
+     "source": "Footboom",
+     "title": "Al Nasr vs Al Dhafra live: events and commentary, 07 January 2027 | footboom1.com",
+     "url": "https://www.footboom1.com/en/football/live-zone/al-nasr-al-dhafra-2027-01-07"
     }
    ],
-   "term": "ngày đầu năm mới vn",
+   "term": "al nasr",
    "traffic": 500,
    "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-02T00:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "NOS",
+     "title": "Ronaldo en Al-Nassr verliezen topper tegen Al-Hilal, mede dankzij assist Summerville",
+     "url": "https://nos.nl/artikel/2646123-ronaldo-en-al-nassr-verliezen-topper-tegen-al-hilal-mede-dankzij-assist-summerville"
+    }
+   ],
+   "term": "crysencio summerville",
+   "traffic": 100,
+   "traffic_label": "100+"
   }
  ],
  "education": {
@@ -244,12 +244,12 @@
    "at": "2027-01-01T19:20+07:00",
    "education": true,
    "first_seen": "2026-12-26T16:07+07:00",
-   "last_seen": "2027-01-01T23:07+07:00",
+   "last_seen": "2027-01-02T05:15+07:00",
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Bộ GDĐT dự kiến bãi bỏ loạt thông tư về bổ nhiệm, xếp lương giáo viên",
-     "url": "https://laodong.vn/giao-duc/bo-gddt-du-kien-bai-bo-loat-thong-tu-ve-bo-nhiem-xep-luong-giao-vien-1826252.ldo"
+     "source": "Báo Tuổi Trẻ",
+     "title": "TP.HCM: 767 giáo viên 'rớt oan' vì lỗi của đơn vị, Sở Giáo dục xin bổ sung chỉ tiêu",
+     "url": "https://tuoitre.vn/tphcm-767-giao-vien-rot-oan-vi-loi-cua-don-vi-so-giao-duc-xin-bo-sung-chi-tieu-100270101130818749.htm"
     }
    ],
    "places": [
@@ -649,13 +649,69 @@
  },
  "hcm": [
   {
-   "at": "2027-01-01T21:50+07:00",
+   "at": "2027-01-02T02:40+07:00",
    "education": false,
    "news": [
     {
      "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Bristol vs West Ham, 22h00 ngày 1/1: Búa tạ ra đòn",
-     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-bristol-vs-west-ham-22h00-ngay-1-1-bua-ta-ra-don-5361312612.html"
+     "title": "Nhận định bóng đá Leeds vs Everton, 03h00 ngày 2/1: Chờ Dominic Calvert-Lewin tỏa sáng",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-leeds-vs-everton-03h00-ngay-2-1-cho-dominic-calvert-lewin-toa-sang-5361282612.html"
+    }
+   ],
+   "term": "leeds đấu với everton",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2027-01-02T01:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Kết quả bóng đá Al Nassr - Al Hilal: Tiếc nuối cho Ronaldo (Saudi Pro League)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-hilal-tiec-nuoi-cho-ronaldo-saudi-pro-league-c48a1824149.html"
+    }
+   ],
+   "term": "thứ hạng của al-nassr gặp al hilal",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2027-01-02T00:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Footboom",
+     "title": "Al Nasr vs Al Dhafra live: events and commentary, 07 January 2027 | footboom1.com",
+     "url": "https://www.footboom1.com/en/football/live-zone/al-nasr-al-dhafra-2027-01-07"
+    }
+   ],
+   "term": "al nasr",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-01T23:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "ESPN",
+     "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
+     "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal"
+    }
+   ],
+   "term": "giải vđqg ả rập xê út",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-01T21:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Bristol City vs West Ham: Chênh lệch ở hàng thủ, 22h00 ngày 01/01/2027",
+     "url": "https://thethao247.vn/395-nhan-dinh-bristol-city-vs-west-ham-chenh-lech-o-hang-thu-22h00-ngay-01-01-2027-c347-d454175.html"
     }
    ],
    "term": "bristol city đấu với west ham",
@@ -665,16 +721,10 @@
   {
    "at": "2027-01-01T21:30+07:00",
    "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Dàn ca sĩ khuấy động lễ hội countdown",
-     "url": "https://vnexpress.net/dan-ca-si-khuay-dong-le-hoi-countdown-5162496.html"
-    }
-   ],
+   "news": [],
    "term": "pháo hoa",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
    "at": "2027-01-01T21:20+07:00",
@@ -709,9 +759,9 @@
    "education": false,
    "news": [
     {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Neom SC vs Al Ahli, 21h00 ngày 1/1: Bản lĩnh ông lớn",
-     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-neom-sc-vs-al-ahli-21h00-ngay-1-1-ban-linh-ong-lon-5361362612.html"
+     "source": "Thể Thao 247",
+     "title": "Nhận định Neom SC vs Al Ahli: Cạm bẫy khi dâng cao, 21h00 ngày 01/01/2027",
+     "url": "https://thethao247.vn/395-nhan-dinh-neom-sc-vs-al-ahli-cam-bay-khi-dang-cao-21h00-ngay-01-01-2027-c369-d454109.html"
     }
    ],
    "term": "neom sc đấu với al-ahli saudi",
@@ -723,70 +773,14 @@
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "3-day weather forecast from January 1st to January 3rd, 2027 in all three regions",
-     "url": "https://news.laodong.vn/ban-tin/du-bao-thoi-tiet-3-ngay-toi-tu-11-den-312027-o-ca-ba-mien-1825901.ldo"
+     "source": "Tempo.co English",
+     "title": "First Day of 2027 Weather: Overcast Jakarta, Light Rain",
+     "url": "https://en.tempo.co/read/2126704/first-day-of-2027-weather-overcast-jakarta-light-rain"
     }
    ],
    "term": "weather tomorrow",
    "traffic": 500,
    "traffic_label": "500+"
-  },
-  {
-   "at": "2027-01-01T20:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Thanh Niên",
-     "title": "Xổ số miền Nam ngày 1 tháng 1: Loạt vé trúng 40 tỉ đồng đầu năm 2027",
-     "url": "https://thanhnien.vn/xo-so-mien-nam-ngay-1-thang-1-loat-ve-trung-40-ti-dong-dau-nam-2027-185270101090028343.htm"
-    }
-   ],
-   "term": "xổ số miền nam ngày 01 tháng 01 năm 2027",
-   "traffic": 10000,
-   "traffic_label": "10000+"
-  },
-  {
-   "at": "2027-01-01T20:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Bóng đá",
-     "title": "Nhận định bóng đá Millwall vs Wolves, 19h30 ngày 1/1: 'Bầy sói' đại náo The Den",
-     "url": "https://bongdaplus.vn/hang-nhat-anh/nhan-dinh-bong-da-millwall-vs-wolves-19h30-ngay-1-1-bay-soi-dai-nao-the-den-5361132612.html"
-    }
-   ],
-   "term": "millwall đấu với wolves",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-01T19:20+07:00",
-   "education": true,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Bộ GDĐT dự kiến bãi bỏ loạt thông tư về bổ nhiệm, xếp lương giáo viên",
-     "url": "https://laodong.vn/giao-duc/bo-gddt-du-kien-bai-bo-loat-thong-tu-ve-bo-nhiem-xep-luong-giao-vien-1826252.ldo"
-    }
-   ],
-   "term": "giáo viên",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-01T18:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tạp chí Văn nghệ quân đội",
-     "title": "xsmb sxmb kết quả xổ số miền bắc xstd",
-     "url": "http://vannghequandoi.com.vn/diemdanh-20261230/xsmb-sxmb-ket-qua-xo-so-mien-bac-xstd/"
-    }
-   ],
-   "term": "sxmb",
-   "traffic": 2000,
-   "traffic_label": "2000+"
   }
  ]
 }
