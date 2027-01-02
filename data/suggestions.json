@@ -107,13 +107,13 @@
    "học bổng gachon",
    "học bổng hiệp định hungary 2027",
    "học bổng stem",
-   "học bổng trần đại nghĩa",
    "học bổng nâng bước thủ khoa 2026",
    "học bổng trần đại nghĩa vĩnh long",
    "học bổng kkht ctu",
    "học bổng chính phủ trung quốc 2027",
    "học bổng erasmus mundus 2026",
-   "học bổng thạc sĩ việt nam"
+   "học bổng thạc sĩ việt nam",
+   "học bổng 179 chính phủ"
   ],
   "học phí": [
    "học phí y thái bình 2026",
@@ -168,8 +168,7 @@
    "học tiếng anh thiếu nhi qua bài hát"
   ],
   "ielts": [
-   "ielts doc",
-   "ielts doc vercel app",
+   "ielts tăng giá",
    "ielts writing",
    "ielts speaking",
    "ielts cambridge",
@@ -177,7 +176,8 @@
    "ielts dictionary",
    "ielts 8.0",
    "ielts online tests",
-   "ielts reading"
+   "ielts reading",
+   "ielts test"
   ]
  },
  "thi-cu": {
@@ -232,20 +232,18 @@
  },
  "tuyen-sinh": {
   "tuyển sinh": [
-   "tuyển sinh 2027 hcmue",
-   "tuyển sinh học viện ngoại giao 2027",
    "tuyển sinh hub 2027",
    "tuyển sinh ussh hcm 2027",
+   "tuyển sinh ued 2027",
+   "tuyển sinh vaa 2027",
    "tuyển sinh dav 2027",
+   "tuyển sinh đại học hải phòng 2027",
+   "tuyển sinh đại học quy nhơn 2027",
    "tuyển sinh đại học kinh tế đà nẵng 2027",
    "tuyển sinh uel 2027",
-   "tuyển sinh dav",
-   "tuyển sinh đại học hàng hải 2027",
-   "tuyển sinh đại học sư phạm đà nẵng 2027"
+   "tuyển sinh hcmue 2027"
   ],
   "điểm chuẩn": [
-   "điểm chuẩn rmit",
-   "điểm chuẩn ueh",
    "điểm chuẩn đại học công nghệ giao thông vận tải",
    "điểm chuẩn sư phạm tphcm 2026",
    "điểm chuẩn đại học y hải phòng 2026",
@@ -253,7 +251,9 @@
    "điểm chuẩn haui 2025",
    "điểm chuẩn đại học công đoàn",
    "điểm chuẩn tdmu 2026",
-   "điểm chuẩn y hải phòng 2026"
+   "điểm chuẩn y hải phòng 2026",
+   "điểm chuẩn học viện kỹ thuật quân sự năm 2026",
+   "điểm chuẩn đại học văn hoá hà nội 2026"
   ]
  }
 }
