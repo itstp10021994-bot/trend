@@ -1,144 +1,144 @@
 {
  "current": [
   {
-   "at": "2027-01-02T17:00+07:00",
+   "at": "2027-01-02T23:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Dân trí",
-     "title": "Trung Quốc: CSGT yêu cầu người vi phạm giao thông ngồi chép luật",
-     "url": "https://dantri.com.vn/o-to-xe-may/trung-quoc-csgt-yeu-cau-nguoi-vi-pham-giao-thong-ngoi-chep-luat-20270101153813796.htm"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Sociedad vs Osasuna, 00h30 ngày 3/1: Khó vượt ải Anoeta",
+     "url": "https://bongdaplus.vn/la-liga/nhan-dinh-bong-da-sociedad-vs-osasuna-00h30-ngay-3-1-kho-vuot-ai-anoeta-5362022612.html"
     }
    ],
-   "term": "cảnh sát",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "real sociedad đấu với osasuna",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T17:00+07:00",
+   "at": "2027-01-02T23:50+07:00",
    "education": false,
    "news": [
     {
      "source": "BBC",
-     "title": "Truck explosion in New York City injures eight people",
-     "url": "https://www.bbc.com/news/articles/ck3008qlzrg3o"
+     "title": "Torino vs Venezia: Italian Serie A stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cqp99yze23grt"
     }
    ],
-   "term": "8",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T16:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Quế Ngọc Hải gia nhập CLB Công an Hà Nội",
-     "url": "https://www.24h.com.vn/bong-da/que-ngoc-hai-gia-nhap-clb-cong-an-ha-noi-c48a1824307.html"
-    }
-   ],
-   "term": "quế ngọc hải",
+   "term": "thứ hạng của torino fc gặp venezia f.c.",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T16:50+07:00",
+   "at": "2027-01-02T23:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Hồ Ngọc Hà, Sơn.K khuấy động chương trình Quảng Ninh chào năm mới 2027",
-     "url": "https://laodong.vn/ldt/tin-tuc/ho-ngoc-ha-sonk-khuay-dong-chuong-trinh-quang-ninh-chao-nam-moi-2027-1826012.ldo"
+     "source": "Sky Sports",
+     "title": "Bournemouth vs Aston Villa LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610901/bournemouth-vs-aston-villa-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
     }
    ],
-   "term": "quảng",
+   "term": "aston villa",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T15:50+07:00",
+   "at": "2027-01-02T23:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Brisbane Roar",
-     "title": "ALM MW11 Preview: Sydney FC vs Brisbane Roar",
-     "url": "https://brisbaneroar.com.au/news/alm-mw11-preview-sydney-fc-vs-brisbane-roar/"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Bournemouth vs Aston Villa, 00h30 ngày 3/1: Quà năm mới cho The Cherries",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-bournemouth-vs-aston-villa-00h30-ngay-3-1-qua-nam-moi-cho-the-cherries-5362112612.html"
     }
    ],
-   "term": "sydney fc",
+   "term": "bournemouth đấu với aston villa",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2027-01-02T23:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Sports Mole",
+     "title": "Preview: Sunderland vs. Hull City - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-hull-city-prediction-team-news-lineups_612202.html"
+    }
+   ],
+   "term": "sunderland – hull city",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-02T23:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Roma vs Frosinone, 00h00 ngày 3/1: Không thể mắc thêm sai lầm",
+     "url": "https://bongdaplus.vn/serie-a/nhan-dinh-bong-da-roma-vs-frosinone-00h00-ngay-3-1-khong-the-mac-them-sai-lam-5361982612.html"
+    }
+   ],
+   "term": "roma đấu với frosinone",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-02T23:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tribuna.com",
+     "title": "'Bewildering decision': Liverpool fans question Andoni Iraola's selection for Coventry clash",
+     "url": "https://tribuna.com/en/blogs/bewildering-decision-liverpool-fans-question-andoni-iraolas/"
+    }
+   ],
+   "term": "trey nyoni",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T15:50+07:00",
+   "at": "2027-01-02T23:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Pasquale Pillitteri",
-     "title": "PewDiePie Releases Ajax, an Uncensored AI That Runs on Your PC",
-     "url": "https://pasqualepillitteri.it/en/news/51794/pewdiepie-releases-ajax-uncensored-ai-that-runs-on-your-pc"
+     "source": "The Guardian",
+     "title": "European football: Fiorentina stun leaders Lazio; Atlético edge past Rayo",
+     "url": "https://www.theguardian.com/football/2027/jan/02/european-football-fiorentina-lazio-roma-barcelona-milan"
     }
    ],
-   "term": "ajax ai",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T15:00+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo Dân trí",
-     "title": "Sân bay Tân Sơn Nhất vắng vẻ chiều cuối năm, khách làm thủ tục nhanh gọn",
-     "url": "https://dantri.com.vn/thoi-su/san-bay-tan-son-nhat-vang-ve-chieu-cuoi-nam-khach-lam-thu-tuc-nhanh-gon-20261231204238157.htm"
-    }
-   ],
-   "term": "hành khách",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T14:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Thể Thao 247",
-     "title": "Nhận định Sydney FC vs Brisbane Roar: Bài toán chuyển hóa cơ hội, 15h40 ngày 02/01/2027",
-     "url": "https://thethao247.vn/395-nhan-dinh-sydney-fc-vs-brisbane-roar-bai-toan-chuyen-hoa-co-hoi-15h40-ngay-02-01-2027-c366-d454159.html"
-    }
-   ],
-   "term": "sydney đấu với brisbane",
+   "term": "thứ hạng của fiorentina gặp lazio",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2027-01-02T14:40+07:00",
+   "at": "2027-01-02T22:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Thanh Niên",
-     "title": "Những thiết bị đáng mong chờ trong năm 2027",
-     "url": "https://thanhnien.vn/nhung-thiet-bi-dang-mong-cho-trong-nam-2027-185270102074802581.htm"
+     "source": "Yahoo",
+     "title": "‘Do Not Gift Up!’: Executive Assistant’s Warning Against Buying Bosses Gifts Sparks Online Debate",
+     "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/not-gift-executive-assistant-warning-133000708.html"
     }
    ],
-   "term": "iphone 20",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "term": "gift",
+   "traffic": 200,
+   "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T14:30+07:00",
+   "at": "2027-01-02T22:20+07:00",
    "education": false,
    "news": [
     {
-     "source": "Trung tâm Nội dung số và Truyền thông",
-     "title": "Từ 1/1/2027, Hà Nội hỗ trợ 4 triệu đồng cho phụ nữ sinh đủ 2 con trước 35 tuổi",
-     "url": "https://vietnammedia.vnanet.vn/news/tu-1-1-2027-ha-noi-ho-tro-4-trieu-dong-cho-phu-nu-sinh-du-2-con-truoc-35-tuoi-215303.htm"
+     "source": "Goal.com",
+     "title": "How to get Al-Wasl vs Al-Nasr SC tickets: ADNOC Pro League prices, fixture information, last-minute sales & more",
+     "url": "https://www.goal.com/en-za/tickets-travel/match/al-wasl-al-nasr-sc-tickets/A~blt53445bfbca5be9f5"
     }
    ],
-   "term": "phụ nữ",
-   "traffic": 500,
-   "traffic_label": "500+"
+   "term": "al wasl đấu với al nasr",
+   "traffic": 2000,
+   "traffic_label": "2000+"
   }
  ],
  "education": {
@@ -649,142 +649,142 @@
  },
  "hcm": [
   {
-   "at": "2027-01-02T16:50+07:00",
+   "at": "2027-01-02T23:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Trung hôm nay ngày 2/1/2027: XSMT thứ Bảy hàng tuần",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-trung-hom-nay-ngay-2-1-2027-xsmt-thu-bay-hang-tuan-2590735.html"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Bournemouth vs Aston Villa, 00h30 ngày 3/1: Quà năm mới cho The Cherries",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-bournemouth-vs-aston-villa-00h30-ngay-3-1-qua-nam-moi-cho-the-cherries-5362112612.html"
     }
    ],
-   "term": "xsmt thứ 7",
-   "traffic": 5000,
-   "traffic_label": "5000+"
-  },
-  {
-   "at": "2027-01-02T15:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Trung tâm Nội dung số và Truyền thông",
-     "title": "Từ 1/1/2027, Hà Nội hỗ trợ 4 triệu đồng cho phụ nữ sinh đủ 2 con trước 35 tuổi",
-     "url": "https://vietnammedia.vnanet.vn/news/tu-1-1-2027-ha-noi-ho-tro-4-trieu-dong-cho-phu-nu-sinh-du-2-con-truoc-35-tuoi-215303.htm"
-    }
-   ],
-   "term": "phụ nữ",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T15:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "2SAO",
-     "title": "MC Thảo Vân đến nhà thăm NSND Công Lý, phản ứng của bà xã Ngọc Hà gây chú ý",
-     "url": "https://2sao.vn/mc-thao-van-den-nha-tham-nsnd-cong-ly-phan-ung-cua-ba-xa-ngoc-ha-gay-chu-y-5145248.html"
-    }
-   ],
-   "term": "thảo vân",
+   "term": "bournemouth đấu với aston villa",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T14:20+07:00",
+   "at": "2027-01-02T23:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Lịch chi trả lương hưu, trợ cấp BHXH ở Hà Nội tháng 1 và tháng 2.2027",
-     "url": "https://laodong.vn/cong-doan/lich-chi-tra-luong-huu-tro-cap-bhxh-o-ha-noi-thang-1-va-thang-22027-1826414.ldo"
+     "source": "BBC",
+     "title": "Brentford vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cwx22glmj04dt"
     }
    ],
-   "term": "lương hưu",
-   "traffic": 1000,
-   "traffic_label": "1000+"
+   "term": "brentford – crystal palace",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2027-01-02T12:20+07:00",
+   "at": "2027-01-02T23:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Giá vàng hôm nay 2.1: Bật tăng, dao động trong biên độ hẹp",
-     "url": "https://laodong.vn/tien-te-dau-tu/gia-vang-hom-nay-21-bat-tang-dao-dong-trong-bien-do-hep-1826379.ldo"
+     "source": "Sky Sports",
+     "title": "Liverpool vs Coventry LIVE! Premier League score updates, news, prediction and line-ups",
+     "url": "https://www.skysports.com/football/live-blog/13610894/liverpool-vs-coventry-live-premier-league-score-updates-news-prediction-and-line-ups"
     }
    ],
-   "term": "vàng",
-   "traffic": 2000,
-   "traffic_label": "2000+"
+   "term": "liverpool vs coventry",
+   "traffic": 100,
+   "traffic_label": "100+"
   },
   {
-   "at": "2027-01-02T11:40+07:00",
+   "at": "2027-01-02T22:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Dự báo 5 tỉnh thành sắp mưa dông từ chiều nay, có nơi mưa to trên 80mm",
-     "url": "https://laodong.vn/moi-truong/du-bao-5-tinh-thanh-sap-mua-dong-tu-chieu-nay-co-noi-mua-to-tren-80mm-1826428.ldo"
+     "source": "Goal.com",
+     "title": "How to get Al-Wasl vs Al-Nasr SC tickets: ADNOC Pro League prices, fixture information, last-minute sales & more",
+     "url": "https://www.goal.com/en-za/tickets-travel/match/al-wasl-al-nasr-sc-tickets/A~blt53445bfbca5be9f5"
     }
    ],
-   "term": "mưa",
+   "term": "al wasl đấu với al nasr",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2027-01-02T09:50+07:00",
+   "at": "2027-01-02T22:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "Dispatch exclusively reports Park Bo Young dating actor 4 years younger Gong Myung",
-     "url": "https://news.laodong.vn/van-hoa-giai-tri/dispatch-dua-tin-doc-quyen-park-bo-young-hen-ho-voi-dien-vien-kem-4-tuoi-gong-myung-1826425.ldo"
+     "source": "BBC",
+     "title": "Arsenal vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c9drrxdv3j4zt"
     }
    ],
-   "term": "park bo young",
+   "term": "arsenal vs ipswich town",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-02T22:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "BBC",
+     "title": "Brighton & Hove Albion 4-2 Manchester United: Impressive Seagulls move up to second",
+     "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+    }
+   ],
+   "term": "brighton & hove albion f.c. vs manchester united f.c. standings",
    "traffic": 500,
    "traffic_label": "500+"
   },
   {
-   "at": "2027-01-02T09:10+07:00",
+   "at": "2027-01-02T21:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Khoảnh khắc 'Mẹ của các loại bom' kích nổ trên đảo tiền tiêu Iran",
-     "url": "https://vnexpress.net/khoanh-khac-me-cua-cac-loai-bom-kich-no-tren-dao-tien-tieu-iran-5162794.html"
+     "source": "Tạp chí Bóng đá",
+     "title": "Nhận định bóng đá Sunderland vs Hull, 22h00 ngày 2/1: 'Mèo đen' khó thắng",
+     "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-sunderland-vs-hull-22h00-ngay-2-1-5361922612.html"
     }
    ],
-   "term": "iran",
+   "term": "sunderland đấu với hull city",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-02T21:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Tin tức 24h",
+     "title": "Trực tiếp bóng đá Brighton - MU: \"Quỷ đỏ\" bất lực, thất bại ra về (Hết giờ)",
+     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-brighton-mu-quy-do-quyet-pha-dop-san-khach-ngoai-hang-anh-c48a1824160.html"
+    }
+   ],
+   "term": "thứ hạng của brighton gặp man utd",
+   "traffic": 20000,
+   "traffic_label": "20000+"
+  },
+  {
+   "at": "2027-01-02T21:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Brentford vs Crystal Palace: Khoảng trống giữa các tuyến Palace, 22h00 ngày 02/01/2027",
+     "url": "https://thethao247.vn/395-nhan-dinh-brentford-vs-crystal-palace-khoang-trong-giua-cac-tuyen-palace-22h00-ngay-02-01-2027-c347-d454327.html"
+    }
+   ],
+   "term": "brentford đấu với crystal palace",
    "traffic": 1000,
    "traffic_label": "1000+"
   },
   {
-   "at": "2027-01-02T09:10+07:00",
+   "at": "2027-01-02T21:30+07:00",
    "education": false,
    "news": [
     {
-     "source": "Laodong.vn",
-     "title": "1 Thiếu tướng, 1 Đại tá Quân đội thôi giữ chức vụ, nghỉ chờ hưu",
-     "url": "https://laodong.vn/thoi-su/1-thieu-tuong-1-dai-ta-quan-doi-thoi-giu-chuc-vu-nghi-cho-huu-1824639.ldo"
+     "source": "BBC",
+     "title": "Nottingham Forest 1-0 Fulham: Forest edge out Fulham to pile pressure on Arbeloa",
+     "url": "https://www.bbc.com/sport/football/live/cwz003m594g5t"
     }
    ],
-   "term": "thiếu tướng quân đội nhân dân việt nam",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-02T07:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Vòng 1/8 Cúp Quốc gia, Xuân Son ra mắt CAND",
-     "url": "https://vietnamnet.vn/vong-1-8-cup-quoc-gia-xuan-son-ra-mat-cand-2590654.html"
-    }
-   ],
-   "term": "nguyễn xuân son",
+   "term": "nottm forest đấu với fulham",
    "traffic": 500,
    "traffic_label": "500+"
   }

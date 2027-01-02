@@ -90,9 +90,9 @@
    "lương giáo viên tiểu học bao nhiêu",
    "lương giáo viên cấp 3 bao nhiêu tiền một tháng",
    "lương giáo viên cấp 2 bao nhiêu tiền một tháng",
-   "lương giáo viên 2027",
    "lương giáo viên cấp 1 bao nhiêu tiền một tháng",
-   "lương giáo viên bao nhiêu"
+   "lương giáo viên bao nhiêu",
+   "lương giáo viên cấp 2 bao nhiêu"
   ]
  },
  "hoc-phi": {
@@ -101,11 +101,11 @@
    "học bổng chính phủ",
    "học bổng 179",
    "học bổng nghị định 179",
-   "học bổng stem chính phủ",
    "học bổng trần đại nghĩa",
+   "học bổng stem chính phủ",
+   "học bổng trần đại nghĩa vĩnh long",
    "học bổng ueh",
-   "học bổng stem hust",
-   "học bổng hiệp định hungary 2027"
+   "học bổng stem hust"
   ],
   "học phí": [
    "học phí hcmus",
@@ -159,11 +159,11 @@
    "ielts mate",
    "ielts dictionary",
    "ielts online test",
+   "ielts online tests",
    "ielts reading",
    "ielts fighter",
    "ielts là gì",
    "ielts listening",
-   "ielts doc",
    "ielts speaking"
   ]
  },
@@ -218,24 +218,24 @@
  "tuyen-sinh": {
   "tuyển sinh": [
    "tuyển sinh 247",
+   "tuyển sinh đại học dược hà nội 2022",
    "tuyển sinh 2027",
    "tuyển sinh hcmue",
-   "tuyển sinh đại học dược hà nội 2022",
-   "tuyển sinh đại học dược hà nội 2022 filetype pdf",
    "tuyển sinh đại học năm 2027",
-   "tuyển sinh hcmue 2027",
+   "tuyển sinh đại học dược hà nội 2022 filetype pdf",
    "tuyển sinh đầu cấp",
-   "tuyển sinh đại học dược hà nội 2026"
+   "tuyển sinh đại học dược hà nội 2026",
+   "tuyển sinh lớp 10"
   ],
   "điểm chuẩn": [
    "điểm chuẩn lớp 10 năm 2026",
    "điểm chuẩn neu",
    "điểm chuẩn lớp 10 năm 2026 hà nội",
-   "điểm chuẩn ueh",
-   "điểm chuẩn đại học bách khoa hà nội 2026",
    "điểm chuẩn hust",
+   "điểm chuẩn đại học bách khoa hà nội 2026",
    "điểm chuẩn neu 2026",
    "điểm chuẩn bách khoa",
+   "điểm chuẩn ueh",
    "điểm chuẩn tuyển sinh lớp 10 năm 2026 tp hcm"
   ]
  }
