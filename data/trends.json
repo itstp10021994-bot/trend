@@ -1,138 +1,144 @@
 {
  "current": [
   {
-   "at": "2027-01-02T09:00+07:00",
+   "at": "2027-01-02T17:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Việt Nam thân thiện, mến khách trong bài hát đầu năm mới của nhạc sĩ Huy Tuấn và Hòa Minzy",
-     "url": "https://tuoitre.vn/viet-nam-than-thien-men-khach-trong-bai-hat-dau-nam-moi-cua-nhac-si-huy-tuan-va-hoa-minzy-100270101123407753.htm"
+     "source": "Báo Dân trí",
+     "title": "Trung Quốc: CSGT yêu cầu người vi phạm giao thông ngồi chép luật",
+     "url": "https://dantri.com.vn/o-to-xe-may/trung-quoc-csgt-yeu-cau-nguoi-vi-pham-giao-thong-ngoi-chep-luat-20270101153813796.htm"
     }
    ],
-   "term": "hòa minzy",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-02T08:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Báo VietNamNet",
-     "title": "Kết quả xổ số miền Bắc hôm nay ngày 1/1/2027",
-     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-1-1-2027-xsmb-thu-sau-2590178.html"
-    }
-   ],
-   "term": "miền bắc (việt nam)",
-   "traffic": 50000,
-   "traffic_label": "50000+"
-  },
-  {
-   "at": "2027-01-02T08:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "allkpop",
-     "title": "Park Bo Young and Gong Myung reportedly dating as Dispatch reveals 2027's first celebrity couple",
-     "url": "https://www.allkpop.com/article/2027/01/park-bo-young-and-gong-myung-reportedly-dating-as-dispatch-reveals-2027s-first-celebrity-couple"
-    }
-   ],
-   "term": "park bo young",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2027-01-02T08:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "The National Interest",
-     "title": "Russia Wants to Turn Its Two-Seat Su-57 Fighter into a Drone Quarterback",
-     "url": "https://nationalinterest.org/blog/buzz/russia-wants-turn-two-seat-su-57-fighter-into-drone-quarterback-ps-122926"
-    }
-   ],
-   "term": "sukhoi su-57",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T08:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "1 Thiếu tướng, 1 Đại tá Quân đội thôi giữ chức vụ, nghỉ chờ hưu",
-     "url": "https://laodong.vn/thoi-su/1-thieu-tuong-1-dai-ta-quan-doi-thoi-giu-chuc-vu-nghi-cho-huu-1824639.ldo"
-    }
-   ],
-   "term": "thiếu tướng quân đội nhân dân việt nam",
+   "term": "cảnh sát",
    "traffic": 2000,
    "traffic_label": "2000+"
   },
   {
-   "at": "2027-01-02T08:00+07:00",
+   "at": "2027-01-02T17:00+07:00",
    "education": false,
    "news": [
     {
-     "source": "Tin tức 24h",
-     "title": "Lịch thi đấu các giải bi-a Việt Nam và thế giới 2027 mới nhất",
-     "url": "https://www.24h.com.vn/the-thao/lich-thi-dau-cac-giai-bi-a-viet-nam-va-the-gioi-2027-moi-nhat-c101a1821177.html"
+     "source": "BBC",
+     "title": "Truck explosion in New York City injures eight people",
+     "url": "https://www.bbc.com/news/articles/ck3008qlzrg3o"
     }
    ],
-   "term": "bida carom 3 băng",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-02T07:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Những hành vi khiến quyết định bổ nhiệm giáo sư, phó giáo sư bị hủy bỏ từ năm 2027",
-     "url": "https://laodong.vn/giao-duc/nhung-hanh-vi-khien-quyet-dinh-bo-nhiem-giao-su-pho-giao-su-bi-huy-bo-tu-nam-2027-1825191.ldo"
-    }
-   ],
-   "term": "giáo sư",
-   "traffic": 500,
-   "traffic_label": "500+"
-  },
-  {
-   "at": "2027-01-02T07:50+07:00",
-   "education": false,
-   "news": [],
-   "term": "câu lạc bộ bóng đá hồng lĩnh hà tĩnh",
+   "term": "8",
    "traffic": 100,
    "traffic_label": "100+"
   },
   {
-   "at": "2027-01-02T07:40+07:00",
+   "at": "2027-01-02T16:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "Digg",
-     "title": "MrBeast shares contestant’s defense against ‘captivity’ claim, Dexerto reports",
-     "url": "https://digg.com/entertainment/9zwggdct"
+     "source": "Tin tức 24h",
+     "title": "Quế Ngọc Hải gia nhập CLB Công an Hà Nội",
+     "url": "https://www.24h.com.vn/bong-da/que-ngoc-hai-gia-nhap-clb-cong-an-ha-noi-c48a1824307.html"
     }
    ],
-   "term": "mr beast",
+   "term": "quế ngọc hải",
    "traffic": 200,
    "traffic_label": "200+"
   },
   {
-   "at": "2027-01-02T07:30+07:00",
+   "at": "2027-01-02T16:50+07:00",
    "education": false,
    "news": [
     {
-     "source": "VnExpress",
-     "title": "Khoảnh khắc phòng không Israel đối phó tên lửa nhằm vào Tel Aviv",
-     "url": "https://vnexpress.net/khoanh-khac-phong-khong-israel-doi-pho-ten-lua-nham-vao-tel-aviv-5162739.html"
+     "source": "Laodong.vn",
+     "title": "Hồ Ngọc Hà, Sơn.K khuấy động chương trình Quảng Ninh chào năm mới 2027",
+     "url": "https://laodong.vn/ldt/tin-tuc/ho-ngoc-ha-sonk-khuay-dong-chuong-trinh-quang-ninh-chao-nam-moi-2027-1826012.ldo"
     }
    ],
-   "term": "iran",
+   "term": "quảng",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-02T15:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Brisbane Roar",
+     "title": "ALM MW11 Preview: Sydney FC vs Brisbane Roar",
+     "url": "https://brisbaneroar.com.au/news/alm-mw11-preview-sydney-fc-vs-brisbane-roar/"
+    }
+   ],
+   "term": "sydney fc",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-02T15:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Pasquale Pillitteri",
+     "title": "PewDiePie Releases Ajax, an Uncensored AI That Runs on Your PC",
+     "url": "https://pasqualepillitteri.it/en/news/51794/pewdiepie-releases-ajax-uncensored-ai-that-runs-on-your-pc"
+    }
+   ],
+   "term": "ajax ai",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-02T15:00+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Dân trí",
+     "title": "Sân bay Tân Sơn Nhất vắng vẻ chiều cuối năm, khách làm thủ tục nhanh gọn",
+     "url": "https://dantri.com.vn/thoi-su/san-bay-tan-son-nhat-vang-ve-chieu-cuoi-nam-khach-lam-thu-tuc-nhanh-gon-20261231204238157.htm"
+    }
+   ],
+   "term": "hành khách",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-02T14:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Thể Thao 247",
+     "title": "Nhận định Sydney FC vs Brisbane Roar: Bài toán chuyển hóa cơ hội, 15h40 ngày 02/01/2027",
+     "url": "https://thethao247.vn/395-nhan-dinh-sydney-fc-vs-brisbane-roar-bai-toan-chuyen-hoa-co-hoi-15h40-ngay-02-01-2027-c366-d454159.html"
+    }
+   ],
+   "term": "sydney đấu với brisbane",
    "traffic": 1000,
    "traffic_label": "1000+"
+  },
+  {
+   "at": "2027-01-02T14:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo Thanh Niên",
+     "title": "Những thiết bị đáng mong chờ trong năm 2027",
+     "url": "https://thanhnien.vn/nhung-thiet-bi-dang-mong-cho-trong-nam-2027-185270102074802581.htm"
+    }
+   ],
+   "term": "iphone 20",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-02T14:30+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Trung tâm Nội dung số và Truyền thông",
+     "title": "Từ 1/1/2027, Hà Nội hỗ trợ 4 triệu đồng cho phụ nữ sinh đủ 2 con trước 35 tuổi",
+     "url": "https://vietnammedia.vnanet.vn/news/tu-1-1-2027-ha-noi-ho-tro-4-trieu-dong-cho-phu-nu-sinh-du-2-con-truoc-35-tuoi-215303.htm"
+    }
+   ],
+   "term": "phụ nữ",
+   "traffic": 500,
+   "traffic_label": "500+"
   }
  ],
  "education": {
@@ -643,6 +649,118 @@
  },
  "hcm": [
   {
+   "at": "2027-01-02T16:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Báo VietNamNet",
+     "title": "Kết quả xổ số miền Trung hôm nay ngày 2/1/2027: XSMT thứ Bảy hàng tuần",
+     "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-trung-hom-nay-ngay-2-1-2027-xsmt-thu-bay-hang-tuan-2590735.html"
+    }
+   ],
+   "term": "xsmt thứ 7",
+   "traffic": 5000,
+   "traffic_label": "5000+"
+  },
+  {
+   "at": "2027-01-02T15:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Trung tâm Nội dung số và Truyền thông",
+     "title": "Từ 1/1/2027, Hà Nội hỗ trợ 4 triệu đồng cho phụ nữ sinh đủ 2 con trước 35 tuổi",
+     "url": "https://vietnammedia.vnanet.vn/news/tu-1-1-2027-ha-noi-ho-tro-4-trieu-dong-cho-phu-nu-sinh-du-2-con-truoc-35-tuoi-215303.htm"
+    }
+   ],
+   "term": "phụ nữ",
+   "traffic": 100,
+   "traffic_label": "100+"
+  },
+  {
+   "at": "2027-01-02T15:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "2SAO",
+     "title": "MC Thảo Vân đến nhà thăm NSND Công Lý, phản ứng của bà xã Ngọc Hà gây chú ý",
+     "url": "https://2sao.vn/mc-thao-van-den-nha-tham-nsnd-cong-ly-phan-ung-cua-ba-xa-ngoc-ha-gay-chu-y-5145248.html"
+    }
+   ],
+   "term": "thảo vân",
+   "traffic": 200,
+   "traffic_label": "200+"
+  },
+  {
+   "at": "2027-01-02T14:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Lịch chi trả lương hưu, trợ cấp BHXH ở Hà Nội tháng 1 và tháng 2.2027",
+     "url": "https://laodong.vn/cong-doan/lich-chi-tra-luong-huu-tro-cap-bhxh-o-ha-noi-thang-1-va-thang-22027-1826414.ldo"
+    }
+   ],
+   "term": "lương hưu",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
+   "at": "2027-01-02T12:20+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Giá vàng hôm nay 2.1: Bật tăng, dao động trong biên độ hẹp",
+     "url": "https://laodong.vn/tien-te-dau-tu/gia-vang-hom-nay-21-bat-tang-dao-dong-trong-bien-do-hep-1826379.ldo"
+    }
+   ],
+   "term": "vàng",
+   "traffic": 2000,
+   "traffic_label": "2000+"
+  },
+  {
+   "at": "2027-01-02T11:40+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Dự báo 5 tỉnh thành sắp mưa dông từ chiều nay, có nơi mưa to trên 80mm",
+     "url": "https://laodong.vn/moi-truong/du-bao-5-tinh-thanh-sap-mua-dong-tu-chieu-nay-co-noi-mua-to-tren-80mm-1826428.ldo"
+    }
+   ],
+   "term": "mưa",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-02T09:50+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "Laodong.vn",
+     "title": "Dispatch exclusively reports Park Bo Young dating actor 4 years younger Gong Myung",
+     "url": "https://news.laodong.vn/van-hoa-giai-tri/dispatch-dua-tin-doc-quyen-park-bo-young-hen-ho-voi-dien-vien-kem-4-tuoi-gong-myung-1826425.ldo"
+    }
+   ],
+   "term": "park bo young",
+   "traffic": 500,
+   "traffic_label": "500+"
+  },
+  {
+   "at": "2027-01-02T09:10+07:00",
+   "education": false,
+   "news": [
+    {
+     "source": "VnExpress",
+     "title": "Khoảnh khắc 'Mẹ của các loại bom' kích nổ trên đảo tiền tiêu Iran",
+     "url": "https://vnexpress.net/khoanh-khac-me-cua-cac-loai-bom-kich-no-tren-dao-tien-tieu-iran-5162794.html"
+    }
+   ],
+   "term": "iran",
+   "traffic": 1000,
+   "traffic_label": "1000+"
+  },
+  {
    "at": "2027-01-02T09:10+07:00",
    "education": false,
    "news": [
@@ -653,134 +771,22 @@
     }
    ],
    "term": "thiếu tướng quân đội nhân dân việt nam",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-02T09:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Mỹ - Israel mở chiến dịch tấn công lớn vào Iran",
-     "url": "https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html"
-    }
-   ],
-   "term": "iran",
-   "traffic": 100,
-   "traffic_label": "100+"
+   "traffic": 1000,
+   "traffic_label": "1000+"
   },
   {
    "at": "2027-01-02T07:40+07:00",
    "education": false,
    "news": [
     {
-     "source": "Báo Tuổi Trẻ",
-     "title": "Lịch trực tiếp vòng 16 đội Cúp Quốc gia: Chờ Xuân Son ra mắt CLB Công An Nhân Dân",
-     "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm"
+     "source": "Báo VietNamNet",
+     "title": "Vòng 1/8 Cúp Quốc gia, Xuân Son ra mắt CAND",
+     "url": "https://vietnamnet.vn/vong-1-8-cup-quoc-gia-xuan-son-ra-mat-cand-2590654.html"
     }
    ],
    "term": "nguyễn xuân son",
    "traffic": 500,
    "traffic_label": "500+"
-  },
-  {
-   "at": "2027-01-02T07:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "iVerify",
-     "title": "d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live",
-     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
-    }
-   ],
-   "term": "hacker",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T06:20+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Laodong.vn",
-     "title": "Kết quả xổ số Vietlott Power 6/55 hôm nay: 1 người trúng Jackpot 2",
-     "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-vietlott-power-655-hom-nay-1-nguoi-trung-jackpot-2-1825911.ldo"
-    }
-   ],
-   "term": "jackpot 2",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-02T06:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "CafeF",
-     "title": "Thông báo quan trọng tới người muốn đổi tiền mới, tiền lẻ lì xì Tết",
-     "url": "https://cafef.vn/thong-bao-quan-trong-toi-nguoi-muon-doi-tien-moi-tien-le-li-xi-tet-188261230201857122.chn"
-    }
-   ],
-   "term": "tiền",
-   "traffic": 200,
-   "traffic_label": "200+"
-  },
-  {
-   "at": "2027-01-02T05:30+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Tử vi 12 con giáp hôm nay 2/1/2027: Hợi xuống dốc, Dậu đạt kết quả tốt",
-     "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-2-1-2027-hoi-xuong-doc-dau-dat-ket-qua-tot-c64a1824136.html"
-    }
-   ],
-   "term": "lịch âm 2027",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T05:10+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "VnExpress",
-     "title": "Những chính sách y tế quan trọng có hiệu lực năm 2027",
-     "url": "https://vnexpress.net/nhung-chinh-sach-y-te-quan-trong-co-hieu-luc-nam-2027-5161749.html"
-    }
-   ],
-   "term": "bảo hiểm y tế",
-   "traffic": 100,
-   "traffic_label": "100+"
-  },
-  {
-   "at": "2027-01-02T02:40+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Leeds - Everton: Đại thắng ngay hiệp 1 (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/vidoe-bong-da-leeds-everton-dai-thang-ngay-hiep-1-ngoai-hang-anh-c48a1824155.html"
-    }
-   ],
-   "term": "leeds đấu với everton",
-   "traffic": 1000,
-   "traffic_label": "1000+"
-  },
-  {
-   "at": "2027-01-02T01:50+07:00",
-   "education": false,
-   "news": [
-    {
-     "source": "Tin tức 24h",
-     "title": "Video bóng đá Al Nassr - Al Hilal: Tiếc nuối cho Ronaldo (Saudi Pro League)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-hilal-tiec-nuoi-cho-ronaldo-saudi-pro-league-c48a1824149.html"
-    }
-   ],
-   "term": "thứ hạng của al-nassr gặp al hilal",
-   "traffic": 5000,
-   "traffic_label": "5000+"
   }
  ]
 }
